@@ -1,0 +1,395 @@
+{
+    "id": "THA",
+    "name": {
+        "eng": "Thailand",
+        "spa": "Tailandia"
+    },
+    "prefix": "+66",
+    "languages": [
+        "Thai"
+    ],
+    "numberProvinces": 76,
+    "capital": "Bangkok",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Amnat Charoen",
+            "capital": "Amnat Charoen"
+        },
+        {
+            "id": 2,
+            "name": "Ang Thong",
+            "capital": "Ang Thong"
+        },
+        {
+            "id": 3,
+            "name": "Ayutthaya",
+            "capital": "Ayutthaya"
+        },
+        {
+            "id": 4,
+            "name": "Bangkok",
+            "capital": "Bangkok"
+        },
+        {
+            "id": 5,
+            "name": "Bueng Kan",
+            "capital": "Bueng Kan"
+        },
+        {
+            "id": 6,
+            "name": "Buriram",
+            "capital": "Buriram"
+        },
+        {
+            "id": 7,
+            "name": "Chachoengsao",
+            "capital": "Chachoengsao"
+        },
+        {
+            "id": 8,
+            "name": "Chai Nat",
+            "capital": "Chai Nat"
+        },
+        {
+            "id": 9,
+            "name": "Chaiyaphum",
+            "capital": "Chaiyaphum"
+        },
+        {
+            "id": 10,
+            "name": "Chanthaburi",
+            "capital": "Chanthaburi"
+        },
+        {
+            "id": 11,
+            "name": "Chiang Mai",
+            "capital": "Chiang Mai"
+        },
+        {
+            "id": 12,
+            "name": "Chiang Rai",
+            "capital": "Chiang Rai"
+        },
+        {
+            "id": 13,
+            "name": "Chon Buri",
+            "capital": "Chon Buri"
+        },
+        {
+            "id": 14,
+            "name": "Chumphon",
+            "capital": "Chumphon"
+        },
+        {
+            "id": 15,
+            "name": "Kalasin",
+            "capital": "Kalasin"
+        },
+        {
+            "id": 16,
+            "name": "Kamphaeng Phet",
+            "capital": "Kamphaeng Phet"
+        },
+        {
+            "id": 17,
+            "name": "Kanchanaburi",
+            "capital": "Kanchanaburi"
+        },
+        {
+            "id": 18,
+            "name": "Khon Kaen",
+            "capital": "Khon Kaen"
+        },
+        {
+            "id": 19,
+            "name": "Krabi",
+            "capital": "Krabi"
+        },
+        {
+            "id": 20,
+            "name": "Lampang",
+            "capital": "Lampang"
+        },
+        {
+            "id": 21,
+            "name": "Lamphun",
+            "capital": "Lamphun"
+        },
+        {
+            "id": 22,
+            "name": "Loei",
+            "capital": "Loei"
+        },
+        {
+            "id": 23,
+            "name": "Lop Buri",
+            "capital": "Lop Buri"
+        },
+        {
+            "id": 24,
+            "name": "Mae Hong Son",
+            "capital": "Mae Hong Son"
+        },
+        {
+            "id": 25,
+            "name": "Maha Sarakham",
+            "capital": "Maha Sarakham"
+        },
+        {
+            "id": 26,
+            "name": "Mukdahan",
+            "capital": "Mukdahan"
+        },
+        {
+            "id": 27,
+            "name": "Nakhon Nayok",
+            "capital": "Nakhon Nayok"
+        },
+        {
+            "id": 28,
+            "name": "Nakhon Pathom",
+            "capital": "Nakhon Pathom"
+        },
+        {
+            "id": 29,
+            "name": "Nakhon Phanom",
+            "capital": "Nakhon Phanom"
+        },
+        {
+            "id": 30,
+            "name": "Nakhon Ratchasima",
+            "capital": "Nakhon Ratchasima"
+        },
+        {
+            "id": 31,
+            "name": "Nakhon Sawan",
+            "capital": "Nakhon Sawan"
+        },
+        {
+            "id": 32,
+            "name": "Nakhon Si Thammarat",
+            "capital": "Nakhon Si Thammarat"
+        },
+        {
+            "id": 33,
+            "name": "Nan",
+            "capital": "Nan"
+        },
+        {
+            "id": 34,
+            "name": "Narathiwat",
+            "capital": "Narathiwat"
+        },
+        {
+            "id": 35,
+            "name": "Nong Bua Lamphu",
+            "capital": "Nong Bua Lamphu"
+        },
+        {
+            "id": 36,
+            "name": "Nong Khai",
+            "capital": "Nong Khai"
+        },
+        {
+            "id": 37,
+            "name": "Nonthaburi",
+            "capital": "Nonthaburi"
+        },
+        {
+            "id": 38,
+            "name": "Pathum Thani",
+            "capital": "Pathum Thani"
+        },
+        {
+            "id": 39,
+            "name": "Pattani",
+            "capital": "Pattani"
+        },
+        {
+            "id": 40,
+            "name": "Phang Nga",
+            "capital": "Phang Nga"
+        },
+        {
+            "id": 41,
+            "name": "Phatthalung",
+            "capital": "Phatthalung"
+        },
+        {
+            "id": 42,
+            "name": "Phetchabun",
+            "capital": "Phetchabun"
+        },
+        {
+            "id": 43,
+            "name": "Phetchaburi",
+            "capital": "Phetchaburi"
+        },
+        {
+            "id": 44,
+            "name": "Phichit",
+            "capital": "Phichit"
+        },
+        {
+            "id": 45,
+            "name": "Phitsanulok",
+            "capital": "Phitsanulok"
+        },
+        {
+            "id": 46,
+            "name": "Phrae",
+            "capital": "Phrae"
+        },
+        {
+            "id": 47,
+            "name": "Phra Nakhon Si Ayutthaya",
+            "capital": "Ayutthaya"
+        },
+        {
+            "id": 48,
+            "name": "Phuket",
+            "capital": "Phuket"
+        },
+        {
+            "id": 49,
+            "name": "Prachin Buri",
+            "capital": "Prachin Buri"
+        },
+        {
+            "id": 50,
+            "name": "Prachuap Khiri Khan",
+            "capital": "Prachuap Khiri Khan"
+        },
+        {
+            "id": 51,
+            "name": "Ranong",
+            "capital": "Ranong"
+        },
+        {
+            "id": 52,
+            "name": "Ratchaburi",
+            "capital": "Ratchaburi"
+        },
+        {
+            "id": 53,
+            "name": "Rayong",
+            "capital": "Rayong"
+        },
+        {
+            "id": 54,
+            "name": "Roi Et",
+            "capital": "Roi Et"
+        },
+        {
+            "id": 55,
+            "name": "Sa Kaeo",
+            "capital": "Sa Kaeo"
+        },
+        {
+            "id": 56,
+            "name": "Sakon Nakhon",
+            "capital": "Sakon Nakhon"
+        },
+        {
+            "id": 57,
+            "name": "Samut Prakan",
+            "capital": "Samut Prakan"
+        },
+        {
+            "id": 58,
+            "name": "Samut Sakhon",
+            "capital": "Samut Sakhon"
+        },
+        {
+            "id": 59,
+            "name": "Samut Songkhram",
+            "capital": "Samut Songkhram"
+        },
+        {
+            "id": 60,
+            "name": "Saraburi",
+            "capital": "Saraburi"
+        },
+        {
+            "id": 61,
+            "name": "Satun",
+            "capital": "Satun"
+        },
+        {
+            "id": 62,
+            "name": "Si Sa Ket",
+            "capital": "Si Sa Ket"
+        },
+        {
+            "id": 63,
+            "name": "Sing Buri",
+            "capital": "Sing Buri"
+        },
+        {
+            "id": 64,
+            "name": "Songkhla",
+            "capital": "Songkhla"
+        },
+        {
+            "id": 65,
+            "name": "Sukhothai",
+            "capital": "Sukhothai"
+        },
+        {
+            "id": 66,
+            "name": "Suphan Buri",
+            "capital": "Suphan Buri"
+        },
+        {
+            "id": 67,
+            "name": "Surat Thani",
+            "capital": "Surat Thani"
+        },
+        {
+            "id": 68,
+            "name": "Surin",
+            "capital": "Surin"
+        },
+        {
+            "id": 69,
+            "name": "Tak",
+            "capital": "Tak"
+        },
+        {
+            "id": 70,
+            "name": "Trang",
+            "capital": "Trang"
+        },
+        {
+            "id": 71,
+            "name": "Trat",
+            "capital": "Trat"
+        },
+        {
+            "id": 72,
+            "name": "Ubon Ratchathani",
+            "capital": "Ubon Ratchathani"
+        },
+        {
+            "id": 73,
+            "name": "Udon Thani",
+            "capital": "Udon Thani"
+        },
+        {
+            "id": 74,
+            "name": "Uthai Thani",
+            "capital": "Uthai Thani"
+        },
+        {
+            "id": 75,
+            "name": "Uttaradit",
+            "capital": "Uttaradit"
+        },
+        {
+            "id": 76,
+            "name": "Yala",
+            "capital": "Yala"
+        }
+    ]
+}

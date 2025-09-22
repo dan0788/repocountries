@@ -1,0 +1,55 @@
+{
+    "id": "QAT",
+    "name": {
+        "eng": "Qatar",
+        "spa": "Catar"
+    },
+    "prefix": "+974",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 8,
+    "capital": "Doha",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Al Daayen",
+            "capital": "Al Daayen"
+        },
+        {
+            "id": 2,
+            "name": "Al Khour",
+            "capital": "Al Khor"
+        },
+        {
+            "id": 3,
+            "name": "Al Wakrah",
+            "capital": "Al Wakrah"
+        },
+        {
+            "id": 4,
+            "name": "Ar Rayyan",
+            "capital": "Al Rayyan"
+        },
+        {
+            "id": 5,
+            "name": "Doha",
+            "capital": "Doha"
+        },
+        {
+            "id": 6,
+            "name": "Ash Shamal",
+            "capital": "Ar Ru'ays"
+        },
+        {
+            "id": 7,
+            "name": "Umm Salal",
+            "capital": "Umm Salal Mohammed"
+        },
+        {
+            "id": 8,
+            "name": "Al Shahaniya",
+            "capital": "Al-Shahaniya"
+        }
+    ]
+}

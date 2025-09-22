@@ -1,0 +1,20 @@
+{
+    "id": "ALA",
+    "name": {
+        "eng": "Åland Islands",
+        "spa": "Islas de Åland"
+    },
+    "prefix": "+358",
+    "languages": [
+        "Swedish"
+    ],
+    "numberProvinces": 1,
+    "capital": "Mariehamn",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Åland",
+            "capital": "Mariehamn"
+        }
+    ]
+}

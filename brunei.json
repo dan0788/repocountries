@@ -1,0 +1,35 @@
+{
+    "id": "BRN",
+    "name": {
+        "eng": "Brunei",
+        "spa": "Brunéi"
+    },
+    "prefix": "+673",
+    "languages": [
+        "Malay"
+    ],
+    "numberProvinces": 4,
+    "capital": "Bandar Seri Begawan",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Belait District",
+            "capital": "Kuala Belait"
+        },
+        {
+            "id": 2,
+            "name": "Brunei-Muara District",
+            "capital": "Bandar Seri Begawan"
+        },
+        {
+            "id": 3,
+            "name": "Temburong District",
+            "capital": "Bangar"
+        },
+        {
+            "id": 4,
+            "name": "Tutong District",
+            "capital": "Tutong"
+        }
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "id": "SWE",
+    "name": {
+        "eng": "Sweden",
+        "spa": "Suecia"
+    },
+    "prefix": "+46",
+    "languages": [
+        "Swedish"
+    ],
+    "numberProvinces": 21,
+    "capital": "Stockholm",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Blekinge County",
+            "capital": "Karlskrona"
+        },
+        {
+            "id": 2,
+            "name": "Dalarna County",
+            "capital": "Falun"
+        },
+        {
+            "id": 3,
+            "name": "Gävleborg County",
+            "capital": "Gävle"
+        },
+        {
+            "id": 4,
+            "name": "Gotland County",
+            "capital": "Visby"
+        },
+        {
+            "id": 5,
+            "name": "Halland County",
+            "capital": "Halmstad"
+        },
+        {
+            "id": 6,
+            "name": "Jämtland County",
+            "capital": "Östersund"
+        },
+        {
+            "id": 7,
+            "name": "Jönköping County",
+            "capital": "Jönköping"
+        },
+        {
+            "id": 8,
+            "name": "Kalmar County",
+            "capital": "Kalmar"
+        },
+        {
+            "id": 9,
+            "name": "Kronoberg County",
+            "capital": "Växjö"
+        },
+        {
+            "id": 10,
+            "name": "Norrbotten County",
+            "capital": "Luleå"
+        },
+        {
+            "id": 11,
+            "name": "Skåne County",
+            "capital": "Malmö"
+        },
+        {
+            "id": 12,
+            "name": "Stockholm County",
+            "capital": "Stockholm"
+        },
+        {
+            "id": 13,
+            "name": "Södermanland County",
+            "capital": "Nyköping"
+        },
+        {
+            "id": 14,
+            "name": "Uppsala County",
+            "capital": "Uppsala"
+        },
+        {
+            "id": 15,
+            "name": "Värmland County",
+            "capital": "Karlstad"
+        },
+        {
+            "id": 16,
+            "name": "Västerbotten County",
+            "capital": "Umeå"
+        },
+        {
+            "id": 17,
+            "name": "Västernorrland County",
+            "capital": "Sundsvall"
+        },
+        {
+            "id": 18,
+            "name": "Västmanland County",
+            "capital": "Västerås"
+        },
+        {
+            "id": 19,
+            "name": "Västra Götaland County",
+            "capital": "Gothenburg"
+        },
+        {
+            "id": 20,
+            "name": "Örebro County",
+            "capital": "Örebro"
+        },
+        {
+            "id": 21,
+            "name": "Östergötland County",
+            "capital": "Linköping"
+        }
+    ]
+}

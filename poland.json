@@ -1,0 +1,95 @@
+{
+    "id": "POL",
+    "name": {
+        "eng": "Poland",
+        "spa": "Polonia"
+    },
+    "prefix": "+48",
+    "languages": [
+        "Polish"
+    ],
+    "numberProvinces": 16,
+    "capital": "Warsaw",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Lower Silesian Voivodeship",
+            "capital": "Wrocław"
+        },
+        {
+            "id": 2,
+            "name": "Kuyavian-Pomeranian Voivodeship",
+            "capital": "Bydgoszcz"
+        },
+        {
+            "id": 3,
+            "name": "Lublin Voivodeship",
+            "capital": "Lublin"
+        },
+        {
+            "id": 4,
+            "name": "Lubusz Voivodeship",
+            "capital": "Gorzów Wielkopolski"
+        },
+        {
+            "id": 5,
+            "name": "Łódź Voivodeship",
+            "capital": "Łódź"
+        },
+        {
+            "id": 6,
+            "name": "Lesser Poland Voivodeship",
+            "capital": "Kraków"
+        },
+        {
+            "id": 7,
+            "name": "Masovian Voivodeship",
+            "capital": "Warsaw"
+        },
+        {
+            "id": 8,
+            "name": "Opole Voivodeship",
+            "capital": "Opole"
+        },
+        {
+            "id": 9,
+            "name": "Podlaskie Voivodeship",
+            "capital": "Białystok"
+        },
+        {
+            "id": 10,
+            "name": "Pomeranian Voivodeship",
+            "capital": "Gdańsk"
+        },
+        {
+            "id": 11,
+            "name": "Silesian Voivodeship",
+            "capital": "Katowice"
+        },
+        {
+            "id": 12,
+            "name": "Subcarpathian Voivodeship",
+            "capital": "Rzeszów"
+        },
+        {
+            "id": 13,
+            "name": "Swietokrzyskie Voivodeship",
+            "capital": "Kielce"
+        },
+        {
+            "id": 14,
+            "name": "Warmian-Masurian Voivodeship",
+            "capital": "Olsztyn"
+        },
+        {
+            "id": 15,
+            "name": "Greater Poland Voivodeship",
+            "capital": "Poznań"
+        },
+        {
+            "id": 16,
+            "name": "West Pomeranian Voivodeship",
+            "capital": "Szczecin"
+        }
+    ]
+}

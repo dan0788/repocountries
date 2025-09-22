@@ -1,0 +1,440 @@
+{
+    "id": "RUS",
+    "name": {
+        "eng": "Russia",
+        "spa": "Rusia"
+    },
+    "prefix": "+7",
+    "languages": [
+        "Russian"
+    ],
+    "numberProvinces": 85,
+    "capital": "Moscú",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Republic of Adygea",
+            "capital": "Maykop"
+        },
+        {
+            "id": 2,
+            "name": "Republic of Altai",
+            "capital": "Gorno-Altaysk"
+        },
+        {
+            "id": 3,
+            "name": "Republic of Bashkortostan",
+            "capital": "Ufa"
+        },
+        {
+            "id": 4,
+            "name": "Republic of Buryatia",
+            "capital": "Ulan-Ude"
+        },
+        {
+            "id": 5,
+            "name": "Republic of Dagestan",
+            "capital": "Makhachkala"
+        },
+        {
+            "id": 6,
+            "name": "Republic of Ingushetia",
+            "capital": "Magas"
+        },
+        {
+            "id": 7,
+            "name": "Kabardino-Balkarian Republic",
+            "capital": "Nalchik"
+        },
+        {
+            "id": 8,
+            "name": "Republic of Kalmykia",
+            "capital": "Elista"
+        },
+        {
+            "id": 9,
+            "name": "Karachay-Cherkess Republic",
+            "capital": "Cherkessk"
+        },
+        {
+            "id": 10,
+            "name": "Republic of Karelia",
+            "capital": "Petrozavodsk"
+        },
+        {
+            "id": 11,
+            "name": "Republic of Komi",
+            "capital": "Syktyvkar"
+        },
+        {
+            "id": 12,
+            "name": "Republic of Crimea",
+            "capital": "Simferopol"
+        },
+        {
+            "id": 13,
+            "name": "Republic of Mari El",
+            "capital": "Yoshkar-Ola"
+        },
+        {
+            "id": 14,
+            "name": "Republic of Mordovia",
+            "capital": "Saransk"
+        },
+        {
+            "id": 15,
+            "name": "Republic of Sakha (Yakutia)",
+            "capital": "Yakutsk"
+        },
+        {
+            "id": 16,
+            "name": "Republic of North Ossetia-Alania",
+            "capital": "Vladikavkaz"
+        },
+        {
+            "id": 17,
+            "name": "Republic of Tatarstan",
+            "capital": "Kazan"
+        },
+        {
+            "id": 18,
+            "name": "Republic of Tuva",
+            "capital": "Kyzyl"
+        },
+        {
+            "id": 19,
+            "name": "Udmurt Republic",
+            "capital": "Izhevsk"
+        },
+        {
+            "id": 20,
+            "name": "Republic of Khakassia",
+            "capital": "Abakan"
+        },
+        {
+            "id": 21,
+            "name": "Chechen Republic",
+            "capital": "Grozny"
+        },
+        {
+            "id": 22,
+            "name": "Chuvash Republic",
+            "capital": "Cheboksary"
+        },
+        {
+            "id": 23,
+            "name": "Altai Krai",
+            "capital": "Barnaul"
+        },
+        {
+            "id": 24,
+            "name": "Kamchatka Krai",
+            "capital": "Petropavlovsk-Kamchatsky"
+        },
+        {
+            "id": 25,
+            "name": "Khabarovsk Krai",
+            "capital": "Khabarovsk"
+        },
+        {
+            "id": 26,
+            "name": "Krasnodar Krai",
+            "capital": "Krasnodar"
+        },
+        {
+            "id": 27,
+            "name": "Krasnoyarsk Krai",
+            "capital": "Krasnoyarsk"
+        },
+        {
+            "id": 28,
+            "name": "Perm Krai",
+            "capital": "Perm"
+        },
+        {
+            "id": 29,
+            "name": "Primorsky Krai",
+            "capital": "Vladivostok"
+        },
+        {
+            "id": 30,
+            "name": "Stavropol Krai",
+            "capital": "Stavropol"
+        },
+        {
+            "id": 31,
+            "name": "Zabaykalsky Krai",
+            "capital": "Chita"
+        },
+        {
+            "id": 32,
+            "name": "Amur Oblast",
+            "capital": "Blagoveshchensk"
+        },
+        {
+            "id": 33,
+            "name": "Arkhangelsk Oblast",
+            "capital": "Arkhangelsk"
+        },
+        {
+            "id": 34,
+            "name": "Astrakhan Oblast",
+            "capital": "Astrakhan"
+        },
+        {
+            "id": 35,
+            "name": "Belgorod Oblast",
+            "capital": "Belgorod"
+        },
+        {
+            "id": 36,
+            "name": "Bryansk Oblast",
+            "capital": "Bryansk"
+        },
+        {
+            "id": 37,
+            "name": "Chelyabinsk Oblast",
+            "capital": "Chelyabinsk"
+        },
+        {
+            "id": 38,
+            "name": "Irkutsk Oblast",
+            "capital": "Irkutsk"
+        },
+        {
+            "id": 39,
+            "name": "Ivanovo Oblast",
+            "capital": "Ivanovo"
+        },
+        {
+            "id": 40,
+            "name": "Kaliningrad Oblast",
+            "capital": "Kaliningrad"
+        },
+        {
+            "id": 41,
+            "name": "Kaluga Oblast",
+            "capital": "Kaluga"
+        },
+        {
+            "id": 42,
+            "name": "Kemerovo Oblast",
+            "capital": "Kemerovo"
+        },
+        {
+            "id": 43,
+            "name": "Kirov Oblast",
+            "capital": "Kirov"
+        },
+        {
+            "id": 44,
+            "name": "Kostroma Oblast",
+            "capital": "Kostroma"
+        },
+        {
+            "id": 45,
+            "name": "Kurgan Oblast",
+            "capital": "Kurgan"
+        },
+        {
+            "id": 46,
+            "name": "Kursk Oblast",
+            "capital": "Kursk"
+        },
+        {
+            "id": 47,
+            "name": "Leningrad Oblast",
+            "capital": "Gatchina"
+        },
+        {
+            "id": 48,
+            "name": "Lipetsk Oblast",
+            "capital": "Lipetsk"
+        },
+        {
+            "id": 49,
+            "name": "Magadan Oblast",
+            "capital": "Magadan"
+        },
+        {
+            "id": 50,
+            "name": "Moscow Oblast",
+            "capital": "Moscow (unofficially)"
+        },
+        {
+            "id": 51,
+            "name": "Murmansk Oblast",
+            "capital": "Murmansk"
+        },
+        {
+            "id": 52,
+            "name": "Nizhny Novgorod Oblast",
+            "capital": "Nizhny Novgorod"
+        },
+        {
+            "id": 53,
+            "name": "Novgorod Oblast",
+            "capital": "Veliky Novgorod"
+        },
+        {
+            "id": 54,
+            "name": "Novosibirsk Oblast",
+            "capital": "Novosibirsk"
+        },
+        {
+            "id": 55,
+            "name": "Omsk Oblast",
+            "capital": "Omsk"
+        },
+        {
+            "id": 56,
+            "name": "Orenburg Oblast",
+            "capital": "Orenburg"
+        },
+        {
+            "id": 57,
+            "name": "Oryol Oblast",
+            "capital": "Oryol"
+        },
+        {
+            "id": 58,
+            "name": "Penza Oblast",
+            "capital": "Penza"
+        },
+        {
+            "id": 59,
+            "name": "Pskov Oblast",
+            "capital": "Pskov"
+        },
+        {
+            "id": 60,
+            "name": "Rostov Oblast",
+            "capital": "Rostov-on-Don"
+        },
+        {
+            "id": 61,
+            "name": "Ryazan Oblast",
+            "capital": "Ryazan"
+        },
+        {
+            "id": 62,
+            "name": "Sakhalin Oblast",
+            "capital": "Yuzhno-Sakhalinsk"
+        },
+        {
+            "id": 63,
+            "name": "Samara Oblast",
+            "capital": "Samara"
+        },
+        {
+            "id": 64,
+            "name": "Saratov Oblast",
+            "capital": "Saratov"
+        },
+        {
+            "id": 65,
+            "name": "Smolensk Oblast",
+            "capital": "Smolensk"
+        },
+        {
+            "id": 66,
+            "name": "Sverdlovsk Oblast",
+            "capital": "Yekaterinburg"
+        },
+        {
+            "id": 67,
+            "name": "Tambov Oblast",
+            "capital": "Tambov"
+        },
+        {
+            "id": 68,
+            "name": "Tomsk Oblast",
+            "capital": "Tomsk"
+        },
+        {
+            "id": 69,
+            "name": "Tula Oblast",
+            "capital": "Tula"
+        },
+        {
+            "id": 70,
+            "name": "Tver Oblast",
+            "capital": "Tver"
+        },
+        {
+            "id": 71,
+            "name": "Tyumen Oblast",
+            "capital": "Tyumen"
+        },
+        {
+            "id": 72,
+            "name": "Ulyanovsk Oblast",
+            "capital": "Ulyanovsk"
+        },
+        {
+            "id": 73,
+            "name": "Vladimir Oblast",
+            "capital": "Vladimir"
+        },
+        {
+            "id": 74,
+            "name": "Volgograd Oblast",
+            "capital": "Volgograd"
+        },
+        {
+            "id": 75,
+            "name": "Vologda Oblast",
+            "capital": "Vologda"
+        },
+        {
+            "id": 76,
+            "name": "Voronezh Oblast",
+            "capital": "Voronezh"
+        },
+        {
+            "id": 77,
+            "name": "Yaroslavl Oblast",
+            "capital": "Yaroslavl"
+        },
+        {
+            "id": 78,
+            "name": "Moscow",
+            "capital": "Moscow"
+        },
+        {
+            "id": 79,
+            "name": "Saint Petersburg",
+            "capital": "Saint Petersburg"
+        },
+        {
+            "id": 80,
+            "name": "Sevastopol",
+            "capital": "Sevastopol"
+        },
+        {
+            "id": 81,
+            "name": "Jewish Autonomous Oblast",
+            "capital": "Birobidzhan"
+        },
+        {
+            "id": 82,
+            "name": "Chukotka Autonomous Okrug",
+            "capital": "Anadyr"
+        },
+        {
+            "id": 83,
+            "name": "Khanty-Mansi Autonomous Okrug",
+            "capital": "Khanty-Mansiysk"
+        },
+        {
+            "id": 84,
+            "name": "Nenets Autonomous Okrug",
+            "capital": "Naryan-Mar"
+        },
+        {
+            "id": 85,
+            "name": "Yamalo-Nenets Autonomous Okrug",
+            "capital": "Salekhard"
+        }
+    ]
+}

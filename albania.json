@@ -1,0 +1,75 @@
+{
+    "id": "ALB",
+    "name": {
+        "eng": "Albania",
+        "spa": "Albania"
+    },
+    "prefix": "+355",
+    "languages": [
+        "Albanian"
+    ],
+    "numberProvinces": 12,
+    "capital": "Tirana",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Berat",
+            "capital": "Berat"
+        },
+        {
+            "id": 2,
+            "name": "Dibër",
+            "capital": "Peshkopi"
+        },
+        {
+            "id": 3,
+            "name": "Durrës",
+            "capital": "Durrës"
+        },
+        {
+            "id": 4,
+            "name": "Elbasan",
+            "capital": "Elbasan"
+        },
+        {
+            "id": 5,
+            "name": "Fier",
+            "capital": "Fier"
+        },
+        {
+            "id": 6,
+            "name": "Gjirokastër",
+            "capital": "Gjirokastër"
+        },
+        {
+            "id": 7,
+            "name": "Korçë",
+            "capital": "Korçë"
+        },
+        {
+            "id": 8,
+            "name": "Kukës",
+            "capital": "Kukës"
+        },
+        {
+            "id": 9,
+            "name": "Lezhë",
+            "capital": "Lezhë"
+        },
+        {
+            "id": 10,
+            "name": "Shkodër",
+            "capital": "Shkodër"
+        },
+        {
+            "id": 11,
+            "name": "Tiranë",
+            "capital": "Tirana"
+        },
+        {
+            "id": 12,
+            "name": "Vlorë",
+            "capital": "Vlorë"
+        }
+    ]
+}

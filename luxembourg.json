@@ -1,0 +1,77 @@
+{
+    "id": "LUX",
+    "name": {
+        "eng": "Luxembourg",
+        "spa": "Luxemburgo"
+    },
+    "prefix": "+352",
+    "languages": [
+        "Luxembourgish",
+        "French",
+        "German"
+    ],
+    "numberProvinces": 12,
+    "capital": "Luxembourg City",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Canton of Capellen",
+            "capital": "Mamer"
+        },
+        {
+            "id": 2,
+            "name": "Canton of Clervaux",
+            "capital": "Clervaux"
+        },
+        {
+            "id": 3,
+            "name": "Canton of Diekirch",
+            "capital": "Diekirch"
+        },
+        {
+            "id": 4,
+            "name": "Canton of Echternach",
+            "capital": "Echternach"
+        },
+        {
+            "id": 5,
+            "name": "Canton of Esch-sur-Alzette",
+            "capital": "Esch-sur-Alzette"
+        },
+        {
+            "id": 6,
+            "name": "Canton of Grevenmacher",
+            "capital": "Grevenmacher"
+        },
+        {
+            "id": 7,
+            "name": "Canton of Luxembourg",
+            "capital": "Luxembourg City"
+        },
+        {
+            "id": 8,
+            "name": "Canton of Mersch",
+            "capital": "Mersch"
+        },
+        {
+            "id": 9,
+            "name": "Canton of Redange",
+            "capital": "Redange"
+        },
+        {
+            "id": 10,
+            "name": "Canton of Remich",
+            "capital": "Remich"
+        },
+        {
+            "id": 11,
+            "name": "Canton of Vianden",
+            "capital": "Vianden"
+        },
+        {
+            "id": 12,
+            "name": "Canton of Wiltz",
+            "capital": "Wiltz"
+        }
+    ]
+}

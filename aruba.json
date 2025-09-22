@@ -1,0 +1,56 @@
+{
+    "id": "ABW",
+    "name": {
+        "eng": "Aruba",
+        "spa": "Aruba"
+    },
+    "prefix": "+297",
+    "languages": [
+        "Dutch",
+        "Papiamento"
+    ],
+    "numberProvinces": 8,
+    "capital": "Oranjestad",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Noord/Tanki Leendert",
+            "capital": "Noord"
+        },
+        {
+            "id": 2,
+            "name": "Oranjestad West",
+            "capital": "Oranjestad"
+        },
+        {
+            "id": 3,
+            "name": "Oranjestad Oost",
+            "capital": "Oranjestad"
+        },
+        {
+            "id": 4,
+            "name": "Paradera",
+            "capital": "Paradera"
+        },
+        {
+            "id": 5,
+            "name": "San Nicolas Noord",
+            "capital": "San Nicolas"
+        },
+        {
+            "id": 6,
+            "name": "San Nicolas Zuid",
+            "capital": "San Nicolas"
+        },
+        {
+            "id": 7,
+            "name": "Santa Cruz",
+            "capital": "Santa Cruz"
+        },
+        {
+            "id": 8,
+            "name": "Savaneta",
+            "capital": "Savaneta"
+        }
+    ]
+}

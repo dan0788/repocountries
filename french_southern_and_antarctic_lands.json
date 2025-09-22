@@ -1,0 +1,14 @@
+{
+    "id": "ATF",
+    "name": {
+        "eng": "French Southern and Antarctic Lands",
+        "spa": "Tierras Australes y Antárticas Francesas"
+    },
+    "prefix": "+262",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 0,
+    "capital": "Port-aux-Français",
+    "provinces": []
+}

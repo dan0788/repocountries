@@ -1,0 +1,14 @@
+{
+    "id": "BVT",
+    "name": {
+        "eng": "Bouvet Island",
+        "spa": "Isla Bouvet"
+    },
+    "prefix": "+47",
+    "languages": [
+        "N/A"
+    ],
+    "numberProvinces": 0,
+    "capital": "N/A",
+    "provinces": []
+}

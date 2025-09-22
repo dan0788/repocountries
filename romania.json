@@ -1,0 +1,225 @@
+{
+    "id": "ROU",
+    "name": {
+        "eng": "Romania",
+        "spa": "Rumania"
+    },
+    "prefix": "+40",
+    "languages": [
+        "Romanian"
+    ],
+    "numberProvinces": 42,
+    "capital": "Bucarest",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alba",
+            "capital": "Alba Iulia"
+        },
+        {
+            "id": 2,
+            "name": "Arad",
+            "capital": "Arad"
+        },
+        {
+            "id": 3,
+            "name": "Argeș",
+            "capital": "Pitești"
+        },
+        {
+            "id": 4,
+            "name": "Bacău",
+            "capital": "Bacău"
+        },
+        {
+            "id": 5,
+            "name": "Bihor",
+            "capital": "Oradea"
+        },
+        {
+            "id": 6,
+            "name": "Bistrița-Năsăud",
+            "capital": "Bistrița"
+        },
+        {
+            "id": 7,
+            "name": "Botoșani",
+            "capital": "Botoșani"
+        },
+        {
+            "id": 8,
+            "name": "Brașov",
+            "capital": "Brașov"
+        },
+        {
+            "id": 9,
+            "name": "Brăila",
+            "capital": "Brăila"
+        },
+        {
+            "id": 10,
+            "name": "Buzău",
+            "capital": "Buzău"
+        },
+        {
+            "id": 11,
+            "name": "Caraș-Severin",
+            "capital": "Reșița"
+        },
+        {
+            "id": 12,
+            "name": "Călărași",
+            "capital": "Călărași"
+        },
+        {
+            "id": 13,
+            "name": "Cluj",
+            "capital": "Cluj-Napoca"
+        },
+        {
+            "id": 14,
+            "name": "Constanța",
+            "capital": "Constanța"
+        },
+        {
+            "id": 15,
+            "name": "Covasna",
+            "capital": "Sfântu Gheorghe"
+        },
+        {
+            "id": 16,
+            "name": "Dâmbovița",
+            "capital": "Târgoviște"
+        },
+        {
+            "id": 17,
+            "name": "Dolj",
+            "capital": "Craiova"
+        },
+        {
+            "id": 18,
+            "name": "Galați",
+            "capital": "Galați"
+        },
+        {
+            "id": 19,
+            "name": "Giurgiu",
+            "capital": "Giurgiu"
+        },
+        {
+            "id": 20,
+            "name": "Gorj",
+            "capital": "Târgu Jiu"
+        },
+        {
+            "id": 21,
+            "name": "Harghita",
+            "capital": "Miercurea Ciuc"
+        },
+        {
+            "id": 22,
+            "name": "Hunedoara",
+            "capital": "Deva"
+        },
+        {
+            "id": 23,
+            "name": "Ialomița",
+            "capital": "Slobozia"
+        },
+        {
+            "id": 24,
+            "name": "Iași",
+            "capital": "Iași"
+        },
+        {
+            "id": 25,
+            "name": "Ilfov",
+            "capital": "Buftea"
+        },
+        {
+            "id": 26,
+            "name": "Maramureș",
+            "capital": "Baia Mare"
+        },
+        {
+            "id": 27,
+            "name": "Mehedinți",
+            "capital": "Drobeta-Turnu Severin"
+        },
+        {
+            "id": 28,
+            "name": "Mureș",
+            "capital": "Târgu Mureș"
+        },
+        {
+            "id": 29,
+            "name": "Neamț",
+            "capital": "Piatra Neamț"
+        },
+        {
+            "id": 30,
+            "name": "Olt",
+            "capital": "Slatina"
+        },
+        {
+            "id": 31,
+            "name": "Prahova",
+            "capital": "Ploiești"
+        },
+        {
+            "id": 32,
+            "name": "Satu Mare",
+            "capital": "Satu Mare"
+        },
+        {
+            "id": 33,
+            "name": "Sălaj",
+            "capital": "Zalău"
+        },
+        {
+            "id": 34,
+            "name": "Sibiu",
+            "capital": "Sibiu"
+        },
+        {
+            "id": 35,
+            "name": "Suceava",
+            "capital": "Suceava"
+        },
+        {
+            "id": 36,
+            "name": "Teleorman",
+            "capital": "Alexandria"
+        },
+        {
+            "id": 37,
+            "name": "Timiș",
+            "capital": "Timișoara"
+        },
+        {
+            "id": 38,
+            "name": "Tulcea",
+            "capital": "Tulcea"
+        },
+        {
+            "id": 39,
+            "name": "Vaslui",
+            "capital": "Vaslui"
+        },
+        {
+            "id": 40,
+            "name": "Vâlcea",
+            "capital": "Râmnicu Vâlcea"
+        },
+        {
+            "id": 41,
+            "name": "Vrancea",
+            "capital": "Focșani"
+        },
+        {
+            "id": 42,
+            "name": "București",
+            "capital": "București"
+        }
+    ]
+}

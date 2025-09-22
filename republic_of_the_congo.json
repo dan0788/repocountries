@@ -1,0 +1,77 @@
+{
+    "id": "COG",
+    "name": {
+        "eng": "Republic of the Congo",
+        "spa": "República del Congo"
+    },
+    "prefix": "+242",
+    "languages": [
+        "French",
+        "Lingala",
+        "Kituba"
+    ],
+    "numberProvinces": 12,
+    "capital": "Brazzaville",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bouenza Department",
+            "capital": "Madingou"
+        },
+        {
+            "id": 2,
+            "name": "Brazzaville Department",
+            "capital": "Brazzaville"
+        },
+        {
+            "id": 3,
+            "name": "Cuvette Department",
+            "capital": "Owando"
+        },
+        {
+            "id": 4,
+            "name": "Cuvette-Ouest Department",
+            "capital": "Ewo"
+        },
+        {
+            "id": 5,
+            "name": "Kouilou Department",
+            "capital": "Pointe-Noire"
+        },
+        {
+            "id": 6,
+            "name": "Lékoumou Department",
+            "capital": "Sibiti"
+        },
+        {
+            "id": 7,
+            "name": "Likouala Department",
+            "capital": "Impfondo"
+        },
+        {
+            "id": 8,
+            "name": "Niari Department",
+            "capital": "Dolisie"
+        },
+        {
+            "id": 9,
+            "name": "Plateaux Department",
+            "capital": "Djambala"
+        },
+        {
+            "id": 10,
+            "name": "Pointe-Noire Department",
+            "capital": "Pointe-Noire"
+        },
+        {
+            "id": 11,
+            "name": "Pool Department",
+            "capital": "Kinkala"
+        },
+        {
+            "id": 12,
+            "name": "Sangha Department",
+            "capital": "Ouesso"
+        }
+    ]
+}

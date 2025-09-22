@@ -1,0 +1,175 @@
+{
+    "id": "MDA",
+    "name": {
+        "eng": "Moldova",
+        "spa": "Moldavia"
+    },
+    "prefix": "+373",
+    "languages": [
+        "Romanian"
+    ],
+    "numberProvinces": 32,
+    "capital": "Chișinău",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Anenii Noi District",
+            "capital": "Anenii Noi"
+        },
+        {
+            "id": 2,
+            "name": "Basarabeasca District",
+            "capital": "Basarabeasca"
+        },
+        {
+            "id": 3,
+            "name": "Briceni District",
+            "capital": "Briceni"
+        },
+        {
+            "id": 4,
+            "name": "Cahul District",
+            "capital": "Cahul"
+        },
+        {
+            "id": 5,
+            "name": "Călărași District",
+            "capital": "Călărași"
+        },
+        {
+            "id": 6,
+            "name": "Cantemir District",
+            "capital": "Cantemir"
+        },
+        {
+            "id": 7,
+            "name": "Căușeni District",
+            "capital": "Căușeni"
+        },
+        {
+            "id": 8,
+            "name": "Cimișlia District",
+            "capital": "Cimișlia"
+        },
+        {
+            "id": 9,
+            "name": "Criuleni District",
+            "capital": "Criuleni"
+        },
+        {
+            "id": 10,
+            "name": "Dondușeni District",
+            "capital": "Dondușeni"
+        },
+        {
+            "id": 11,
+            "name": "Drochia District",
+            "capital": "Drochia"
+        },
+        {
+            "id": 12,
+            "name": "Dubăsari District",
+            "capital": "Dubăsari"
+        },
+        {
+            "id": 13,
+            "name": "Edineț District",
+            "capital": "Edineț"
+        },
+        {
+            "id": 14,
+            "name": "Fălești District",
+            "capital": "Fălești"
+        },
+        {
+            "id": 15,
+            "name": "Florești District",
+            "capital": "Florești"
+        },
+        {
+            "id": 16,
+            "name": "Glodeni District",
+            "capital": "Glodeni"
+        },
+        {
+            "id": 17,
+            "name": "Hîncești District",
+            "capital": "Hîncești"
+        },
+        {
+            "id": 18,
+            "name": "Ialoveni District",
+            "capital": "Ialoveni"
+        },
+        {
+            "id": 19,
+            "name": "Leova District",
+            "capital": "Leova"
+        },
+        {
+            "id": 20,
+            "name": "Nisporeni District",
+            "capital": "Nisporeni"
+        },
+        {
+            "id": 21,
+            "name": "Ocnița District",
+            "capital": "Ocnița"
+        },
+        {
+            "id": 22,
+            "name": "Orhei District",
+            "capital": "Orhei"
+        },
+        {
+            "id": 23,
+            "name": "Rezina District",
+            "capital": "Rezina"
+        },
+        {
+            "id": 24,
+            "name": "Rîșcani District",
+            "capital": "Rîșcani"
+        },
+        {
+            "id": 25,
+            "name": "Sîngerei District",
+            "capital": "Sîngerei"
+        },
+        {
+            "id": 26,
+            "name": "Soroca District",
+            "capital": "Soroca"
+        },
+        {
+            "id": 27,
+            "name": "Strășeni District",
+            "capital": "Strășeni"
+        },
+        {
+            "id": 28,
+            "name": "Ștefan Vodă District",
+            "capital": "Ștefan Vodă"
+        },
+        {
+            "id": 29,
+            "name": "Taraclia District",
+            "capital": "Taraclia"
+        },
+        {
+            "id": 30,
+            "name": "Telenești District",
+            "capital": "Telenești"
+        },
+        {
+            "id": 31,
+            "name": "Ungheni District",
+            "capital": "Ungheni"
+        },
+        {
+            "id": 32,
+            "name": "Chișinău Municipality",
+            "capital": "Chișinău"
+        }
+    ]
+}

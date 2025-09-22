@@ -1,0 +1,15 @@
+{
+    "id": "IMN",
+    "name": {
+        "eng": "Isle of Man",
+        "spa": "Isla de Man"
+    },
+    "prefix": "+44",
+    "languages": [
+        "English",
+        "Manx"
+    ],
+    "numberProvinces": 0,
+    "capital": "Douglas",
+    "provinces": []
+}

@@ -1,0 +1,110 @@
+{
+    "id": "MDV",
+    "name": {
+        "eng": "Maldives",
+        "spa": "Maldivas"
+    },
+    "prefix": "+960",
+    "languages": [
+        "Maldivian"
+    ],
+    "numberProvinces": 19,
+    "capital": "Malé",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Addu Atoll",
+            "capital": "Hithadhoo"
+        },
+        {
+            "id": 2,
+            "name": "Alif Alif Atoll",
+            "capital": "Rasdhoo"
+        },
+        {
+            "id": 3,
+            "name": "Alif Dhaal Atoll",
+            "capital": "Mahibadhoo"
+        },
+        {
+            "id": 4,
+            "name": "Baa Atoll",
+            "capital": "Eydhafushi"
+        },
+        {
+            "id": 5,
+            "name": "Dhaalu Atoll",
+            "capital": "Kudahuvadhoo"
+        },
+        {
+            "id": 6,
+            "name": "Faafu Atoll",
+            "capital": "Nilandhoo"
+        },
+        {
+            "id": 7,
+            "name": "Gaafu Alif Atoll",
+            "capital": "Viligili"
+        },
+        {
+            "id": 8,
+            "name": "Gaafu Dhaalu Atoll",
+            "capital": "Thinadhoo"
+        },
+        {
+            "id": 9,
+            "name": "Gnaviyani Atoll",
+            "capital": "Fuvahmulah"
+        },
+        {
+            "id": 10,
+            "name": "Haa Alif Atoll",
+            "capital": "Dhidhdhoo"
+        },
+        {
+            "id": 11,
+            "name": "Haa Dhaalu Atoll",
+            "capital": "Kulhudhuffushi"
+        },
+        {
+            "id": 12,
+            "name": "Kaafu Atoll",
+            "capital": "Thulusdhoo"
+        },
+        {
+            "id": 13,
+            "name": "Laamu Atoll",
+            "capital": "Fonadhoo"
+        },
+        {
+            "id": 14,
+            "name": "Lhaviyani Atoll",
+            "capital": "Naifaru"
+        },
+        {
+            "id": 15,
+            "name": "Meemu Atoll",
+            "capital": "Muli"
+        },
+        {
+            "id": 16,
+            "name": "Noonu Atoll",
+            "capital": "Manadhoo"
+        },
+        {
+            "id": 17,
+            "name": "Raa Atoll",
+            "capital": "Ungoofaaru"
+        },
+        {
+            "id": 18,
+            "name": "Shaviyani Atoll",
+            "capital": "Funadhoo"
+        },
+        {
+            "id": 19,
+            "name": "Thaa Atoll",
+            "capital": "Veymandoo"
+        }
+    ]
+}

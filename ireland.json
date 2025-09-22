@@ -1,0 +1,36 @@
+{
+    "id": "IRL",
+    "name": {
+        "eng": "Ireland",
+        "spa": "Irlanda"
+    },
+    "prefix": "+353",
+    "languages": [
+        "Irish",
+        "English"
+    ],
+    "numberProvinces": 4,
+    "capital": "Dublin",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Connacht",
+            "capital": "Galway"
+        },
+        {
+            "id": 2,
+            "name": "Leinster",
+            "capital": "Dublin"
+        },
+        {
+            "id": 3,
+            "name": "Munster",
+            "capital": "Cork"
+        },
+        {
+            "id": 4,
+            "name": "Ulster",
+            "capital": "Belfast"
+        }
+    ]
+}

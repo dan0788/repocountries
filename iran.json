@@ -1,0 +1,170 @@
+{
+    "id": "IRN",
+    "name": {
+        "eng": "Iran",
+        "spa": "Irán"
+    },
+    "prefix": "+98",
+    "languages": [
+        "Persian"
+    ],
+    "numberProvinces": 31,
+    "capital": "Tehran",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alborz Province",
+            "capital": "Karaj"
+        },
+        {
+            "id": 2,
+            "name": "Ardabil Province",
+            "capital": "Ardabil"
+        },
+        {
+            "id": 3,
+            "name": "Bushehr Province",
+            "capital": "Bushehr"
+        },
+        {
+            "id": 4,
+            "name": "Chaharmahal and Bakhtiari Province",
+            "capital": "Shahrekord"
+        },
+        {
+            "id": 5,
+            "name": "East Azerbaijan Province",
+            "capital": "Tabriz"
+        },
+        {
+            "id": 6,
+            "name": "Isfahan Province",
+            "capital": "Isfahan"
+        },
+        {
+            "id": 7,
+            "name": "Fars Province",
+            "capital": "Shiraz"
+        },
+        {
+            "id": 8,
+            "name": "Gilan Province",
+            "capital": "Rasht"
+        },
+        {
+            "id": 9,
+            "name": "Golestan Province",
+            "capital": "Gorgan"
+        },
+        {
+            "id": 10,
+            "name": "Hamadan Province",
+            "capital": "Hamadan"
+        },
+        {
+            "id": 11,
+            "name": "Hormozgan Province",
+            "capital": "Bandar Abbas"
+        },
+        {
+            "id": 12,
+            "name": "Ilam Province",
+            "capital": "Ilam"
+        },
+        {
+            "id": 13,
+            "name": "Kerman Province",
+            "capital": "Kerman"
+        },
+        {
+            "id": 14,
+            "name": "Kermanshah Province",
+            "capital": "Kermanshah"
+        },
+        {
+            "id": 15,
+            "name": "Khuzestan Province",
+            "capital": "Ahvaz"
+        },
+        {
+            "id": 16,
+            "name": "Kohgiluyeh and Boyer-Ahmad Province",
+            "capital": "Yasuj"
+        },
+        {
+            "id": 17,
+            "name": "Kurdistan Province",
+            "capital": "Sanandaj"
+        },
+        {
+            "id": 18,
+            "name": "Lorestan Province",
+            "capital": "Khorramabad"
+        },
+        {
+            "id": 19,
+            "name": "Markazi Province",
+            "capital": "Arak"
+        },
+        {
+            "id": 20,
+            "name": "Mazandaran Province",
+            "capital": "Sari"
+        },
+        {
+            "id": 21,
+            "name": "North Khorasan Province",
+            "capital": "Bojnord"
+        },
+        {
+            "id": 22,
+            "name": "Qazvin Province",
+            "capital": "Qazvin"
+        },
+        {
+            "id": 23,
+            "name": "Qom Province",
+            "capital": "Qom"
+        },
+        {
+            "id": 24,
+            "name": "Razavi Khorasan Province",
+            "capital": "Mashhad"
+        },
+        {
+            "id": 25,
+            "name": "Semnan Province",
+            "capital": "Semnan"
+        },
+        {
+            "id": 26,
+            "name": "Sistan and Baluchestan Province",
+            "capital": "Zahedan"
+        },
+        {
+            "id": 27,
+            "name": "South Khorasan Province",
+            "capital": "Birjand"
+        },
+        {
+            "id": 28,
+            "name": "Tehran Province",
+            "capital": "Tehran"
+        },
+        {
+            "id": 29,
+            "name": "West Azerbaijan Province",
+            "capital": "Urmia"
+        },
+        {
+            "id": 30,
+            "name": "Yazd Province",
+            "capital": "Yazd"
+        },
+        {
+            "id": 31,
+            "name": "Zanjan Province",
+            "capital": "Zanjan"
+        }
+    ]
+}

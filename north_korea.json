@@ -1,0 +1,60 @@
+{
+    "id": "PRK",
+    "name": {
+        "eng": "North Korea",
+        "spa": "Corea del Norte"
+    },
+    "prefix": "+850",
+    "languages": [
+        "Korean"
+    ],
+    "numberProvinces": 9,
+    "capital": "Pyongyang",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Chagang Province",
+            "capital": "Kanggye"
+        },
+        {
+            "id": 2,
+            "name": "North Hamgyong Province",
+            "capital": "Chongjin"
+        },
+        {
+            "id": 3,
+            "name": "South Hamgyong Province",
+            "capital": "Hamhung"
+        },
+        {
+            "id": 4,
+            "name": "North Hwanghae Province",
+            "capital": "Sariwon"
+        },
+        {
+            "id": 5,
+            "name": "South Hwanghae Province",
+            "capital": "Haeju"
+        },
+        {
+            "id": 6,
+            "name": "Kangwon Province",
+            "capital": "Wonsan"
+        },
+        {
+            "id": 7,
+            "name": "North Pyongan Province",
+            "capital": "Sinuiju"
+        },
+        {
+            "id": 8,
+            "name": "South Pyongan Province",
+            "capital": "Pyongsong"
+        },
+        {
+            "id": 9,
+            "name": "Ryanggang Province",
+            "capital": "Hyesan"
+        }
+    ]
+}

@@ -1,0 +1,70 @@
+{
+    "id": "ZAF",
+    "name": {
+        "eng": "South Africa",
+        "spa": "Sudáfrica"
+    },
+    "prefix": "+27",
+    "languages": [
+        "Afrikaans",
+        "English",
+        "Ndebele",
+        "Northern Sotho",
+        "Sotho",
+        "Swazi",
+        "Tsonga",
+        "Tswana",
+        "Venda",
+        "Xhosa",
+        "Zulu"
+    ],
+    "numberProvinces": 9,
+    "capital": "Pretoria (administrative), Bloemfontein (judicial), Cape Town (legislative)",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Eastern Cape",
+            "capital": "Bhisho"
+        },
+        {
+            "id": 2,
+            "name": "Free State",
+            "capital": "Bloemfontein"
+        },
+        {
+            "id": 3,
+            "name": "Gauteng",
+            "capital": "Johannesburg"
+        },
+        {
+            "id": 4,
+            "name": "KwaZulu-Natal",
+            "capital": "Pietermaritzburg"
+        },
+        {
+            "id": 5,
+            "name": "Limpopo",
+            "capital": "Polokwane"
+        },
+        {
+            "id": 6,
+            "name": "Mpumalanga",
+            "capital": "Mbombela"
+        },
+        {
+            "id": 7,
+            "name": "North West",
+            "capital": "Mafikeng"
+        },
+        {
+            "id": 8,
+            "name": "Northern Cape",
+            "capital": "Kimberley"
+        },
+        {
+            "id": 9,
+            "name": "Western Cape",
+            "capital": "Cape Town"
+        }
+    ]
+}

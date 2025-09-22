@@ -1,0 +1,125 @@
+{
+    "id": "GTM",
+    "name": {
+        "eng": "Guatemala",
+        "spa": "Guatemala"
+    },
+    "prefix": "+502",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 22,
+    "capital": "Guatemala City",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alta Verapaz",
+            "capital": "Cobán"
+        },
+        {
+            "id": 2,
+            "name": "Baja Verapaz",
+            "capital": "Salama"
+        },
+        {
+            "id": 3,
+            "name": "Chimaltenango",
+            "capital": "Chimaltenango"
+        },
+        {
+            "id": 4,
+            "name": "Chiquimula",
+            "capital": "Chiquimula"
+        },
+        {
+            "id": 5,
+            "name": "El Progreso",
+            "capital": "Guastatoya"
+        },
+        {
+            "id": 6,
+            "name": "Escuintla",
+            "capital": "Escuintla"
+        },
+        {
+            "id": 7,
+            "name": "Guatemala",
+            "capital": "Guatemala City"
+        },
+        {
+            "id": 8,
+            "name": "Huehuetenango",
+            "capital": "Huehuetenango"
+        },
+        {
+            "id": 9,
+            "name": "Izabal",
+            "capital": "Puerto Barrios"
+        },
+        {
+            "id": 10,
+            "name": "Jalapa",
+            "capital": "Jalapa"
+        },
+        {
+            "id": 11,
+            "name": "Jutiapa",
+            "capital": "Jutiapa"
+        },
+        {
+            "id": 12,
+            "name": "Petén",
+            "capital": "Flores"
+        },
+        {
+            "id": 13,
+            "name": "Quetzaltenango",
+            "capital": "Quetzaltenango"
+        },
+        {
+            "id": 14,
+            "name": "Quiché",
+            "capital": "Santa Cruz del Quiché"
+        },
+        {
+            "id": 15,
+            "name": "Retalhuleu",
+            "capital": "Retalhuleu"
+        },
+        {
+            "id": 16,
+            "name": "Sacatepéquez",
+            "capital": "Antigua Guatemala"
+        },
+        {
+            "id": 17,
+            "name": "San Marcos",
+            "capital": "San Marcos"
+        },
+        {
+            "id": 18,
+            "name": "Santa Rosa",
+            "capital": "Cuilapa"
+        },
+        {
+            "id": 19,
+            "name": "Sololá",
+            "capital": "Sololá"
+        },
+        {
+            "id": 20,
+            "name": "Suchitepéquez",
+            "capital": "Mazatenango"
+        },
+        {
+            "id": 21,
+            "name": "Totonicapán",
+            "capital": "Totonicapán"
+        },
+        {
+            "id": 22,
+            "name": "Zacapa",
+            "capital": "Zacapa"
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "id": "HTI",
+    "name": {
+        "eng": "Haiti",
+        "spa": "Haití"
+    },
+    "prefix": "+509",
+    "languages": [
+        "French",
+        "Haitian Creole"
+    ],
+    "numberProvinces": 10,
+    "capital": "Port-au-Prince",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Artibonite",
+            "capital": "Gonaïves"
+        },
+        {
+            "id": 2,
+            "name": "Centre",
+            "capital": "Hinche"
+        },
+        {
+            "id": 3,
+            "name": "Grand'Anse",
+            "capital": "Jérémie"
+        },
+        {
+            "id": 4,
+            "name": "Nippes",
+            "capital": "Miragoâne"
+        },
+        {
+            "id": 5,
+            "name": "Nord",
+            "capital": "Cap-Haïtien"
+        },
+        {
+            "id": 6,
+            "name": "Nord-Est",
+            "capital": "Fort-Liberté"
+        },
+        {
+            "id": 7,
+            "name": "Nord-Ouest",
+            "capital": "Port-de-Paix"
+        },
+        {
+            "id": 8,
+            "name": "Ouest",
+            "capital": "Port-au-Prince"
+        },
+        {
+            "id": 9,
+            "name": "Sud",
+            "capital": "Les Cayes"
+        },
+        {
+            "id": 10,
+            "name": "Sud-Est",
+            "capital": "Jacmel"
+        }
+    ]
+}

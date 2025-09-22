@@ -1,0 +1,147 @@
+{
+    "id": "SYC",
+    "name": {
+        "eng": "Seychelles",
+        "spa": "Seychelles"
+    },
+    "prefix": "+248",
+    "languages": [
+        "Seychellois Creole",
+        "English",
+        "French"
+    ],
+    "numberProvinces": 26,
+    "capital": "Victoria",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Anse aux Pins",
+            "capital": "Anse aux Pins"
+        },
+        {
+            "id": 2,
+            "name": "Anse Boileau",
+            "capital": "Anse Boileau"
+        },
+        {
+            "id": 3,
+            "name": "Anse Etoile",
+            "capital": "Anse Etoile"
+        },
+        {
+            "id": 4,
+            "name": "Au Cap",
+            "capital": "Au Cap"
+        },
+        {
+            "id": 5,
+            "name": "Baie Lazare",
+            "capital": "Baie Lazare"
+        },
+        {
+            "id": 6,
+            "name": "Baie Sainte Anne",
+            "capital": "Baie Sainte Anne"
+        },
+        {
+            "id": 7,
+            "name": "Beau Vallon",
+            "capital": "Beau Vallon"
+        },
+        {
+            "id": 8,
+            "name": "Bel Air",
+            "capital": "Bel Air"
+        },
+        {
+            "id": 9,
+            "name": "Bel Ombre",
+            "capital": "Bel Ombre"
+        },
+        {
+            "id": 10,
+            "name": "Cascade",
+            "capital": "Cascade"
+        },
+        {
+            "id": 11,
+            "name": "Dequincy",
+            "capital": "Dequincy"
+        },
+        {
+            "id": 12,
+            "name": "English River",
+            "capital": "English River"
+        },
+        {
+            "id": 13,
+            "name": "Glacis",
+            "capital": "Glacis"
+        },
+        {
+            "id": 14,
+            "name": "Grand' Anse Mahé",
+            "capital": "Grand' Anse"
+        },
+        {
+            "id": 15,
+            "name": "Grand' Anse Praslin",
+            "capital": "Grand' Anse"
+        },
+        {
+            "id": 16,
+            "name": "La Digue and Inner Islands",
+            "capital": "La Passe"
+        },
+        {
+            "id": 17,
+            "name": "La Rivière Anglaise",
+            "capital": "La Rivière Anglaise"
+        },
+        {
+            "id": 18,
+            "name": "Les Mamelles",
+            "capital": "Les Mamelles"
+        },
+        {
+            "id": 19,
+            "name": "Mont Buxton",
+            "capital": "Mont Buxton"
+        },
+        {
+            "id": 20,
+            "name": "Mont Fleuri",
+            "capital": "Mont Fleuri"
+        },
+        {
+            "id": 21,
+            "name": "Plaisance",
+            "capital": "Plaisance"
+        },
+        {
+            "id": 22,
+            "name": "Pointe La Rue",
+            "capital": "Pointe La Rue"
+        },
+        {
+            "id": 23,
+            "name": "Port Glaud",
+            "capital": "Port Glaud"
+        },
+        {
+            "id": 24,
+            "name": "Roche Caiman",
+            "capital": "Roche Caiman"
+        },
+        {
+            "id": 25,
+            "name": "Saint Louis",
+            "capital": "Saint Louis"
+        },
+        {
+            "id": 26,
+            "name": "Takamaka",
+            "capital": "Takamaka"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "id": "SGS",
+    "name": {
+        "eng": "South Georgia and the South Sandwich Islands",
+        "spa": "Georgia del Sur y las Islas Sandwich del Sur"
+    },
+    "prefix": "+500",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 1,
+    "capital": "King Edward Point",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "South Georgia and the South Sandwich Islands",
+            "capital": "King Edward Point"
+        }
+    ]
+}

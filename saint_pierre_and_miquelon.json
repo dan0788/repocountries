@@ -1,0 +1,25 @@
+{
+    "id": "SPM",
+    "name": {
+        "eng": "Saint Pierre and Miquelon",
+        "spa": "San Pedro y Miquelón"
+    },
+    "prefix": "+508",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 2,
+    "capital": "Saint-Pierre",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Saint-Pierre",
+            "capital": "Saint-Pierre"
+        },
+        {
+            "id": 2,
+            "name": "Miquelon-Langlade",
+            "capital": "Miquelon"
+        }
+    ]
+}

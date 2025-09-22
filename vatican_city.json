@@ -1,0 +1,15 @@
+{
+    "id": "VAT",
+    "name": {
+        "eng": "Holy See (Vatican City State)",
+        "spa": "Ciudad del Vaticano"
+    },
+    "prefix": "+379",
+    "languages": [
+        "Italian",
+        "Latin"
+    ],
+    "numberProvinces": 0,
+    "capital": "Vatican City",
+    "provinces": []
+}

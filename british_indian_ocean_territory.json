@@ -1,0 +1,14 @@
+{
+    "id": "IOT",
+    "name": {
+        "eng": "British Indian Ocean Territory",
+        "spa": "Territorio Británico del Océano Índico"
+    },
+    "prefix": "+246",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Camp Thunder Cove",
+    "provinces": []
+}

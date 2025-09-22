@@ -1,0 +1,35 @@
+{
+    "id": "BHR",
+    "name": {
+        "eng": "Bahrain",
+        "spa": "Baréin"
+    },
+    "prefix": "+973",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 4,
+    "capital": "Manama",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Capital Governorate",
+            "capital": "Manama"
+        },
+        {
+            "id": 2,
+            "name": "Northern Governorate",
+            "capital": "Budaiya"
+        },
+        {
+            "id": 3,
+            "name": "Southern Governorate",
+            "capital": "Riffa"
+        },
+        {
+            "id": 4,
+            "name": "Muharraq Governorate",
+            "capital": "Muharraq"
+        }
+    ]
+}

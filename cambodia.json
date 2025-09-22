@@ -1,0 +1,140 @@
+{
+    "id": "KHM",
+    "name": {
+        "eng": "Cambodia",
+        "spa": "Camboya"
+    },
+    "prefix": "+855",
+    "languages": [
+        "Khmer"
+    ],
+    "numberProvinces": 25,
+    "capital": "Phnom Penh",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Banteay Meanchey",
+            "capital": "Serei Saophoan"
+        },
+        {
+            "id": 2,
+            "name": "Battambang",
+            "capital": "Battambang"
+        },
+        {
+            "id": 3,
+            "name": "Kampong Cham",
+            "capital": "Kampong Cham"
+        },
+        {
+            "id": 4,
+            "name": "Kampong Chhnang",
+            "capital": "Kampong Chhnang"
+        },
+        {
+            "id": 5,
+            "name": "Kampong Speu",
+            "capital": "Kampong Speu"
+        },
+        {
+            "id": 6,
+            "name": "Kampong Thom",
+            "capital": "Kampong Thom"
+        },
+        {
+            "id": 7,
+            "name": "Kampot",
+            "capital": "Kampot"
+        },
+        {
+            "id": 8,
+            "name": "Kandal",
+            "capital": "Ta Khmao"
+        },
+        {
+            "id": 9,
+            "name": "Koh Kong",
+            "capital": "Koh Kong"
+        },
+        {
+            "id": 10,
+            "name": "Kratié",
+            "capital": "Kratié"
+        },
+        {
+            "id": 11,
+            "name": "Mondulkiri",
+            "capital": "Sen Monorom"
+        },
+        {
+            "id": 12,
+            "name": "Phnom Penh",
+            "capital": "Phnom Penh"
+        },
+        {
+            "id": 13,
+            "name": "Preah Vihear",
+            "capital": "Tbaeng Meanchey"
+        },
+        {
+            "id": 14,
+            "name": "Prey Veng",
+            "capital": "Prey Veng"
+        },
+        {
+            "id": 15,
+            "name": "Pursat",
+            "capital": "Pursat"
+        },
+        {
+            "id": 16,
+            "name": "Ratanakiri",
+            "capital": "Banlung"
+        },
+        {
+            "id": 17,
+            "name": "Siem Reap",
+            "capital": "Siem Reap"
+        },
+        {
+            "id": 18,
+            "name": "Preah Sihanouk",
+            "capital": "Sihanoukville"
+        },
+        {
+            "id": 19,
+            "name": "Stung Treng",
+            "capital": "Stung Treng"
+        },
+        {
+            "id": 20,
+            "name": "Svay Rieng",
+            "capital": "Svay Rieng"
+        },
+        {
+            "id": 21,
+            "name": "Takéo",
+            "capital": "Takéo"
+        },
+        {
+            "id": 22,
+            "name": "Oddar Meanchey",
+            "capital": "Samraong"
+        },
+        {
+            "id": 23,
+            "name": "Kep",
+            "capital": "Kep"
+        },
+        {
+            "id": 24,
+            "name": "Pailin",
+            "capital": "Pailin"
+        },
+        {
+            "id": 25,
+            "name": "Tboung Khmum",
+            "capital": "Suong"
+        }
+    ]
+}

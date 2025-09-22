@@ -1,0 +1,15 @@
+{
+    "id": "KIR",
+    "name": {
+        "eng": "Kiribati",
+        "spa": "Kiribati"
+    },
+    "prefix": "+686",
+    "languages": [
+        "English",
+        "Gilbertese"
+    ],
+    "numberProvinces": 0,
+    "capital": "South Tarawa",
+    "provinces": []
+}

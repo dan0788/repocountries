@@ -1,0 +1,175 @@
+{
+    "id": "MEX",
+    "name": {
+        "eng": "Mexico",
+        "spa": "México"
+    },
+    "prefix": "+52",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 32,
+    "capital": "Mexico City",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aguascalientes",
+            "capital": "Aguascalientes"
+        },
+        {
+            "id": 2,
+            "name": "Baja California",
+            "capital": "Mexicali"
+        },
+        {
+            "id": 3,
+            "name": "Baja California Sur",
+            "capital": "La Paz"
+        },
+        {
+            "id": 4,
+            "name": "Campeche",
+            "capital": "San Francisco de Campeche"
+        },
+        {
+            "id": 5,
+            "name": "Chiapas",
+            "capital": "Tuxtla Gutiérrez"
+        },
+        {
+            "id": 6,
+            "name": "Chihuahua",
+            "capital": "Chihuahua"
+        },
+        {
+            "id": 7,
+            "name": "Coahuila",
+            "capital": "Saltillo"
+        },
+        {
+            "id": 8,
+            "name": "Colima",
+            "capital": "Colima"
+        },
+        {
+            "id": 9,
+            "name": "Durango",
+            "capital": "Victoria de Durango"
+        },
+        {
+            "id": 10,
+            "name": "Guanajuato",
+            "capital": "Guanajuato"
+        },
+        {
+            "id": 11,
+            "name": "Guerrero",
+            "capital": "Chilpancingo de los Bravo"
+        },
+        {
+            "id": 12,
+            "name": "Hidalgo",
+            "capital": "Pachuca de Soto"
+        },
+        {
+            "id": 13,
+            "name": "Jalisco",
+            "capital": "Guadalajara"
+        },
+        {
+            "id": 14,
+            "name": "México",
+            "capital": "Toluca de Lerdo"
+        },
+        {
+            "id": 15,
+            "name": "Michoacán",
+            "capital": "Morelia"
+        },
+        {
+            "id": 16,
+            "name": "Morelos",
+            "capital": "Cuernavaca"
+        },
+        {
+            "id": 17,
+            "name": "Nayarit",
+            "capital": "Tepic"
+        },
+        {
+            "id": 18,
+            "name": "Nuevo León",
+            "capital": "Monterrey"
+        },
+        {
+            "id": 19,
+            "name": "Oaxaca",
+            "capital": "Oaxaca de Juárez"
+        },
+        {
+            "id": 20,
+            "name": "Puebla",
+            "capital": "Puebla de Zaragoza"
+        },
+        {
+            "id": 21,
+            "name": "Querétaro",
+            "capital": "Santiago de Querétaro"
+        },
+        {
+            "id": 22,
+            "name": "Quintana Roo",
+            "capital": "Chetumal"
+        },
+        {
+            "id": 23,
+            "name": "San Luis Potosí",
+            "capital": "San Luis Potosí"
+        },
+        {
+            "id": 24,
+            "name": "Sinaloa",
+            "capital": "Culiacán Rosales"
+        },
+        {
+            "id": 25,
+            "name": "Sonora",
+            "capital": "Hermosillo"
+        },
+        {
+            "id": 26,
+            "name": "Tabasco",
+            "capital": "Villahermosa"
+        },
+        {
+            "id": 27,
+            "name": "Tamaulipas",
+            "capital": "Ciudad Victoria"
+        },
+        {
+            "id": 28,
+            "name": "Tlaxcala",
+            "capital": "Tlaxcala de Xicohténcatl"
+        },
+        {
+            "id": 29,
+            "name": "Veracruz",
+            "capital": "Xalapa-Enríquez"
+        },
+        {
+            "id": 30,
+            "name": "Yucatán",
+            "capital": "Mérida"
+        },
+        {
+            "id": 31,
+            "name": "Zacatecas",
+            "capital": "Zacatecas"
+        },
+        {
+            "id": 32,
+            "name": "Mexico City",
+            "capital": "Mexico City"
+        }
+    ]
+}

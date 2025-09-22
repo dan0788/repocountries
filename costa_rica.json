@@ -1,0 +1,50 @@
+{
+    "id": "CRI",
+    "name": {
+        "eng": "Costa Rica",
+        "spa": "Costa Rica"
+    },
+    "prefix": "+506",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 7,
+    "capital": "San José",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alajuela",
+            "capital": "Alajuela"
+        },
+        {
+            "id": 2,
+            "name": "Cartago",
+            "capital": "Cartago"
+        },
+        {
+            "id": 3,
+            "name": "Guanacaste",
+            "capital": "Liberia"
+        },
+        {
+            "id": 4,
+            "name": "Heredia",
+            "capital": "Heredia"
+        },
+        {
+            "id": 5,
+            "name": "Limón",
+            "capital": "Limón"
+        },
+        {
+            "id": 6,
+            "name": "Puntarenas",
+            "capital": "Puntarenas"
+        },
+        {
+            "id": 7,
+            "name": "San José",
+            "capital": "San José"
+        }
+    ]
+}

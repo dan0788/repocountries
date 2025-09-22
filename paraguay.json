@@ -1,0 +1,101 @@
+{
+    "id": "PRY",
+    "name": {
+        "eng": "Paraguay",
+        "spa": "Paraguay"
+    },
+    "prefix": "+595",
+    "languages": [
+        "Spanish",
+        "Guarani"
+    ],
+    "numberProvinces": 17,
+    "capital": "Asunción",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alto Paraguay Department",
+            "capital": "Fuerte Olimpo"
+        },
+        {
+            "id": 2,
+            "name": "Alto Paraná Department",
+            "capital": "Ciudad del Este"
+        },
+        {
+            "id": 3,
+            "name": "Amambay Department",
+            "capital": "Pedro Juan Caballero"
+        },
+        {
+            "id": 4,
+            "name": "Boquerón Department",
+            "capital": "Filadelfia"
+        },
+        {
+            "id": 5,
+            "name": "Caaguazú Department",
+            "capital": "Coronel Oviedo"
+        },
+        {
+            "id": 6,
+            "name": "Caazapá Department",
+            "capital": "Caazapá"
+        },
+        {
+            "id": 7,
+            "name": "Canindeyú Department",
+            "capital": "Salto del Guairá"
+        },
+        {
+            "id": 8,
+            "name": "Central Department",
+            "capital": "Areguá"
+        },
+        {
+            "id": 9,
+            "name": "Concepción Department",
+            "capital": "Concepción"
+        },
+        {
+            "id": 10,
+            "name": "Cordillera Department",
+            "capital": "Caacupé"
+        },
+        {
+            "id": 11,
+            "name": "Guairá Department",
+            "capital": "Villarrica"
+        },
+        {
+            "id": 12,
+            "name": "Itapúa Department",
+            "capital": "Encarnación"
+        },
+        {
+            "id": 13,
+            "name": "Misiones Department",
+            "capital": "San Juan Bautista"
+        },
+        {
+            "id": 14,
+            "name": "Ñeembucú Department",
+            "capital": "Pilar"
+        },
+        {
+            "id": 15,
+            "name": "Paraguarí Department",
+            "capital": "Paraguarí"
+        },
+        {
+            "id": 16,
+            "name": "Presidente Hayes Department",
+            "capital": "Villa Hayes"
+        },
+        {
+            "id": 17,
+            "name": "San Pedro Department",
+            "capital": "San Pedro de Ycuamandiyú"
+        }
+    ]
+}

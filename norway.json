@@ -1,0 +1,70 @@
+{
+    "id": "NOR",
+    "name": {
+        "eng": "Norway",
+        "spa": "Noruega"
+    },
+    "prefix": "+47",
+    "languages": [
+        "Norwegian"
+    ],
+    "numberProvinces": 11,
+    "capital": "Oslo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Agder",
+            "capital": "Kristiansand"
+        },
+        {
+            "id": 2,
+            "name": "Innlandet",
+            "capital": "Hamar"
+        },
+        {
+            "id": 3,
+            "name": "Møre og Romsdal",
+            "capital": "Molde"
+        },
+        {
+            "id": 4,
+            "name": "Nordland",
+            "capital": "Bodø"
+        },
+        {
+            "id": 5,
+            "name": "Oslo",
+            "capital": "Oslo"
+        },
+        {
+            "id": 6,
+            "name": "Rogaland",
+            "capital": "Stavanger"
+        },
+        {
+            "id": 7,
+            "name": "Troms og Finnmark",
+            "capital": "Tromsø"
+        },
+        {
+            "id": 8,
+            "name": "Trøndelag",
+            "capital": "Steinkjer"
+        },
+        {
+            "id": 9,
+            "name": "Vestfold og Telemark",
+            "capital": "Tønsberg"
+        },
+        {
+            "id": 10,
+            "name": "Vestland",
+            "capital": "Bergen"
+        },
+        {
+            "id": 11,
+            "name": "Viken",
+            "capital": "Oslo"
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "id": "GMB",
+    "name": {
+        "eng": "Gambia",
+        "spa": "Gambia"
+    },
+    "prefix": "+220",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 5,
+    "capital": "Banjul",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central River Division",
+            "capital": "Janjanbureh"
+        },
+        {
+            "id": 2,
+            "name": "Lower River Division",
+            "capital": "Mansa Konko"
+        },
+        {
+            "id": 3,
+            "name": "North Bank Division",
+            "capital": "Kerewan"
+        },
+        {
+            "id": 4,
+            "name": "Upper River Division",
+            "capital": "Basse Santa Su"
+        },
+        {
+            "id": 5,
+            "name": "Western Division",
+            "capital": "Brikama"
+        }
+    ]
+}

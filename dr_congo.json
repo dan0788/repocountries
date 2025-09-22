@@ -1,0 +1,145 @@
+{
+    "id": "COD",
+    "name": {
+        "eng": "DR Congo",
+        "spa": "República Democrática del Congo"
+    },
+    "prefix": "+243",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 26,
+    "capital": "Kinshasa",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bas-Uélé",
+            "capital": "Buta"
+        },
+        {
+            "id": 2,
+            "name": "Équateur",
+            "capital": "Mbandaka"
+        },
+        {
+            "id": 3,
+            "name": "Haut-Katanga",
+            "capital": "Lubumbashi"
+        },
+        {
+            "id": 4,
+            "name": "Haut-Lomami",
+            "capital": "Kamina"
+        },
+        {
+            "id": 5,
+            "name": "Haut-Uélé",
+            "capital": "Isiro"
+        },
+        {
+            "id": 6,
+            "name": "Ituri",
+            "capital": "Bunia"
+        },
+        {
+            "id": 7,
+            "name": "Kasaï",
+            "capital": "Tshikapa"
+        },
+        {
+            "id": 8,
+            "name": "Kasaï-Central",
+            "capital": "Kananga"
+        },
+        {
+            "id": 9,
+            "name": "Kasaï-Oriental",
+            "capital": "Mbuji-Mayi"
+        },
+        {
+            "id": 10,
+            "name": "Kinshasa",
+            "capital": "Kinshasa"
+        },
+        {
+            "id": 11,
+            "name": "Kongo Central",
+            "capital": "Matadi"
+        },
+        {
+            "id": 12,
+            "name": "Kwango",
+            "capital": "Kenge"
+        },
+        {
+            "id": 13,
+            "name": "Kwilu",
+            "capital": "Bandundu"
+        },
+        {
+            "id": 14,
+            "name": "Lomami",
+            "capital": "Kabinda"
+        },
+        {
+            "id": 15,
+            "name": "Lualaba",
+            "capital": "Kolwezi"
+        },
+        {
+            "id": 16,
+            "name": "Mai-Ndombe",
+            "capital": "Inongo"
+        },
+        {
+            "id": 17,
+            "name": "Maniema",
+            "capital": "Kindu"
+        },
+        {
+            "id": 18,
+            "name": "Mongala",
+            "capital": "Lisala"
+        },
+        {
+            "id": 19,
+            "name": "Nord-Kivu",
+            "capital": "Goma"
+        },
+        {
+            "id": 20,
+            "name": "Nord-Ubangi",
+            "capital": "Gbadolite"
+        },
+        {
+            "id": 21,
+            "name": "Sankuru",
+            "capital": "Lodja"
+        },
+        {
+            "id": 22,
+            "name": "Sud-Kivu",
+            "capital": "Bukavu"
+        },
+        {
+            "id": 23,
+            "name": "Sud-Ubangi",
+            "capital": "Gemena"
+        },
+        {
+            "id": 24,
+            "name": "Tanganyika",
+            "capital": "Kalemie"
+        },
+        {
+            "id": 25,
+            "name": "Tshopo",
+            "capital": "Kisangani"
+        },
+        {
+            "id": 26,
+            "name": "Tshuapa",
+            "capital": "Boende"
+        }
+    ]
+}

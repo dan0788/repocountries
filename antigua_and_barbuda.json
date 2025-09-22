@@ -1,0 +1,45 @@
+{
+    "id": "ATG",
+    "name": {
+        "eng": "Antigua and Barbuda",
+        "spa": "Antigua y Barbuda"
+    },
+    "prefix": "+1-268",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 6,
+    "capital": "Saint John's",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Saint George",
+            "capital": "Piggots"
+        },
+        {
+            "id": 2,
+            "name": "Saint John",
+            "capital": "Saint John's"
+        },
+        {
+            "id": 3,
+            "name": "Saint Mary",
+            "capital": "Bolands"
+        },
+        {
+            "id": 4,
+            "name": "Saint Paul",
+            "capital": "Falmouth Harbour"
+        },
+        {
+            "id": 5,
+            "name": "Saint Peter",
+            "capital": "Parham"
+        },
+        {
+            "id": 6,
+            "name": "Saint Philip",
+            "capital": "Freetown"
+        }
+    ]
+}

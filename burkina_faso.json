@@ -1,0 +1,240 @@
+{
+    "id": "BFA",
+    "name": {
+        "eng": "Burkina Faso",
+        "spa": "Burkina Faso"
+    },
+    "prefix": "+226",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 45,
+    "capital": "Ouagadougou",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Balé",
+            "capital": "Boromo"
+        },
+        {
+            "id": 2,
+            "name": "Bam",
+            "capital": "Kongoussi"
+        },
+        {
+            "id": 3,
+            "name": "Banwa",
+            "capital": "Solenzo"
+        },
+        {
+            "id": 4,
+            "name": "Bazèga",
+            "capital": "Kombissiri"
+        },
+        {
+            "id": 5,
+            "name": "Bougouriba",
+            "capital": "Diébougou"
+        },
+        {
+            "id": 6,
+            "name": "Boulgou",
+            "capital": "Tenkodogo"
+        },
+        {
+            "id": 7,
+            "name": "Boulkiemdé",
+            "capital": "Koudougou"
+        },
+        {
+            "id": 8,
+            "name": "Comoé",
+            "capital": "Banfora"
+        },
+        {
+            "id": 9,
+            "name": "Ganzourgou",
+            "capital": "Zorgho"
+        },
+        {
+            "id": 10,
+            "name": "Gnagna",
+            "capital": "Bogandé"
+        },
+        {
+            "id": 11,
+            "name": "Gourma",
+            "capital": "Fada N'gourma"
+        },
+        {
+            "id": 12,
+            "name": "Houet",
+            "capital": "Bobo-Dioulasso"
+        },
+        {
+            "id": 13,
+            "name": "Ioba",
+            "capital": "Dano"
+        },
+        {
+            "id": 14,
+            "name": "Kadiogo",
+            "capital": "Ouagadougou"
+        },
+        {
+            "id": 15,
+            "name": "Kénédougou",
+            "capital": "Orodara"
+        },
+        {
+            "id": 16,
+            "name": "Komondjari",
+            "capital": "Gayéri"
+        },
+        {
+            "id": 17,
+            "name": "Kompienga",
+            "capital": "Pama"
+        },
+        {
+            "id": 18,
+            "name": "Kossi",
+            "capital": "Nouna"
+        },
+        {
+            "id": 19,
+            "name": "Koulpélogo",
+            "capital": "Ouargaye"
+        },
+        {
+            "id": 20,
+            "name": "Kouritenga",
+            "capital": "Koupéla"
+        },
+        {
+            "id": 21,
+            "name": "Kourwéogo",
+            "capital": "Boussé"
+        },
+        {
+            "id": 22,
+            "name": "Léraba",
+            "capital": "Sindou"
+        },
+        {
+            "id": 23,
+            "name": "Loroum",
+            "capital": "Titao"
+        },
+        {
+            "id": 24,
+            "name": "Mouhoun",
+            "capital": "Dédougou"
+        },
+        {
+            "id": 25,
+            "name": "Nahouri",
+            "capital": "Pô"
+        },
+        {
+            "id": 26,
+            "name": "Namentenga",
+            "capital": "Boulsa"
+        },
+        {
+            "id": 27,
+            "name": "Nayala",
+            "capital": "Toma"
+        },
+        {
+            "id": 28,
+            "name": "Noumbiel",
+            "capital": "Batié"
+        },
+        {
+            "id": 29,
+            "name": "Oubritenga",
+            "capital": "Ziniaré"
+        },
+        {
+            "id": 30,
+            "name": "Oudalan",
+            "capital": "Gorom-Gorom"
+        },
+        {
+            "id": 31,
+            "name": "Passoré",
+            "capital": "Yako"
+        },
+        {
+            "id": 32,
+            "name": "Poni",
+            "capital": "Gaoua"
+        },
+        {
+            "id": 33,
+            "name": "Sanguié",
+            "capital": "Réo"
+        },
+        {
+            "id": 34,
+            "name": "Sanmatenga",
+            "capital": "Kaya"
+        },
+        {
+            "id": 35,
+            "name": "Séno",
+            "capital": "Dori"
+        },
+        {
+            "id": 36,
+            "name": "Sissili",
+            "capital": "Léo"
+        },
+        {
+            "id": 37,
+            "name": "Soum",
+            "capital": "Djibo"
+        },
+        {
+            "id": 38,
+            "name": "Sourou",
+            "capital": "Tougan"
+        },
+        {
+            "id": 39,
+            "name": "Tapoa",
+            "capital": "Diapaga"
+        },
+        {
+            "id": 40,
+            "name": "Tuy",
+            "capital": "Houndé"
+        },
+        {
+            "id": 41,
+            "name": "Yagha",
+            "capital": "Sebba"
+        },
+        {
+            "id": 42,
+            "name": "Yatenga",
+            "capital": "Ouahigouya"
+        },
+        {
+            "id": 43,
+            "name": "Ziro",
+            "capital": "Sapouy"
+        },
+        {
+            "id": 44,
+            "name": "Zondoma",
+            "capital": "Gourcy"
+        },
+        {
+            "id": 45,
+            "name": "Zoundwéogo",
+            "capital": "Manga"
+        }
+    ]
+}

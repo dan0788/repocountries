@@ -1,0 +1,14 @@
+{
+    "id": "GGY",
+    "name": {
+        "eng": "Guernsey",
+        "spa": "Guernsey"
+    },
+    "prefix": "+44",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Saint Peter Port",
+    "provinces": []
+}

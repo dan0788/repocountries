@@ -1,0 +1,85 @@
+{
+    "id": "NAM",
+    "name": {
+        "eng": "Namibia",
+        "spa": "Namibia"
+    },
+    "prefix": "+264",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 14,
+    "capital": "Windhoek",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Erongo Region",
+            "capital": "Swakopmund"
+        },
+        {
+            "id": 2,
+            "name": "Hardap Region",
+            "capital": "Mariental"
+        },
+        {
+            "id": 3,
+            "name": "Karas Region",
+            "capital": "Keetmanshoop"
+        },
+        {
+            "id": 4,
+            "name": "Kavango East Region",
+            "capital": "Rundu"
+        },
+        {
+            "id": 5,
+            "name": "Kavango West Region",
+            "capital": "Nkurenkuru"
+        },
+        {
+            "id": 6,
+            "name": "Khomas Region",
+            "capital": "Windhoek"
+        },
+        {
+            "id": 7,
+            "name": "Kunene Region",
+            "capital": "Opuwo"
+        },
+        {
+            "id": 8,
+            "name": "Ohangwena Region",
+            "capital": "Eenhana"
+        },
+        {
+            "id": 9,
+            "name": "Omaheke Region",
+            "capital": "Gobabis"
+        },
+        {
+            "id": 10,
+            "name": "Omusati Region",
+            "capital": "Outapi"
+        },
+        {
+            "id": 11,
+            "name": "Oshana Region",
+            "capital": "Oshakati"
+        },
+        {
+            "id": 12,
+            "name": "Oshikoto Region",
+            "capital": "Omuthiya"
+        },
+        {
+            "id": 13,
+            "name": "Otjozondjupa Region",
+            "capital": "Otjiwarongo"
+        },
+        {
+            "id": 14,
+            "name": "Zambezi Region",
+            "capital": "Katima Mulilo"
+        }
+    ]
+}

@@ -1,0 +1,127 @@
+{
+    "id": "PNG",
+    "name": {
+        "eng": "Papua New Guinea",
+        "spa": "Papúa Nueva Guinea"
+    },
+    "prefix": "+675",
+    "languages": [
+        "Tok Pisin",
+        "Hiri Motu",
+        "English"
+    ],
+    "numberProvinces": 22,
+    "capital": "Port Moresby",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central Province",
+            "capital": "Port Moresby"
+        },
+        {
+            "id": 2,
+            "name": "Chimbu Province",
+            "capital": "Kundiawa"
+        },
+        {
+            "id": 3,
+            "name": "East New Britain Province",
+            "capital": "Kokopo"
+        },
+        {
+            "id": 4,
+            "name": "East Sepik Province",
+            "capital": "Wewak"
+        },
+        {
+            "id": 5,
+            "name": "Enga Province",
+            "capital": "Wabag"
+        },
+        {
+            "id": 6,
+            "name": "Gulf Province",
+            "capital": "Kerema"
+        },
+        {
+            "id": 7,
+            "name": "Hela Province",
+            "capital": "Tari"
+        },
+        {
+            "id": 8,
+            "name": "Jiwaka Province",
+            "capital": "Banz"
+        },
+        {
+            "id": 9,
+            "name": "Madang Province",
+            "capital": "Madang"
+        },
+        {
+            "id": 10,
+            "name": "Manus Province",
+            "capital": "Lorengau"
+        },
+        {
+            "id": 11,
+            "name": "Milne Bay Province",
+            "capital": "Alotau"
+        },
+        {
+            "id": 12,
+            "name": "Morobe Province",
+            "capital": "Lae"
+        },
+        {
+            "id": 13,
+            "name": "New Ireland Province",
+            "capital": "Kavieng"
+        },
+        {
+            "id": 14,
+            "name": "Oro Province",
+            "capital": "Popondetta"
+        },
+        {
+            "id": 15,
+            "name": "Southern Highlands Province",
+            "capital": "Mendi"
+        },
+        {
+            "id": 16,
+            "name": "Western Province",
+            "capital": "Daru"
+        },
+        {
+            "id": 17,
+            "name": "Western Highlands Province",
+            "capital": "Mount Hagen"
+        },
+        {
+            "id": 18,
+            "name": "West New Britain Province",
+            "capital": "Kimbe"
+        },
+        {
+            "id": 19,
+            "name": "Sandaun Province",
+            "capital": "Vanimo"
+        },
+        {
+            "id": 20,
+            "name": "National Capital District",
+            "capital": "Port Moresby"
+        },
+        {
+            "id": 21,
+            "name": "Bougainville",
+            "capital": "Buka"
+        },
+        {
+            "id": 22,
+            "name": "Hela Province",
+            "capital": "Tari"
+        }
+    ]
+}

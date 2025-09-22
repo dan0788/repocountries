@@ -1,0 +1,81 @@
+{
+    "id": "TLS",
+    "name": {
+        "eng": "Timor-Leste",
+        "spa": "Timor Oriental"
+    },
+    "prefix": "+670",
+    "languages": [
+        "Tetum",
+        "Portuguese"
+    ],
+    "numberProvinces": 13,
+    "capital": "Dili",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aileu Municipality",
+            "capital": "Aileu"
+        },
+        {
+            "id": 2,
+            "name": "Ainaro Municipality",
+            "capital": "Ainaro"
+        },
+        {
+            "id": 3,
+            "name": "Baucau Municipality",
+            "capital": "Baucau"
+        },
+        {
+            "id": 4,
+            "name": "Bobonaro Municipality",
+            "capital": "Maliana"
+        },
+        {
+            "id": 5,
+            "name": "Cova Lima Municipality",
+            "capital": "Suai"
+        },
+        {
+            "id": 6,
+            "name": "Dili Municipality",
+            "capital": "Dili"
+        },
+        {
+            "id": 7,
+            "name": "Ermera Municipality",
+            "capital": "Gleno"
+        },
+        {
+            "id": 8,
+            "name": "Lautém Municipality",
+            "capital": "Lospalos"
+        },
+        {
+            "id": 9,
+            "name": "Liquiçá Municipality",
+            "capital": "Liquiçá"
+        },
+        {
+            "id": 10,
+            "name": "Manatuto Municipality",
+            "capital": "Laleia"
+        },
+        {
+            "id": 11,
+            "name": "Manufahi Municipality",
+            "capital": "Same"
+        },
+        {
+            "id": 12,
+            "name": "Oecusse Municipality",
+            "capital": "Pante Macassar"
+        },
+        {
+            "id": 13,
+            "name": "Viqueque Municipality",
+            "capital": "Viqueque"
+        }
+    ]
+}

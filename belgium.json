@@ -1,0 +1,67 @@
+{
+    "id": "BEL",
+    "name": {
+        "eng": "Belgium",
+        "spa": "Bélgica"
+    },
+    "prefix": "+32",
+    "languages": [
+        "Dutch",
+        "French",
+        "German"
+    ],
+    "numberProvinces": 10,
+    "capital": "Brussels",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Antwerp",
+            "capital": "Antwerp"
+        },
+        {
+            "id": 2,
+            "name": "East Flanders",
+            "capital": "Ghent"
+        },
+        {
+            "id": 3,
+            "name": "Flemish Brabant",
+            "capital": "Leuven"
+        },
+        {
+            "id": 4,
+            "name": "Hainaut",
+            "capital": "Mons"
+        },
+        {
+            "id": 5,
+            "name": "Liège",
+            "capital": "Liège"
+        },
+        {
+            "id": 6,
+            "name": "Limburg",
+            "capital": "Hasselt"
+        },
+        {
+            "id": 7,
+            "name": "Luxembourg",
+            "capital": "Arlon"
+        },
+        {
+            "id": 8,
+            "name": "Namur",
+            "capital": "Namur"
+        },
+        {
+            "id": 9,
+            "name": "Walloon Brabant",
+            "capital": "Wavre"
+        },
+        {
+            "id": 10,
+            "name": "West Flanders",
+            "capital": "Bruges"
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "id": "BEN",
+    "name": {
+        "eng": "Benin",
+        "spa": "Benín"
+    },
+    "prefix": "+229",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 12,
+    "capital": "Porto-Novo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alibori",
+            "capital": "Kandi"
+        },
+        {
+            "id": 2,
+            "name": "Atakora",
+            "capital": "Natitingou"
+        },
+        {
+            "id": 3,
+            "name": "Atlantique",
+            "capital": "Ouidah"
+        },
+        {
+            "id": 4,
+            "name": "Borgou",
+            "capital": "Parakou"
+        },
+        {
+            "id": 5,
+            "name": "Collines",
+            "capital": "Savalou"
+        },
+        {
+            "id": 6,
+            "name": "Kouffo",
+            "capital": "Dogbo-Tota"
+        },
+        {
+            "id": 7,
+            "name": "Donga",
+            "capital": "Djougou"
+        },
+        {
+            "id": 8,
+            "name": "Littoral",
+            "capital": "Cotonou"
+        },
+        {
+            "id": 9,
+            "name": "Mono",
+            "capital": "Lokossa"
+        },
+        {
+            "id": 10,
+            "name": "Ouémé",
+            "capital": "Porto-Novo"
+        },
+        {
+            "id": 11,
+            "name": "Plateau",
+            "capital": "Sakété"
+        },
+        {
+            "id": 12,
+            "name": "Zou",
+            "capital": "Abomey"
+        }
+    ]
+}

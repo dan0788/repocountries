@@ -1,0 +1,135 @@
+{
+    "id": "TUN",
+    "name": {
+        "eng": "Tunisia",
+        "spa": "Túnez"
+    },
+    "prefix": "+216",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 24,
+    "capital": "Tunis",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ariana Governorate",
+            "capital": "Ariana"
+        },
+        {
+            "id": 2,
+            "name": "Béja Governorate",
+            "capital": "Béja"
+        },
+        {
+            "id": 3,
+            "name": "Ben Arous Governorate",
+            "capital": "Ben Arous"
+        },
+        {
+            "id": 4,
+            "name": "Bizerte Governorate",
+            "capital": "Bizerte"
+        },
+        {
+            "id": 5,
+            "name": "Gabès Governorate",
+            "capital": "Gabès"
+        },
+        {
+            "id": 6,
+            "name": "Gafsa Governorate",
+            "capital": "Gafsa"
+        },
+        {
+            "id": 7,
+            "name": "Jendouba Governorate",
+            "capital": "Jendouba"
+        },
+        {
+            "id": 8,
+            "name": "Kairouan Governorate",
+            "capital": "Kairouan"
+        },
+        {
+            "id": 9,
+            "name": "Kasserine Governorate",
+            "capital": "Kasserine"
+        },
+        {
+            "id": 10,
+            "name": "Kebili Governorate",
+            "capital": "Kebili"
+        },
+        {
+            "id": 11,
+            "name": "Kef Governorate",
+            "capital": "El Kef"
+        },
+        {
+            "id": 12,
+            "name": "Mahdia Governorate",
+            "capital": "Mahdia"
+        },
+        {
+            "id": 13,
+            "name": "Manouba Governorate",
+            "capital": "Manouba"
+        },
+        {
+            "id": 14,
+            "name": "Medenine Governorate",
+            "capital": "Medenine"
+        },
+        {
+            "id": 15,
+            "name": "Monastir Governorate",
+            "capital": "Monastir"
+        },
+        {
+            "id": 16,
+            "name": "Nabeul Governorate",
+            "capital": "Nabeul"
+        },
+        {
+            "id": 17,
+            "name": "Sfax Governorate",
+            "capital": "Sfax"
+        },
+        {
+            "id": 18,
+            "name": "Sidi Bouzid Governorate",
+            "capital": "Sidi Bouzid"
+        },
+        {
+            "id": 19,
+            "name": "Siliana Governorate",
+            "capital": "Siliana"
+        },
+        {
+            "id": 20,
+            "name": "Sousse Governorate",
+            "capital": "Sousse"
+        },
+        {
+            "id": 21,
+            "name": "Tataouine Governorate",
+            "capital": "Tataouine"
+        },
+        {
+            "id": 22,
+            "name": "Tozeur Governorate",
+            "capital": "Tozeur"
+        },
+        {
+            "id": 23,
+            "name": "Tunis Governorate",
+            "capital": "Tunis"
+        },
+        {
+            "id": 24,
+            "name": "Zaghouan Governorate",
+            "capital": "Zaghouan"
+        }
+    ]
+}

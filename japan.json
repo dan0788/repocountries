@@ -1,0 +1,250 @@
+{
+    "id": "JPN",
+    "name": {
+        "eng": "Japan",
+        "spa": "Japón"
+    },
+    "prefix": "+81",
+    "languages": [
+        "Japanese"
+    ],
+    "numberProvinces": 47,
+    "capital": "Tokyo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aichi Prefecture",
+            "capital": "Nagoya"
+        },
+        {
+            "id": 2,
+            "name": "Akita Prefecture",
+            "capital": "Akita"
+        },
+        {
+            "id": 3,
+            "name": "Aomori Prefecture",
+            "capital": "Aomori"
+        },
+        {
+            "id": 4,
+            "name": "Chiba Prefecture",
+            "capital": "Chiba"
+        },
+        {
+            "id": 5,
+            "name": "Ehime Prefecture",
+            "capital": "Matsuyama"
+        },
+        {
+            "id": 6,
+            "name": "Fukui Prefecture",
+            "capital": "Fukui"
+        },
+        {
+            "id": 7,
+            "name": "Fukuoka Prefecture",
+            "capital": "Fukuoka"
+        },
+        {
+            "id": 8,
+            "name": "Fukushima Prefecture",
+            "capital": "Fukushima"
+        },
+        {
+            "id": 9,
+            "name": "Gifu Prefecture",
+            "capital": "Gifu"
+        },
+        {
+            "id": 10,
+            "name": "Gunma Prefecture",
+            "capital": "Maebashi"
+        },
+        {
+            "id": 11,
+            "name": "Hiroshima Prefecture",
+            "capital": "Hiroshima"
+        },
+        {
+            "id": 12,
+            "name": "Hokkaido Prefecture",
+            "capital": "Sapporo"
+        },
+        {
+            "id": 13,
+            "name": "Hyōgo Prefecture",
+            "capital": "Kobe"
+        },
+        {
+            "id": 14,
+            "name": "Ibaraki Prefecture",
+            "capital": "Mito"
+        },
+        {
+            "id": 15,
+            "name": "Ishikawa Prefecture",
+            "capital": "Kanazawa"
+        },
+        {
+            "id": 16,
+            "name": "Iwate Prefecture",
+            "capital": "Morioka"
+        },
+        {
+            "id": 17,
+            "name": "Kagawa Prefecture",
+            "capital": "Takamatsu"
+        },
+        {
+            "id": 18,
+            "name": "Kagoshima Prefecture",
+            "capital": "Kagoshima"
+        },
+        {
+            "id": 19,
+            "name": "Kanagawa Prefecture",
+            "capital": "Yokohama"
+        },
+        {
+            "id": 20,
+            "name": "Kōchi Prefecture",
+            "capital": "Kōchi"
+        },
+        {
+            "id": 21,
+            "name": "Kumamoto Prefecture",
+            "capital": "Kumamoto"
+        },
+        {
+            "id": 22,
+            "name": "Kyoto Prefecture",
+            "capital": "Kyoto"
+        },
+        {
+            "id": 23,
+            "name": "Mie Prefecture",
+            "capital": "Tsu"
+        },
+        {
+            "id": 24,
+            "name": "Miyagi Prefecture",
+            "capital": "Sendai"
+        },
+        {
+            "id": 25,
+            "name": "Miyazaki Prefecture",
+            "capital": "Miyazaki"
+        },
+        {
+            "id": 26,
+            "name": "Nagano Prefecture",
+            "capital": "Nagano"
+        },
+        {
+            "id": 27,
+            "name": "Nagasaki Prefecture",
+            "capital": "Nagasaki"
+        },
+        {
+            "id": 28,
+            "name": "Nara Prefecture",
+            "capital": "Nara"
+        },
+        {
+            "id": 29,
+            "name": "Niigata Prefecture",
+            "capital": "Niigata"
+        },
+        {
+            "id": 30,
+            "name": "Oita Prefecture",
+            "capital": "Oita"
+        },
+        {
+            "id": 31,
+            "name": "Okayama Prefecture",
+            "capital": "Okayama"
+        },
+        {
+            "id": 32,
+            "name": "Okinawa Prefecture",
+            "capital": "Naha"
+        },
+        {
+            "id": 33,
+            "name": "Osaka Prefecture",
+            "capital": "Osaka"
+        },
+        {
+            "id": 34,
+            "name": "Saga Prefecture",
+            "capital": "Saga"
+        },
+        {
+            "id": 35,
+            "name": "Saitama Prefecture",
+            "capital": "Saitama"
+        },
+        {
+            "id": 36,
+            "name": "Shiga Prefecture",
+            "capital": "Ōtsu"
+        },
+        {
+            "id": 37,
+            "name": "Shimane Prefecture",
+            "capital": "Matsue"
+        },
+        {
+            "id": 38,
+            "name": "Shizuoka Prefecture",
+            "capital": "Shizuoka"
+        },
+        {
+            "id": 39,
+            "name": "Tochigi Prefecture",
+            "capital": "Utsunomiya"
+        },
+        {
+            "id": 40,
+            "name": "Tokushima Prefecture",
+            "capital": "Tokushima"
+        },
+        {
+            "id": 41,
+            "name": "Tokyo Prefecture",
+            "capital": "Tokyo"
+        },
+        {
+            "id": 42,
+            "name": "Tottori Prefecture",
+            "capital": "Tottori"
+        },
+        {
+            "id": 43,
+            "name": "Toyama Prefecture",
+            "capital": "Toyama"
+        },
+        {
+            "id": 44,
+            "name": "Wakayama Prefecture",
+            "capital": "Wakayama"
+        },
+        {
+            "id": 45,
+            "name": "Yamagata Prefecture",
+            "capital": "Yamagata"
+        },
+        {
+            "id": 46,
+            "name": "Yamaguchi Prefecture",
+            "capital": "Yamaguchi"
+        },
+        {
+            "id": 47,
+            "name": "Yamanashi Prefecture",
+            "capital": "Kofu"
+        }
+    ]
+}

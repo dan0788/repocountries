@@ -1,0 +1,65 @@
+{
+    "id": "GUY",
+    "name": {
+        "eng": "Guyana",
+        "spa": "Guyana"
+    },
+    "prefix": "+592",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 10,
+    "capital": "Georgetown",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Barima-Waini",
+            "capital": "Mabaruma"
+        },
+        {
+            "id": 2,
+            "name": "Cuyuni-Mazaruni",
+            "capital": "Bartica"
+        },
+        {
+            "id": 3,
+            "name": "Demerara-Mahaica",
+            "capital": "Triumph"
+        },
+        {
+            "id": 4,
+            "name": "East Berbice-Corentyne",
+            "capital": "New Amsterdam"
+        },
+        {
+            "id": 5,
+            "name": "Essequibo Islands-West Demerara",
+            "capital": "Parika"
+        },
+        {
+            "id": 6,
+            "name": "Mahaica-Berbice",
+            "capital": "Fort Wellington"
+        },
+        {
+            "id": 7,
+            "name": "Pomeroon-Supenaam",
+            "capital": "Anna Regina"
+        },
+        {
+            "id": 8,
+            "name": "Potaro-Siparuni",
+            "capital": "Mahdia"
+        },
+        {
+            "id": 9,
+            "name": "Upper Demerara-Berbice",
+            "capital": "Linden"
+        },
+        {
+            "id": 10,
+            "name": "Upper Takutu-Upper Essequibo",
+            "capital": "Lethem"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "id": "GRL",
+    "name": {
+        "eng": "Greenland",
+        "spa": "Groenlandia"
+    },
+    "prefix": "+299",
+    "languages": [
+        "Greenlandic",
+        "Danish"
+    ],
+    "numberProvinces": 5,
+    "capital": "Nuuk",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Avannaata",
+            "capital": "Ilulissat"
+        },
+        {
+            "id": 2,
+            "name": "Kujalleq",
+            "capital": "Qaqortoq"
+        },
+        {
+            "id": 3,
+            "name": "Qeqertalik",
+            "capital": "Aasiaat"
+        },
+        {
+            "id": 4,
+            "name": "Qeqqata",
+            "capital": "Sisimiut"
+        },
+        {
+            "id": 5,
+            "name": "Sermersooq",
+            "capital": "Nuuk"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "id": "REU",
+    "name": {
+        "eng": "Réunion",
+        "spa": "Reunión"
+    },
+    "prefix": "+262",
+    "languages": [
+        "French",
+        "Réunion Creole"
+    ],
+    "numberProvinces": 4,
+    "capital": "Saint-Denis",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Arrondissement of Saint-Benoît",
+            "capital": "Saint-Benoît"
+        },
+        {
+            "id": 2,
+            "name": "Arrondissement of Saint-Denis",
+            "capital": "Saint-Denis"
+        },
+        {
+            "id": 3,
+            "name": "Arrondissement of Saint-Paul",
+            "capital": "Saint-Paul"
+        },
+        {
+            "id": 4,
+            "name": "Arrondissement of Saint-Pierre",
+            "capital": "Saint-Pierre"
+        }
+    ]
+}

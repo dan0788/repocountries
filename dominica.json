@@ -1,0 +1,65 @@
+{
+    "id": "DMA",
+    "name": {
+        "eng": "Dominica",
+        "spa": "Dominica"
+    },
+    "prefix": "+1-767",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 10,
+    "capital": "Roseau",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Saint Andrew Parish",
+            "capital": "Marigot"
+        },
+        {
+            "id": 2,
+            "name": "Saint David Parish",
+            "capital": "Grand Fond"
+        },
+        {
+            "id": 3,
+            "name": "Saint George Parish",
+            "capital": "Roseau"
+        },
+        {
+            "id": 4,
+            "name": "Saint John Parish",
+            "capital": "Portsmouth"
+        },
+        {
+            "id": 5,
+            "name": "Saint Joseph Parish",
+            "capital": "Saint Joseph"
+        },
+        {
+            "id": 6,
+            "name": "Saint Luke Parish",
+            "capital": "Pointe Michel"
+        },
+        {
+            "id": 7,
+            "name": "Saint Mark Parish",
+            "capital": "Soufrière"
+        },
+        {
+            "id": 8,
+            "name": "Saint Patrick Parish",
+            "capital": "Berekua"
+        },
+        {
+            "id": 9,
+            "name": "Saint Paul Parish",
+            "capital": "Mahaut"
+        },
+        {
+            "id": 10,
+            "name": "Saint Peter Parish",
+            "capital": "Colihaut"
+        }
+    ]
+}

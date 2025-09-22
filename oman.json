@@ -1,0 +1,70 @@
+{
+    "id": "OMN",
+    "name": {
+        "eng": "Oman",
+        "spa": "Omán"
+    },
+    "prefix": "+968",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 11,
+    "capital": "Muscat",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ad Dakhiliyah Governorate",
+            "capital": "Nizwa"
+        },
+        {
+            "id": 2,
+            "name": "Ad Dhahirah Governorate",
+            "capital": "Ibri"
+        },
+        {
+            "id": 3,
+            "name": "Al Batinah North Governorate",
+            "capital": "Sohar"
+        },
+        {
+            "id": 4,
+            "name": "Al Batinah South Governorate",
+            "capital": "Rustaq"
+        },
+        {
+            "id": 5,
+            "name": "Al Buraimi Governorate",
+            "capital": "Al Buraimi"
+        },
+        {
+            "id": 6,
+            "name": "Al Wusta Governorate",
+            "capital": "Haima"
+        },
+        {
+            "id": 7,
+            "name": "Ash Sharqiyah North Governorate",
+            "capital": "Ibra"
+        },
+        {
+            "id": 8,
+            "name": "Ash Sharqiyah South Governorate",
+            "capital": "Sur"
+        },
+        {
+            "id": 9,
+            "name": "Dhofar Governorate",
+            "capital": "Salalah"
+        },
+        {
+            "id": 10,
+            "name": "Muscat Governorate",
+            "capital": "Muscat"
+        },
+        {
+            "id": 11,
+            "name": "Musandam Governorate",
+            "capital": "Khasab"
+        }
+    ]
+}

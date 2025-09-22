@@ -1,0 +1,21 @@
+{
+    "id": "PCN",
+    "name": {
+        "eng": "Pitcairn Islands",
+        "spa": "Islas Pitcairn"
+    },
+    "prefix": "+872",
+    "languages": [
+        "English",
+        "Pitkern"
+    ],
+    "numberProvinces": 1,
+    "capital": "Adamstown",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Pitcairn Island",
+            "capital": "Adamstown"
+        }
+    ]
+}

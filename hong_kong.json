@@ -1,0 +1,106 @@
+{
+    "id": "HKG",
+    "name": {
+        "eng": "Hong Kong",
+        "spa": "Hong Kong"
+    },
+    "prefix": "+852",
+    "languages": [
+        "Chinese",
+        "English"
+    ],
+    "numberProvinces": 18,
+    "capital": "Hong Kong",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central and Western",
+            "capital": "Central"
+        },
+        {
+            "id": 2,
+            "name": "Eastern",
+            "capital": "Shau Kei Wan"
+        },
+        {
+            "id": 3,
+            "name": "Southern",
+            "capital": "Aberdeen"
+        },
+        {
+            "id": 4,
+            "name": "Wan Chai",
+            "capital": "Wan Chai"
+        },
+        {
+            "id": 5,
+            "name": "Kowloon City",
+            "capital": "Kowloon City"
+        },
+        {
+            "id": 6,
+            "name": "Kwun Tong",
+            "capital": "Kwun Tong"
+        },
+        {
+            "id": 7,
+            "name": "Sham Shui Po",
+            "capital": "Sham Shui Po"
+        },
+        {
+            "id": 8,
+            "name": "Wong Tai Sin",
+            "capital": "Wong Tai Sin"
+        },
+        {
+            "id": 9,
+            "name": "Yau Tsim Mong",
+            "capital": "Mong Kok"
+        },
+        {
+            "id": 10,
+            "name": "Islands",
+            "capital": "Tung Chung"
+        },
+        {
+            "id": 11,
+            "name": "Kwai Tsing",
+            "capital": "Kwai Chung"
+        },
+        {
+            "id": 12,
+            "name": "North",
+            "capital": "Sheung Shui"
+        },
+        {
+            "id": 13,
+            "name": "Sai Kung",
+            "capital": "Sai Kung Town"
+        },
+        {
+            "id": 14,
+            "name": "Sha Tin",
+            "capital": "Sha Tin"
+        },
+        {
+            "id": 15,
+            "name": "Tai Po",
+            "capital": "Tai Po Market"
+        },
+        {
+            "id": 16,
+            "name": "Tsuen Wan",
+            "capital": "Tsuen Wan"
+        },
+        {
+            "id": 17,
+            "name": "Tuen Mun",
+            "capital": "Tuen Mun"
+        },
+        {
+            "id": 18,
+            "name": "Yuen Long",
+            "capital": "Yuen Long Town"
+        }
+    ]
+}

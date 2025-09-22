@@ -1,0 +1,45 @@
+{
+    "id": "GRD",
+    "name": {
+        "eng": "Grenada",
+        "spa": "Granada"
+    },
+    "prefix": "+1-473",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 6,
+    "capital": "St. George's",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Saint Andrew Parish",
+            "capital": "Grenville"
+        },
+        {
+            "id": 2,
+            "name": "Saint David Parish",
+            "capital": "St. David's"
+        },
+        {
+            "id": 3,
+            "name": "Saint George Parish",
+            "capital": "St. George's"
+        },
+        {
+            "id": 4,
+            "name": "Saint John Parish",
+            "capital": "Gouyave"
+        },
+        {
+            "id": 5,
+            "name": "Saint Mark Parish",
+            "capital": "Victoria"
+        },
+        {
+            "id": 6,
+            "name": "Saint Patrick Parish",
+            "capital": "Sauteurs"
+        }
+    ]
+}

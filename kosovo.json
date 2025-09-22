@@ -1,0 +1,51 @@
+{
+    "id": "XKS",
+    "name": {
+        "eng": "Kosovo",
+        "spa": "Kosovo"
+    },
+    "prefix": "+383",
+    "languages": [
+        "Albanian",
+        "Serbian"
+    ],
+    "numberProvinces": 7,
+    "capital": "Pristina",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Pristina District",
+            "capital": "Pristina"
+        },
+        {
+            "id": 2,
+            "name": "Gjakova District",
+            "capital": "Gjakova"
+        },
+        {
+            "id": 3,
+            "name": "Gjilan District",
+            "capital": "Gjilan"
+        },
+        {
+            "id": 4,
+            "name": "Mitrovica District",
+            "capital": "Mitrovica"
+        },
+        {
+            "id": 5,
+            "name": "Peja District",
+            "capital": "Peja"
+        },
+        {
+            "id": 6,
+            "name": "Prizren District",
+            "capital": "Prizren"
+        },
+        {
+            "id": 7,
+            "name": "Ferizaj District",
+            "capital": "Ferizaj"
+        }
+    ]
+}

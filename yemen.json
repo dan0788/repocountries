@@ -1,0 +1,125 @@
+{
+    "id": "YEM",
+    "name": {
+        "eng": "Yemen",
+        "spa": "Yemen"
+    },
+    "prefix": "+967",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 22,
+    "capital": "Sanaa",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Abyan Governorate",
+            "capital": "Zinjibar"
+        },
+        {
+            "id": 2,
+            "name": "Aden Governorate",
+            "capital": "Aden"
+        },
+        {
+            "id": 3,
+            "name": "Al Bayda' Governorate",
+            "capital": "Al Bayda'"
+        },
+        {
+            "id": 4,
+            "name": "Al Dhale'e Governorate",
+            "capital": "Al Dhale'"
+        },
+        {
+            "id": 5,
+            "name": "Al Hudaydah Governorate",
+            "capital": "Al Hudaydah"
+        },
+        {
+            "id": 6,
+            "name": "Al Jawf Governorate",
+            "capital": "Al Hazm"
+        },
+        {
+            "id": 7,
+            "name": "Al Mahrah Governorate",
+            "capital": "Al Ghaydah"
+        },
+        {
+            "id": 8,
+            "name": "Al Mahwit Governorate",
+            "capital": "Al Mahwit"
+        },
+        {
+            "id": 9,
+            "name": "Amanat Al Asimah Governorate",
+            "capital": "Sana'a"
+        },
+        {
+            "id": 10,
+            "name": "Amran Governorate",
+            "capital": "Amran"
+        },
+        {
+            "id": 11,
+            "name": "Dhamar Governorate",
+            "capital": "Dhamar"
+        },
+        {
+            "id": 12,
+            "name": "Hadhramaut Governorate",
+            "capital": "Al Mukalla"
+        },
+        {
+            "id": 13,
+            "name": "Hajjah Governorate",
+            "capital": "Hajjah"
+        },
+        {
+            "id": 14,
+            "name": "Ibb Governorate",
+            "capital": "Ibb"
+        },
+        {
+            "id": 15,
+            "name": "Lahij Governorate",
+            "capital": "Lahij"
+        },
+        {
+            "id": 16,
+            "name": "Ma'rib Governorate",
+            "capital": "Ma'rib"
+        },
+        {
+            "id": 17,
+            "name": "Raymah Governorate",
+            "capital": "Al Jabin"
+        },
+        {
+            "id": 18,
+            "name": "Saada Governorate",
+            "capital": "Saada"
+        },
+        {
+            "id": 19,
+            "name": "Sana'a Governorate",
+            "capital": "Sana'a"
+        },
+        {
+            "id": 20,
+            "name": "Shabwah Governorate",
+            "capital": "Ataq"
+        },
+        {
+            "id": 21,
+            "name": "Socotra Governorate",
+            "capital": "Hadibu"
+        },
+        {
+            "id": 22,
+            "name": "Taiz Governorate",
+            "capital": "Taiz"
+        }
+    ]
+}

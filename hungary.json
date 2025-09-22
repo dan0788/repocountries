@@ -1,0 +1,110 @@
+{
+    "id": "HUN",
+    "name": {
+        "eng": "Hungary",
+        "spa": "Hungría"
+    },
+    "prefix": "+36",
+    "languages": [
+        "Hungarian"
+    ],
+    "numberProvinces": 19,
+    "capital": "Budapest",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bács-Kiskun County",
+            "capital": "Kecskemét"
+        },
+        {
+            "id": 2,
+            "name": "Baranya County",
+            "capital": "Pécs"
+        },
+        {
+            "id": 3,
+            "name": "Békés County",
+            "capital": "Békéscsaba"
+        },
+        {
+            "id": 4,
+            "name": "Borsod-Abaúj-Zemplén County",
+            "capital": "Miskolc"
+        },
+        {
+            "id": 5,
+            "name": "Csongrád-Csanád County",
+            "capital": "Szeged"
+        },
+        {
+            "id": 6,
+            "name": "Fejér County",
+            "capital": "Székesfehérvár"
+        },
+        {
+            "id": 7,
+            "name": "Győr-Moson-Sopron County",
+            "capital": "Győr"
+        },
+        {
+            "id": 8,
+            "name": "Hajdú-Bihar County",
+            "capital": "Debrecen"
+        },
+        {
+            "id": 9,
+            "name": "Heves County",
+            "capital": "Eger"
+        },
+        {
+            "id": 10,
+            "name": "Jász-Nagykun-Szolnok County",
+            "capital": "Szolnok"
+        },
+        {
+            "id": 11,
+            "name": "Komárom-Esztergom County",
+            "capital": "Tatabánya"
+        },
+        {
+            "id": 12,
+            "name": "Nógrád County",
+            "capital": "Salgótarján"
+        },
+        {
+            "id": 13,
+            "name": "Pest County",
+            "capital": "Budapest"
+        },
+        {
+            "id": 14,
+            "name": "Somogy County",
+            "capital": "Kaposvár"
+        },
+        {
+            "id": 15,
+            "name": "Szabolcs-Szatmár-Bereg County",
+            "capital": "Nyíregyháza"
+        },
+        {
+            "id": 16,
+            "name": "Tolna County",
+            "capital": "Szekszárd"
+        },
+        {
+            "id": 17,
+            "name": "Vas County",
+            "capital": "Szombathely"
+        },
+        {
+            "id": 18,
+            "name": "Veszprém County",
+            "capital": "Veszprém"
+        },
+        {
+            "id": 19,
+            "name": "Zala County",
+            "capital": "Zalaegerszeg"
+        }
+    ]
+}

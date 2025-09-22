@@ -1,0 +1,86 @@
+{
+    "id": "NRU",
+    "name": {
+        "eng": "Nauru",
+        "spa": "Nauru"
+    },
+    "prefix": "+674",
+    "languages": [
+        "Nauruan",
+        "English"
+    ],
+    "numberProvinces": 14,
+    "capital": "Yaren",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aiwo District",
+            "capital": "Aiwo"
+        },
+        {
+            "id": 2,
+            "name": "Anabar District",
+            "capital": "Anabar"
+        },
+        {
+            "id": 3,
+            "name": "Anabar District",
+            "capital": "Anabar"
+        },
+        {
+            "id": 4,
+            "name": "Anetan District",
+            "capital": "Anetan"
+        },
+        {
+            "id": 5,
+            "name": "Boe District",
+            "capital": "Boe"
+        },
+        {
+            "id": 6,
+            "name": "Buada District",
+            "capital": "Buada"
+        },
+        {
+            "id": 7,
+            "name": "Denigomodu District",
+            "capital": "Denigomodu"
+        },
+        {
+            "id": 8,
+            "name": "Ewa District",
+            "capital": "Ewa"
+        },
+        {
+            "id": 9,
+            "name": "Ijuw District",
+            "capital": "Ijuw"
+        },
+        {
+            "id": 10,
+            "name": "Meneng District",
+            "capital": "Meneng"
+        },
+        {
+            "id": 11,
+            "name": "Nibok District",
+            "capital": "Nibok"
+        },
+        {
+            "id": 12,
+            "name": "Uaboe District",
+            "capital": "Uaboe"
+        },
+        {
+            "id": 13,
+            "name": "Yaren District",
+            "capital": "Yaren"
+        },
+        {
+            "id": 14,
+            "name": "Yaren District",
+            "capital": "Yaren"
+        }
+    ]
+}

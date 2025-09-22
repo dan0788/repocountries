@@ -1,0 +1,14 @@
+{
+    "id": "GLP",
+    "name": {
+        "eng": "Guadeloupe",
+        "spa": "Guadalupe"
+    },
+    "prefix": "+590",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 0,
+    "capital": "Basse-Terre",
+    "provinces": []
+}

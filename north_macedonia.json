@@ -1,0 +1,56 @@
+{
+    "id": "MKD",
+    "name": {
+        "eng": "North Macedonia",
+        "spa": "Macedonia del Norte"
+    },
+    "prefix": "+389",
+    "languages": [
+        "Macedonian",
+        "Albanian"
+    ],
+    "numberProvinces": 8,
+    "capital": "Skopje",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Eastern Region",
+            "capital": "Shtip"
+        },
+        {
+            "id": 2,
+            "name": "Northeastern Region",
+            "capital": "Kumanovo"
+        },
+        {
+            "id": 3,
+            "name": "Pelagonia Region",
+            "capital": "Bitola"
+        },
+        {
+            "id": 4,
+            "name": "Polog Region",
+            "capital": "Tetovo"
+        },
+        {
+            "id": 5,
+            "name": "Skopje Region",
+            "capital": "Skopje"
+        },
+        {
+            "id": 6,
+            "name": "Southeastern Region",
+            "capital": "Strumica"
+        },
+        {
+            "id": 7,
+            "name": "Southwestern Region",
+            "capital": "Ohrid"
+        },
+        {
+            "id": 8,
+            "name": "Vardar Region",
+            "capital": "Veles"
+        }
+    ]
+}

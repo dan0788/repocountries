@@ -1,0 +1,85 @@
+{
+    "id": "AIA",
+    "name": {
+        "eng": "Anguilla",
+        "spa": "Anguila"
+    },
+    "prefix": "+1-264",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 14,
+    "capital": "The Valley",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Blowing Point",
+            "capital": "Blowing Point"
+        },
+        {
+            "id": 2,
+            "name": "East End",
+            "capital": "East End"
+        },
+        {
+            "id": 3,
+            "name": "George Hill",
+            "capital": "George Hill"
+        },
+        {
+            "id": 4,
+            "name": "Island Harbour",
+            "capital": "Island Harbour"
+        },
+        {
+            "id": 5,
+            "name": "North Hill",
+            "capital": "North Hill"
+        },
+        {
+            "id": 6,
+            "name": "North Side",
+            "capital": "North Side"
+        },
+        {
+            "id": 7,
+            "name": "Sandy Ground",
+            "capital": "Sandy Ground"
+        },
+        {
+            "id": 8,
+            "name": "Sandy Hill",
+            "capital": "Sandy Hill"
+        },
+        {
+            "id": 9,
+            "name": "South Hill",
+            "capital": "South Hill"
+        },
+        {
+            "id": 10,
+            "name": "Stoney Ground",
+            "capital": "Stoney Ground"
+        },
+        {
+            "id": 11,
+            "name": "The Valley",
+            "capital": "The Valley"
+        },
+        {
+            "id": 12,
+            "name": "West End",
+            "capital": "West End"
+        },
+        {
+            "id": 13,
+            "name": "The Farrington",
+            "capital": "The Farrington"
+        },
+        {
+            "id": 14,
+            "name": "Long Ground",
+            "capital": "Long Ground"
+        }
+    ]
+}

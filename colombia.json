@@ -1,0 +1,175 @@
+{
+    "id": "COL",
+    "name": {
+        "eng": "Colombia",
+        "spa": "Colombia"
+    },
+    "prefix": "+57",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 32,
+    "capital": "Bogotá",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Amazonas",
+            "capital": "Leticia"
+        },
+        {
+            "id": 2,
+            "name": "Antioquia",
+            "capital": "Medellín"
+        },
+        {
+            "id": 3,
+            "name": "Arauca",
+            "capital": "Arauca"
+        },
+        {
+            "id": 4,
+            "name": "Atlántico",
+            "capital": "Barranquilla"
+        },
+        {
+            "id": 5,
+            "name": "Bolívar",
+            "capital": "Cartagena de Indias"
+        },
+        {
+            "id": 6,
+            "name": "Boyacá",
+            "capital": "Tunja"
+        },
+        {
+            "id": 7,
+            "name": "Caldas",
+            "capital": "Manizales"
+        },
+        {
+            "id": 8,
+            "name": "Caquetá",
+            "capital": "Florencia"
+        },
+        {
+            "id": 9,
+            "name": "Casanare",
+            "capital": "Yopal"
+        },
+        {
+            "id": 10,
+            "name": "Cauca",
+            "capital": "Popayán"
+        },
+        {
+            "id": 11,
+            "name": "Cesar",
+            "capital": "Valledupar"
+        },
+        {
+            "id": 12,
+            "name": "Chocó",
+            "capital": "Quibdó"
+        },
+        {
+            "id": 13,
+            "name": "Córdoba",
+            "capital": "Montería"
+        },
+        {
+            "id": 14,
+            "name": "Cundinamarca",
+            "capital": "Bogotá"
+        },
+        {
+            "id": 15,
+            "name": "Guainía",
+            "capital": "Inírida"
+        },
+        {
+            "id": 16,
+            "name": "Guaviare",
+            "capital": "San José del Guaviare"
+        },
+        {
+            "id": 17,
+            "name": "Huila",
+            "capital": "Neiva"
+        },
+        {
+            "id": 18,
+            "name": "La Guajira",
+            "capital": "Riohacha"
+        },
+        {
+            "id": 19,
+            "name": "Magdalena",
+            "capital": "Santa Marta"
+        },
+        {
+            "id": 20,
+            "name": "Meta",
+            "capital": "Villavicencio"
+        },
+        {
+            "id": 21,
+            "name": "Nariño",
+            "capital": "Pasto"
+        },
+        {
+            "id": 22,
+            "name": "Norte de Santander",
+            "capital": "Cúcuta"
+        },
+        {
+            "id": 23,
+            "name": "Putumayo",
+            "capital": "Mocoa"
+        },
+        {
+            "id": 24,
+            "name": "Quindío",
+            "capital": "Armenia"
+        },
+        {
+            "id": 25,
+            "name": "Risaralda",
+            "capital": "Pereira"
+        },
+        {
+            "id": 26,
+            "name": "San Andrés y Providencia",
+            "capital": "San Andrés"
+        },
+        {
+            "id": 27,
+            "name": "Santander",
+            "capital": "Bucaramanga"
+        },
+        {
+            "id": 28,
+            "name": "Sucre",
+            "capital": "Sincelejo"
+        },
+        {
+            "id": 29,
+            "name": "Tolima",
+            "capital": "Ibagué"
+        },
+        {
+            "id": 30,
+            "name": "Valle del Cauca",
+            "capital": "Cali"
+        },
+        {
+            "id": 31,
+            "name": "Vaupés",
+            "capital": "Mitú"
+        },
+        {
+            "id": 32,
+            "name": "Vichada",
+            "capital": "Puerto Carreño"
+        }
+    ]
+}

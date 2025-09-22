@@ -1,0 +1,31 @@
+{
+    "id": "TKL",
+    "name": {
+        "eng": "Tokelau",
+        "spa": "Tokelau"
+    },
+    "prefix": "+690",
+    "languages": [
+        "Tokelauan",
+        "English"
+    ],
+    "numberProvinces": 3,
+    "capital": "Nukunonu",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Atafu",
+            "capital": "Atafu"
+        },
+        {
+            "id": 2,
+            "name": "Fakaofo",
+            "capital": "Fakaofo"
+        },
+        {
+            "id": 3,
+            "name": "Nukunonu",
+            "capital": "Nukunonu"
+        }
+    ]
+}

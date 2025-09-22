@@ -1,0 +1,70 @@
+{
+    "id": "BRB",
+    "name": {
+        "eng": "Barbados",
+        "spa": "Barbados"
+    },
+    "prefix": "+1-246",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 11,
+    "capital": "Bridgetown",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Christ Church",
+            "capital": "Oistins"
+        },
+        {
+            "id": 2,
+            "name": "Saint Andrew",
+            "capital": "Belleplaine"
+        },
+        {
+            "id": 3,
+            "name": "Saint George",
+            "capital": "The Glebe"
+        },
+        {
+            "id": 4,
+            "name": "Saint James",
+            "capital": "Holetown"
+        },
+        {
+            "id": 5,
+            "name": "Saint John",
+            "capital": "Gall Hill"
+        },
+        {
+            "id": 6,
+            "name": "Saint Joseph",
+            "capital": "Bathsheba"
+        },
+        {
+            "id": 7,
+            "name": "Saint Lucy",
+            "capital": "Checker Hall"
+        },
+        {
+            "id": 8,
+            "name": "Saint Michael",
+            "capital": "Bridgetown"
+        },
+        {
+            "id": 9,
+            "name": "Saint Peter",
+            "capital": "Speightstown"
+        },
+        {
+            "id": 10,
+            "name": "Saint Philip",
+            "capital": "Six Cross Roads"
+        },
+        {
+            "id": 11,
+            "name": "Saint Thomas",
+            "capital": "Hillaby"
+        }
+    ]
+}

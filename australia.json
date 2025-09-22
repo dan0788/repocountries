@@ -1,0 +1,45 @@
+{
+    "id": "AUS",
+    "name": {
+        "eng": "Australia",
+        "spa": "Australia"
+    },
+    "prefix": "+61",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 6,
+    "capital": "Canberra",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "New South Wales",
+            "capital": "Sydney"
+        },
+        {
+            "id": 2,
+            "name": "Victoria",
+            "capital": "Melbourne"
+        },
+        {
+            "id": 3,
+            "name": "Queensland",
+            "capital": "Brisbane"
+        },
+        {
+            "id": 4,
+            "name": "South Australia",
+            "capital": "Adelaide"
+        },
+        {
+            "id": 5,
+            "name": "Western Australia",
+            "capital": "Perth"
+        },
+        {
+            "id": 6,
+            "name": "Tasmania",
+            "capital": "Hobart"
+        }
+    ]
+}

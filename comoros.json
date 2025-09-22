@@ -1,0 +1,32 @@
+{
+    "id": "COM",
+    "name": {
+        "eng": "Comoros",
+        "spa": "Comoras"
+    },
+    "prefix": "+269",
+    "languages": [
+        "Arabic",
+        "Comorian",
+        "French"
+    ],
+    "numberProvinces": 3,
+    "capital": "Moroni",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Anjouan",
+            "capital": "Mutsamudu"
+        },
+        {
+            "id": 2,
+            "name": "Grande Comore",
+            "capital": "Moroni"
+        },
+        {
+            "id": 3,
+            "name": "Mohéli",
+            "capital": "Fomboni"
+        }
+    ]
+}

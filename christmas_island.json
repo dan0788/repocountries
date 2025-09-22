@@ -1,0 +1,14 @@
+{
+    "id": "CXR",
+    "name": {
+        "eng": "Christmas Island",
+        "spa": "Isla de Navidad"
+    },
+    "prefix": "+61",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Flying Fish Cove",
+    "provinces": []
+}

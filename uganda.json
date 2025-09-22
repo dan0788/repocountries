@@ -1,0 +1,36 @@
+{
+    "id": "UGA",
+    "name": {
+        "eng": "Uganda",
+        "spa": "Uganda"
+    },
+    "prefix": "+256",
+    "languages": [
+        "English",
+        "Swahili"
+    ],
+    "numberProvinces": 4,
+    "capital": "Kampala",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central Region",
+            "capital": "Kampala"
+        },
+        {
+            "id": 2,
+            "name": "Eastern Region",
+            "capital": "Jinja"
+        },
+        {
+            "id": 3,
+            "name": "Northern Region",
+            "capital": "Gulu"
+        },
+        {
+            "id": 4,
+            "name": "Western Region",
+            "capital": "Mbarara"
+        }
+    ]
+}

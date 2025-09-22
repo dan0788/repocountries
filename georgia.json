@@ -1,0 +1,60 @@
+{
+    "id": "GEO",
+    "name": {
+        "eng": "Georgia",
+        "spa": "Georgia"
+    },
+    "prefix": "+995",
+    "languages": [
+        "Georgian"
+    ],
+    "numberProvinces": 9,
+    "capital": "Tbilisi",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Abkhazia",
+            "capital": "Sukhumi"
+        },
+        {
+            "id": 2,
+            "name": "Ajara",
+            "capital": "Batumi"
+        },
+        {
+            "id": 3,
+            "name": "Guria",
+            "capital": "Ozurgeti"
+        },
+        {
+            "id": 4,
+            "name": "Imereti",
+            "capital": "Kutaisi"
+        },
+        {
+            "id": 5,
+            "name": "Kakheti",
+            "capital": "Telavi"
+        },
+        {
+            "id": 6,
+            "name": "Mtskheta-Mtianeti",
+            "capital": "Mtskheta"
+        },
+        {
+            "id": 7,
+            "name": "Racha-Lechkhumi and Kvemo Svaneti",
+            "capital": "Ambrolauri"
+        },
+        {
+            "id": 8,
+            "name": "Samegrelo-Zemo Svaneti",
+            "capital": "Zugdidi"
+        },
+        {
+            "id": 9,
+            "name": "Samtskhe-Javakheti",
+            "capital": "Akhaltsikhe"
+        }
+    ]
+}

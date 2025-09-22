@@ -1,0 +1,25 @@
+{
+    "id": "STP",
+    "name": {
+        "eng": "Sao Tome and Principe",
+        "spa": "Santo Tomé y Príncipe"
+    },
+    "prefix": "+239",
+    "languages": [
+        "Portuguese"
+    ],
+    "numberProvinces": 2,
+    "capital": "São Tomé",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Príncipe Province",
+            "capital": "Santo António"
+        },
+        {
+            "id": 2,
+            "name": "São Tomé Province",
+            "capital": "São Tomé"
+        }
+    ]
+}

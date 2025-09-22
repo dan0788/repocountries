@@ -1,0 +1,36 @@
+{
+    "id": "SWZ",
+    "name": {
+        "eng": "Eswatini",
+        "spa": "Esuatini"
+    },
+    "prefix": "+268",
+    "languages": [
+        "English",
+        "Swazi"
+    ],
+    "numberProvinces": 4,
+    "capital": "Mbabane",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Hhohho District",
+            "capital": "Mbabane"
+        },
+        {
+            "id": 2,
+            "name": "Lubombo District",
+            "capital": "Siteki"
+        },
+        {
+            "id": 3,
+            "name": "Manzini District",
+            "capital": "Manzini"
+        },
+        {
+            "id": 4,
+            "name": "Shiselweni District",
+            "capital": "Nhlangano"
+        }
+    ]
+}

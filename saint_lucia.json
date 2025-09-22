@@ -1,0 +1,65 @@
+{
+    "id": "LCA",
+    "name": {
+        "eng": "Saint Lucia",
+        "spa": "Santa Lucía"
+    },
+    "prefix": "+1-758",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 10,
+    "capital": "Castries",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Anse la Raye Quarter",
+            "capital": "Anse la Raye"
+        },
+        {
+            "id": 2,
+            "name": "Canaries Quarter",
+            "capital": "Canaries"
+        },
+        {
+            "id": 3,
+            "name": "Castries Quarter",
+            "capital": "Castries"
+        },
+        {
+            "id": 4,
+            "name": "Choiseul Quarter",
+            "capital": "Choiseul"
+        },
+        {
+            "id": 5,
+            "name": "Dennery Quarter",
+            "capital": "Dennery"
+        },
+        {
+            "id": 6,
+            "name": "Gros Islet Quarter",
+            "capital": "Gros Islet"
+        },
+        {
+            "id": 7,
+            "name": "Laborie Quarter",
+            "capital": "Laborie"
+        },
+        {
+            "id": 8,
+            "name": "Micoud Quarter",
+            "capital": "Micoud"
+        },
+        {
+            "id": 9,
+            "name": "Soufrière Quarter",
+            "capital": "Soufrière"
+        },
+        {
+            "id": 10,
+            "name": "Vieux Fort Quarter",
+            "capital": "Vieux Fort"
+        }
+    ]
+}

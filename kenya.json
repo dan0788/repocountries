@@ -1,0 +1,251 @@
+{
+    "id": "KEN",
+    "name": {
+        "eng": "Kenya",
+        "spa": "Kenia"
+    },
+    "prefix": "+254",
+    "languages": [
+        "Swahili",
+        "English"
+    ],
+    "numberProvinces": 47,
+    "capital": "Nairobi",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Baringo County",
+            "capital": "Kabarnet"
+        },
+        {
+            "id": 2,
+            "name": "Bomet County",
+            "capital": "Bomet"
+        },
+        {
+            "id": 3,
+            "name": "Bungoma County",
+            "capital": "Bungoma"
+        },
+        {
+            "id": 4,
+            "name": "Busia County",
+            "capital": "Busia"
+        },
+        {
+            "id": 5,
+            "name": "Elgeyo-Marakwet County",
+            "capital": "Iten"
+        },
+        {
+            "id": 6,
+            "name": "Embu County",
+            "capital": "Embu"
+        },
+        {
+            "id": 7,
+            "name": "Garissa County",
+            "capital": "Garissa"
+        },
+        {
+            "id": 8,
+            "name": "Homa Bay County",
+            "capital": "Homa Bay"
+        },
+        {
+            "id": 9,
+            "name": "Isiolo County",
+            "capital": "Isiolo"
+        },
+        {
+            "id": 10,
+            "name": "Kajiado County",
+            "capital": "Kajiado"
+        },
+        {
+            "id": 11,
+            "name": "Kakamega County",
+            "capital": "Kakamega"
+        },
+        {
+            "id": 12,
+            "name": "Kericho County",
+            "capital": "Kericho"
+        },
+        {
+            "id": 13,
+            "name": "Kiambu County",
+            "capital": "Kiambu"
+        },
+        {
+            "id": 14,
+            "name": "Kilifi County",
+            "capital": "Kilifi"
+        },
+        {
+            "id": 15,
+            "name": "Kirinyaga County",
+            "capital": "Kerugoya"
+        },
+        {
+            "id": 16,
+            "name": "Kisii County",
+            "capital": "Kisii"
+        },
+        {
+            "id": 17,
+            "name": "Kisumu County",
+            "capital": "Kisumu"
+        },
+        {
+            "id": 18,
+            "name": "Kitui County",
+            "capital": "Kitui"
+        },
+        {
+            "id": 19,
+            "name": "Kwale County",
+            "capital": "Kwale"
+        },
+        {
+            "id": 20,
+            "name": "Laikipia County",
+            "capital": "Rumuruti"
+        },
+        {
+            "id": 21,
+            "name": "Lamu County",
+            "capital": "Lamu"
+        },
+        {
+            "id": 22,
+            "name": "Machakos County",
+            "capital": "Machakos"
+        },
+        {
+            "id": 23,
+            "name": "Makueni County",
+            "capital": "Wote"
+        },
+        {
+            "id": 24,
+            "name": "Mandera County",
+            "capital": "Mandera"
+        },
+        {
+            "id": 25,
+            "name": "Marsabit County",
+            "capital": "Marsabit"
+        },
+        {
+            "id": 26,
+            "name": "Meru County",
+            "capital": "Meru"
+        },
+        {
+            "id": 27,
+            "name": "Migori County",
+            "capital": "Migori"
+        },
+        {
+            "id": 28,
+            "name": "Mombasa County",
+            "capital": "Mombasa"
+        },
+        {
+            "id": 29,
+            "name": "Murang'a County",
+            "capital": "Murang'a"
+        },
+        {
+            "id": 30,
+            "name": "Nairobi County",
+            "capital": "Nairobi"
+        },
+        {
+            "id": 31,
+            "name": "Nakuru County",
+            "capital": "Nakuru"
+        },
+        {
+            "id": 32,
+            "name": "Nandi County",
+            "capital": "Kapsabet"
+        },
+        {
+            "id": 33,
+            "name": "Narok County",
+            "capital": "Narok"
+        },
+        {
+            "id": 34,
+            "name": "Nyamira County",
+            "capital": "Nyamira"
+        },
+        {
+            "id": 35,
+            "name": "Nyandarua County",
+            "capital": "Ol Kalou"
+        },
+        {
+            "id": 36,
+            "name": "Nyeri County",
+            "capital": "Nyeri"
+        },
+        {
+            "id": 37,
+            "name": "Samburu County",
+            "capital": "Maralal"
+        },
+        {
+            "id": 38,
+            "name": "Siaya County",
+            "capital": "Siaya"
+        },
+        {
+            "id": 39,
+            "name": "Taita-Taveta County",
+            "capital": "Voi"
+        },
+        {
+            "id": 40,
+            "name": "Tana River County",
+            "capital": "Hola"
+        },
+        {
+            "id": 41,
+            "name": "Tharaka-Nithi County",
+            "capital": "Chuka"
+        },
+        {
+            "id": 42,
+            "name": "Trans-Nzoia County",
+            "capital": "Kitale"
+        },
+        {
+            "id": 43,
+            "name": "Turkana County",
+            "capital": "Lodwar"
+        },
+        {
+            "id": 44,
+            "name": "Uasin Gishu County",
+            "capital": "Eldoret"
+        },
+        {
+            "id": 45,
+            "name": "Vihiga County",
+            "capital": "Vihiga"
+        },
+        {
+            "id": 46,
+            "name": "Wajir County",
+            "capital": "Wajir"
+        },
+        {
+            "id": 47,
+            "name": "West Pokot County",
+            "capital": "Kapenguria"
+        }
+    ]
+}

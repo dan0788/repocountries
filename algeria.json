@@ -1,0 +1,306 @@
+{
+    "id": "DZA",
+    "name": {
+        "eng": "Algeria",
+        "spa": "Argelia"
+    },
+    "prefix": "+213",
+    "languages": [
+        "Arabic",
+        "Tamazight"
+    ],
+    "numberProvinces": 58,
+    "capital": "Algiers",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Adrar",
+            "capital": "Adrar"
+        },
+        {
+            "id": 2,
+            "name": "Chlef",
+            "capital": "Chlef"
+        },
+        {
+            "id": 3,
+            "name": "Laghouat",
+            "capital": "Laghouat"
+        },
+        {
+            "id": 4,
+            "name": "Oum El Bouaghi",
+            "capital": "Oum El Bouaghi"
+        },
+        {
+            "id": 5,
+            "name": "Batna",
+            "capital": "Batna"
+        },
+        {
+            "id": 6,
+            "name": "Béjaïa",
+            "capital": "Béjaïa"
+        },
+        {
+            "id": 7,
+            "name": "Biskra",
+            "capital": "Biskra"
+        },
+        {
+            "id": 8,
+            "name": "Béchar",
+            "capital": "Béchar"
+        },
+        {
+            "id": 9,
+            "name": "Blida",
+            "capital": "Blida"
+        },
+        {
+            "id": 10,
+            "name": "Bouira",
+            "capital": "Bouira"
+        },
+        {
+            "id": 11,
+            "name": "Tamanrasset",
+            "capital": "Tamanrasset"
+        },
+        {
+            "id": 12,
+            "name": "Tébessa",
+            "capital": "Tébessa"
+        },
+        {
+            "id": 13,
+            "name": "Tlemcen",
+            "capital": "Tlemcen"
+        },
+        {
+            "id": 14,
+            "name": "Tiaret",
+            "capital": "Tiaret"
+        },
+        {
+            "id": 15,
+            "name": "Tizi Ouzou",
+            "capital": "Tizi Ouzou"
+        },
+        {
+            "id": 16,
+            "name": "Algiers",
+            "capital": "Algiers"
+        },
+        {
+            "id": 17,
+            "name": "Jijel",
+            "capital": "Jijel"
+        },
+        {
+            "id": 18,
+            "name": "Sétif",
+            "capital": "Sétif"
+        },
+        {
+            "id": 19,
+            "name": "Saïda",
+            "capital": "Saïda"
+        },
+        {
+            "id": 20,
+            "name": "Skikda",
+            "capital": "Skikda"
+        },
+        {
+            "id": 21,
+            "name": "Sidi Bel Abbès",
+            "capital": "Sidi Bel Abbès"
+        },
+        {
+            "id": 22,
+            "name": "Annaba",
+            "capital": "Annaba"
+        },
+        {
+            "id": 23,
+            "name": "Guelma",
+            "capital": "Guelma"
+        },
+        {
+            "id": 24,
+            "name": "Constantine",
+            "capital": "Constantine"
+        },
+        {
+            "id": 25,
+            "name": "Médéa",
+            "capital": "Médéa"
+        },
+        {
+            "id": 26,
+            "name": "Mostaganem",
+            "capital": "Mostaganem"
+        },
+        {
+            "id": 27,
+            "name": "M'Sila",
+            "capital": "M'Sila"
+        },
+        {
+            "id": 28,
+            "name": "Mascara",
+            "capital": "Mascara"
+        },
+        {
+            "id": 29,
+            "name": "Ouargla",
+            "capital": "Ouargla"
+        },
+        {
+            "id": 30,
+            "name": "Oran",
+            "capital": "Oran"
+        },
+        {
+            "id": 31,
+            "name": "El Bayadh",
+            "capital": "El Bayadh"
+        },
+        {
+            "id": 32,
+            "name": "Illizi",
+            "capital": "Illizi"
+        },
+        {
+            "id": 33,
+            "name": "Bordj Bou Arréridj",
+            "capital": "Bordj Bou Arréridj"
+        },
+        {
+            "id": 34,
+            "name": "Boumerdès",
+            "capital": "Boumerdès"
+        },
+        {
+            "id": 35,
+            "name": "El Tarf",
+            "capital": "El Tarf"
+        },
+        {
+            "id": 36,
+            "name": "Tindouf",
+            "capital": "Tindouf"
+        },
+        {
+            "id": 37,
+            "name": "Tissemsilt",
+            "capital": "Tissemsilt"
+        },
+        {
+            "id": 38,
+            "name": "El Oued",
+            "capital": "El Oued"
+        },
+        {
+            "id": 39,
+            "name": "Khenchela",
+            "capital": "Khenchela"
+        },
+        {
+            "id": 40,
+            "name": "Souk Ahras",
+            "capital": "Souk Ahras"
+        },
+        {
+            "id": 41,
+            "name": "Tipaza",
+            "capital": "Tipaza"
+        },
+        {
+            "id": 42,
+            "name": "Mila",
+            "capital": "Mila"
+        },
+        {
+            "id": 43,
+            "name": "Aïn Defla",
+            "capital": "Aïn Defla"
+        },
+        {
+            "id": 44,
+            "name": "Naâma",
+            "capital": "Naâma"
+        },
+        {
+            "id": 45,
+            "name": "Aïn Témouchent",
+            "capital": "Aïn Témouchent"
+        },
+        {
+            "id": 46,
+            "name": "Ghardaïa",
+            "capital": "Ghardaïa"
+        },
+        {
+            "id": 47,
+            "name": "Relizane",
+            "capital": "Relizane"
+        },
+        {
+            "id": 48,
+            "name": "Timimoun",
+            "capital": "Timimoun"
+        },
+        {
+            "id": 49,
+            "name": "Bordj Badji Mokhtar",
+            "capital": "Bordj Badji Mokhtar"
+        },
+        {
+            "id": 50,
+            "name": "Ouled Djellal",
+            "capital": "Ouled Djellal"
+        },
+        {
+            "id": 51,
+            "name": "Béni Abbès",
+            "capital": "Béni Abbès"
+        },
+        {
+            "id": 52,
+            "name": "In Salah",
+            "capital": "In Salah"
+        },
+        {
+            "id": 53,
+            "name": "In Guezzam",
+            "capital": "In Guezzam"
+        },
+        {
+            "id": 54,
+            "name": "Touggourt",
+            "capital": "Touggourt"
+        },
+        {
+            "id": 55,
+            "name": "Djanet",
+            "capital": "Djanet"
+        },
+        {
+            "id": 56,
+            "name": "El M'Ghair",
+            "capital": "El M'Ghair"
+        },
+        {
+            "id": 57,
+            "name": "El Menia",
+            "capital": "El Menia"
+        },
+        {
+            "id": 58,
+            "name": "Sidi Bel Abbes",
+            "capital": "Sidi Bel Abbes"
+        }
+    ]
+}

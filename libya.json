@@ -1,0 +1,125 @@
+{
+    "id": "LBY",
+    "name": {
+        "eng": "Libya",
+        "spa": "Libia"
+    },
+    "prefix": "+218",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 22,
+    "capital": "Tripoli",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Al Butnan District",
+            "capital": "Tobruk"
+        },
+        {
+            "id": 2,
+            "name": "Al Jabal al Akhdar District",
+            "capital": "Bayda"
+        },
+        {
+            "id": 3,
+            "name": "Al Jabal al Gharbi District",
+            "capital": "Gharian"
+        },
+        {
+            "id": 4,
+            "name": "Al Jafara District",
+            "capital": "Aziziya"
+        },
+        {
+            "id": 5,
+            "name": "Al Jufra District",
+            "capital": "Hun"
+        },
+        {
+            "id": 6,
+            "name": "Al Kufra District",
+            "capital": "Jufra"
+        },
+        {
+            "id": 7,
+            "name": "Al Marj District",
+            "capital": "Marj"
+        },
+        {
+            "id": 8,
+            "name": "Al-Wahat District",
+            "capital": "Jufra"
+        },
+        {
+            "id": 9,
+            "name": "An Nuqat al Khams District",
+            "capital": "Zuwara"
+        },
+        {
+            "id": 10,
+            "name": "Az Zawiya District",
+            "capital": "Az Zawiya"
+        },
+        {
+            "id": 11,
+            "name": "Benghazi District",
+            "capital": "Benghazi"
+        },
+        {
+            "id": 12,
+            "name": "Derna District",
+            "capital": "Derna"
+        },
+        {
+            "id": 13,
+            "name": "Ghat District",
+            "capital": "Ghat"
+        },
+        {
+            "id": 14,
+            "name": "Jabal al Gharbi District",
+            "capital": "Gharyan"
+        },
+        {
+            "id": 15,
+            "name": "Murzuq District",
+            "capital": "Murzuq"
+        },
+        {
+            "id": 16,
+            "name": "Misrata District",
+            "capital": "Misrata"
+        },
+        {
+            "id": 17,
+            "name": "Nalut District",
+            "capital": "Nalut"
+        },
+        {
+            "id": 18,
+            "name": "Sabha District",
+            "capital": "Sabha"
+        },
+        {
+            "id": 19,
+            "name": "Sirte District",
+            "capital": "Sirte"
+        },
+        {
+            "id": 20,
+            "name": "Tarhuna",
+            "capital": "Tarhuna"
+        },
+        {
+            "id": 21,
+            "name": "Tripoli District",
+            "capital": "Tripoli"
+        },
+        {
+            "id": 22,
+            "name": "Wadi al Hayaa District",
+            "capital": "Ubari"
+        }
+    ]
+}

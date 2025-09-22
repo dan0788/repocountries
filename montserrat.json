@@ -1,0 +1,14 @@
+{
+    "id": "MSR",
+    "name": {
+        "eng": "Montserrat",
+        "spa": "Montserrat"
+    },
+    "prefix": "+1-664",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Brades",
+    "provinces": []
+}

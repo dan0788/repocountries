@@ -1,0 +1,80 @@
+{
+    "id": "SAU",
+    "name": {
+        "eng": "Saudi Arabia",
+        "spa": "Arabia Saudita"
+    },
+    "prefix": "+966",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 13,
+    "capital": "Riad",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Al Bahah Province",
+            "capital": "Al Bahah"
+        },
+        {
+            "id": 2,
+            "name": "Al Jawf Province",
+            "capital": "Sakaka"
+        },
+        {
+            "id": 3,
+            "name": "Al Madinah Province",
+            "capital": "Medina"
+        },
+        {
+            "id": 4,
+            "name": "Al Qassim Province",
+            "capital": "Buraydah"
+        },
+        {
+            "id": 5,
+            "name": "'Asir Province",
+            "capital": "Abha"
+        },
+        {
+            "id": 6,
+            "name": "Eastern Province",
+            "capital": "Dammam"
+        },
+        {
+            "id": 7,
+            "name": "Hail Province",
+            "capital": "Hail"
+        },
+        {
+            "id": 8,
+            "name": "Jizan Province",
+            "capital": "Jizan"
+        },
+        {
+            "id": 9,
+            "name": "Makkah Province",
+            "capital": "La Meca"
+        },
+        {
+            "id": 10,
+            "name": "Najran Province",
+            "capital": "Najran"
+        },
+        {
+            "id": 11,
+            "name": "Northern Borders Province",
+            "capital": "Arar"
+        },
+        {
+            "id": 12,
+            "name": "Riyadh Province",
+            "capital": "Riad"
+        },
+        {
+            "id": 13,
+            "name": "Tabuk Province",
+            "capital": "Tabuk"
+        }
+    ]
+}

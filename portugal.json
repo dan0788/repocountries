@@ -1,0 +1,105 @@
+{
+    "id": "PRT",
+    "name": {
+        "eng": "Portugal",
+        "spa": "Portugal"
+    },
+    "prefix": "+351",
+    "languages": [
+        "Portuguese"
+    ],
+    "numberProvinces": 18,
+    "capital": "Lisbon",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aveiro District",
+            "capital": "Aveiro"
+        },
+        {
+            "id": 2,
+            "name": "Beja District",
+            "capital": "Beja"
+        },
+        {
+            "id": 3,
+            "name": "Braga District",
+            "capital": "Braga"
+        },
+        {
+            "id": 4,
+            "name": "Bragança District",
+            "capital": "Bragança"
+        },
+        {
+            "id": 5,
+            "name": "Castelo Branco District",
+            "capital": "Castelo Branco"
+        },
+        {
+            "id": 6,
+            "name": "Coimbra District",
+            "capital": "Coimbra"
+        },
+        {
+            "id": 7,
+            "name": "Évora District",
+            "capital": "Évora"
+        },
+        {
+            "id": 8,
+            "name": "Faro District",
+            "capital": "Faro"
+        },
+        {
+            "id": 9,
+            "name": "Guarda District",
+            "capital": "Guarda"
+        },
+        {
+            "id": 10,
+            "name": "Leiria District",
+            "capital": "Leiria"
+        },
+        {
+            "id": 11,
+            "name": "Lisbon District",
+            "capital": "Lisbon"
+        },
+        {
+            "id": 12,
+            "name": "Portalegre District",
+            "capital": "Portalegre"
+        },
+        {
+            "id": 13,
+            "name": "Porto District",
+            "capital": "Porto"
+        },
+        {
+            "id": 14,
+            "name": "Santarém District",
+            "capital": "Santarém"
+        },
+        {
+            "id": 15,
+            "name": "Setúbal District",
+            "capital": "Setúbal"
+        },
+        {
+            "id": 16,
+            "name": "Viana do Castelo District",
+            "capital": "Viana do Castelo"
+        },
+        {
+            "id": 17,
+            "name": "Vila Real District",
+            "capital": "Vila Real"
+        },
+        {
+            "id": 18,
+            "name": "Viseu District",
+            "capital": "Viseu"
+        }
+    ]
+}

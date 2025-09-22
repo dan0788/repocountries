@@ -1,0 +1,105 @@
+{
+    "id": "FRA",
+    "name": {
+        "eng": "France",
+        "spa": "Francia"
+    },
+    "prefix": "+33",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 18,
+    "capital": "Paris",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Auvergne-Rhône-Alpes",
+            "capital": "Lyon"
+        },
+        {
+            "id": 2,
+            "name": "Bourgogne-Franche-Comté",
+            "capital": "Dijon"
+        },
+        {
+            "id": 3,
+            "name": "Brittany",
+            "capital": "Rennes"
+        },
+        {
+            "id": 4,
+            "name": "Centre-Val de Loire",
+            "capital": "Orléans"
+        },
+        {
+            "id": 5,
+            "name": "Corsica",
+            "capital": "Ajaccio"
+        },
+        {
+            "id": 6,
+            "name": "Grand Est",
+            "capital": "Strasbourg"
+        },
+        {
+            "id": 7,
+            "name": "Hauts-de-France",
+            "capital": "Lille"
+        },
+        {
+            "id": 8,
+            "name": "Île-de-France",
+            "capital": "Paris"
+        },
+        {
+            "id": 9,
+            "name": "Normandy",
+            "capital": "Rouen"
+        },
+        {
+            "id": 10,
+            "name": "Nouvelle-Aquitaine",
+            "capital": "Bordeaux"
+        },
+        {
+            "id": 11,
+            "name": "Occitania",
+            "capital": "Toulouse"
+        },
+        {
+            "id": 12,
+            "name": "Pays de la Loire",
+            "capital": "Nantes"
+        },
+        {
+            "id": 13,
+            "name": "Provence-Alpes-Côte d'Azur",
+            "capital": "Marseille"
+        },
+        {
+            "id": 14,
+            "name": "Guadeloupe",
+            "capital": "Basse-Terre"
+        },
+        {
+            "id": 15,
+            "name": "French Guiana",
+            "capital": "Cayenne"
+        },
+        {
+            "id": 16,
+            "name": "Martinique",
+            "capital": "Fort-de-France"
+        },
+        {
+            "id": 17,
+            "name": "Mayotte",
+            "capital": "Mamoudzou"
+        },
+        {
+            "id": 18,
+            "name": "Réunion",
+            "capital": "Saint-Denis"
+        }
+    ]
+}

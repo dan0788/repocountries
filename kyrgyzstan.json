@@ -1,0 +1,51 @@
+{
+    "id": "KGZ",
+    "name": {
+        "eng": "Kyrgyzstan",
+        "spa": "Kirguistán"
+    },
+    "prefix": "+996",
+    "languages": [
+        "Kyrgyz",
+        "Russian"
+    ],
+    "numberProvinces": 7,
+    "capital": "Bishkek",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Batken Region",
+            "capital": "Batken"
+        },
+        {
+            "id": 2,
+            "name": "Chuy Region",
+            "capital": "Bishkek"
+        },
+        {
+            "id": 3,
+            "name": "Issyk-Kul Region",
+            "capital": "Karakol"
+        },
+        {
+            "id": 4,
+            "name": "Jalal-Abad Region",
+            "capital": "Jalal-Abad"
+        },
+        {
+            "id": 5,
+            "name": "Naryn Region",
+            "capital": "Naryn"
+        },
+        {
+            "id": 6,
+            "name": "Osh Region",
+            "capital": "Osh"
+        },
+        {
+            "id": 7,
+            "name": "Talas Region",
+            "capital": "Talas"
+        }
+    ]
+}

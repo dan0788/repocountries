@@ -1,0 +1,31 @@
+{
+    "id": "ASM",
+    "name": {
+        "eng": "American Samoa",
+        "spa": "Samoa Americana"
+    },
+    "prefix": "+1-684",
+    "languages": [
+        "Samoan",
+        "English"
+    ],
+    "numberProvinces": 3,
+    "capital": "Pago Pago",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Eastern District",
+            "capital": "Pago Pago"
+        },
+        {
+            "id": 2,
+            "name": "Western District",
+            "capital": "Tualauta"
+        },
+        {
+            "id": 3,
+            "name": "Manu'a District",
+            "capital": "Ofu"
+        }
+    ]
+}

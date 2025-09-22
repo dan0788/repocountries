@@ -1,0 +1,60 @@
+{
+    "id": "AUT",
+    "name": {
+        "eng": "Austria",
+        "spa": "Austria"
+    },
+    "prefix": "+43",
+    "languages": [
+        "German"
+    ],
+    "numberProvinces": 9,
+    "capital": "Vienna",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Burgenland",
+            "capital": "Eisenstadt"
+        },
+        {
+            "id": 2,
+            "name": "Carinthia",
+            "capital": "Klagenfurt"
+        },
+        {
+            "id": 3,
+            "name": "Lower Austria",
+            "capital": "Sankt Pölten"
+        },
+        {
+            "id": 4,
+            "name": "Upper Austria",
+            "capital": "Linz"
+        },
+        {
+            "id": 5,
+            "name": "Salzburg",
+            "capital": "Salzburg"
+        },
+        {
+            "id": 6,
+            "name": "Styria",
+            "capital": "Graz"
+        },
+        {
+            "id": 7,
+            "name": "Tyrol",
+            "capital": "Innsbruck"
+        },
+        {
+            "id": 8,
+            "name": "Vorarlberg",
+            "capital": "Bregenz"
+        },
+        {
+            "id": 9,
+            "name": "Vienna",
+            "capital": "Vienna"
+        }
+    ]
+}

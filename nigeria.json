@@ -1,0 +1,195 @@
+{
+    "id": "NGA",
+    "name": {
+        "eng": "Nigeria",
+        "spa": "Nigeria"
+    },
+    "prefix": "+234",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 36,
+    "capital": "Abuja",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Abia State",
+            "capital": "Umuahia"
+        },
+        {
+            "id": 2,
+            "name": "Adamawa State",
+            "capital": "Yola"
+        },
+        {
+            "id": 3,
+            "name": "Akwa Ibom State",
+            "capital": "Uyo"
+        },
+        {
+            "id": 4,
+            "name": "Anambra State",
+            "capital": "Awka"
+        },
+        {
+            "id": 5,
+            "name": "Bauchi State",
+            "capital": "Bauchi"
+        },
+        {
+            "id": 6,
+            "name": "Bayelsa State",
+            "capital": "Yenagoa"
+        },
+        {
+            "id": 7,
+            "name": "Benue State",
+            "capital": "Makurdi"
+        },
+        {
+            "id": 8,
+            "name": "Borno State",
+            "capital": "Maiduguri"
+        },
+        {
+            "id": 9,
+            "name": "Cross River State",
+            "capital": "Calabar"
+        },
+        {
+            "id": 10,
+            "name": "Delta State",
+            "capital": "Asaba"
+        },
+        {
+            "id": 11,
+            "name": "Ebonyi State",
+            "capital": "Abakaliki"
+        },
+        {
+            "id": 12,
+            "name": "Edo State",
+            "capital": "Benin City"
+        },
+        {
+            "id": 13,
+            "name": "Ekiti State",
+            "capital": "Ado Ekiti"
+        },
+        {
+            "id": 14,
+            "name": "Enugu State",
+            "capital": "Enugu"
+        },
+        {
+            "id": 15,
+            "name": "Gombe State",
+            "capital": "Gombe"
+        },
+        {
+            "id": 16,
+            "name": "Imo State",
+            "capital": "Owerri"
+        },
+        {
+            "id": 17,
+            "name": "Jigawa State",
+            "capital": "Dutse"
+        },
+        {
+            "id": 18,
+            "name": "Kaduna State",
+            "capital": "Kaduna"
+        },
+        {
+            "id": 19,
+            "name": "Kano State",
+            "capital": "Kano"
+        },
+        {
+            "id": 20,
+            "name": "Katsina State",
+            "capital": "Katsina"
+        },
+        {
+            "id": 21,
+            "name": "Kebbi State",
+            "capital": "Birnin Kebbi"
+        },
+        {
+            "id": 22,
+            "name": "Kogi State",
+            "capital": "Lokoja"
+        },
+        {
+            "id": 23,
+            "name": "Kwara State",
+            "capital": "Ilorin"
+        },
+        {
+            "id": 24,
+            "name": "Lagos State",
+            "capital": "Ikeja"
+        },
+        {
+            "id": 25,
+            "name": "Nasarawa State",
+            "capital": "Lafia"
+        },
+        {
+            "id": 26,
+            "name": "Niger State",
+            "capital": "Minna"
+        },
+        {
+            "id": 27,
+            "name": "Ogun State",
+            "capital": "Abeokuta"
+        },
+        {
+            "id": 28,
+            "name": "Ondo State",
+            "capital": "Akure"
+        },
+        {
+            "id": 29,
+            "name": "Osun State",
+            "capital": "Oshogbo"
+        },
+        {
+            "id": 30,
+            "name": "Oyo State",
+            "capital": "Ibadan"
+        },
+        {
+            "id": 31,
+            "name": "Plateau State",
+            "capital": "Jos"
+        },
+        {
+            "id": 32,
+            "name": "Rivers State",
+            "capital": "Port Harcourt"
+        },
+        {
+            "id": 33,
+            "name": "Sokoto State",
+            "capital": "Sokoto"
+        },
+        {
+            "id": 34,
+            "name": "Taraba State",
+            "capital": "Jalingo"
+        },
+        {
+            "id": 35,
+            "name": "Yobe State",
+            "capital": "Damaturu"
+        },
+        {
+            "id": 36,
+            "name": "Zamfara State",
+            "capital": "Gusau"
+        }
+    ]
+}

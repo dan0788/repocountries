@@ -1,0 +1,170 @@
+{
+    "id": "DOM",
+    "name": {
+        "eng": "Dominican Republic",
+        "spa": "República Dominicana"
+    },
+    "prefix": "+1-809",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 31,
+    "capital": "Santo Domingo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Azua",
+            "capital": "Azua de Compostela"
+        },
+        {
+            "id": 2,
+            "name": "Bahoruco",
+            "capital": "Neiba"
+        },
+        {
+            "id": 3,
+            "name": "Barahona",
+            "capital": "Santa Cruz de Barahona"
+        },
+        {
+            "id": 4,
+            "name": "Dajabón",
+            "capital": "Dajabón"
+        },
+        {
+            "id": 5,
+            "name": "Duarte",
+            "capital": "San Francisco de Macorís"
+        },
+        {
+            "id": 6,
+            "name": "Elías Piña",
+            "capital": "Comendador"
+        },
+        {
+            "id": 7,
+            "name": "El Seibo",
+            "capital": "El Seibo"
+        },
+        {
+            "id": 8,
+            "name": "Espaillat",
+            "capital": "Moca"
+        },
+        {
+            "id": 9,
+            "name": "Hato Mayor",
+            "capital": "Hato Mayor del Rey"
+        },
+        {
+            "id": 10,
+            "name": "Hermanas Mirabal",
+            "capital": "Salcedo"
+        },
+        {
+            "id": 11,
+            "name": "Independencia",
+            "capital": "Jimaní"
+        },
+        {
+            "id": 12,
+            "name": "La Altagracia",
+            "capital": "Higüey"
+        },
+        {
+            "id": 13,
+            "name": "La Romana",
+            "capital": "La Romana"
+        },
+        {
+            "id": 14,
+            "name": "La Vega",
+            "capital": "La Vega"
+        },
+        {
+            "id": 15,
+            "name": "María Trinidad Sánchez",
+            "capital": "Nagua"
+        },
+        {
+            "id": 16,
+            "name": "Monseñor Nouel",
+            "capital": "Bonao"
+        },
+        {
+            "id": 17,
+            "name": "Monte Cristi",
+            "capital": "San Fernando de Monte Cristi"
+        },
+        {
+            "id": 18,
+            "name": "Monte Plata",
+            "capital": "Monte Plata"
+        },
+        {
+            "id": 19,
+            "name": "Pedernales",
+            "capital": "Pedernales"
+        },
+        {
+            "id": 20,
+            "name": "Peravia",
+            "capital": "Baní"
+        },
+        {
+            "id": 21,
+            "name": "Puerto Plata",
+            "capital": "Puerto Plata"
+        },
+        {
+            "id": 22,
+            "name": "Samaná",
+            "capital": "Santa Bárbara de Samaná"
+        },
+        {
+            "id": 23,
+            "name": "San Cristóbal",
+            "capital": "San Cristóbal"
+        },
+        {
+            "id": 24,
+            "name": "San José de Ocoa",
+            "capital": "San José de Ocoa"
+        },
+        {
+            "id": 25,
+            "name": "San Juan",
+            "capital": "San Juan de la Maguana"
+        },
+        {
+            "id": 26,
+            "name": "San Pedro de Macorís",
+            "capital": "San Pedro de Macorís"
+        },
+        {
+            "id": 27,
+            "name": "Sánchez Ramírez",
+            "capital": "Cotuí"
+        },
+        {
+            "id": 28,
+            "name": "Santiago",
+            "capital": "Santiago de los Caballeros"
+        },
+        {
+            "id": 29,
+            "name": "Santiago Rodríguez",
+            "capital": "San Ignacio de Sabaneta"
+        },
+        {
+            "id": 30,
+            "name": "Valverde",
+            "capital": "Mao"
+        },
+        {
+            "id": 31,
+            "name": "Santo Domingo",
+            "capital": "Santo Domingo Este"
+        }
+    ]
+}

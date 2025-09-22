@@ -1,0 +1,45 @@
+{
+    "id": "KWT",
+    "name": {
+        "eng": "Kuwait",
+        "spa": "Kuwait"
+    },
+    "prefix": "+965",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 6,
+    "capital": "Kuwait City",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Al Ahmadi Governorate",
+            "capital": "Al Ahmadi"
+        },
+        {
+            "id": 2,
+            "name": "Al Farwaniyah Governorate",
+            "capital": "Al Farwaniyah"
+        },
+        {
+            "id": 3,
+            "name": "Al Jahra Governorate",
+            "capital": "Al Jahra"
+        },
+        {
+            "id": 4,
+            "name": "Capital Governorate",
+            "capital": "Kuwait City"
+        },
+        {
+            "id": 5,
+            "name": "Hawalli Governorate",
+            "capital": "Hawalli"
+        },
+        {
+            "id": 6,
+            "name": "Mubarak Al-Kabeer Governorate",
+            "capital": "Mubarak Al-Kabeer"
+        }
+    ]
+}

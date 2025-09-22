@@ -1,0 +1,45 @@
+{
+    "id": "TWN",
+    "name": {
+        "eng": "Taiwan",
+        "spa": "Taiwán"
+    },
+    "prefix": "+886",
+    "languages": [
+        "Mandarin"
+    ],
+    "numberProvinces": 6,
+    "capital": "Taipei",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Taipei City",
+            "capital": "Taipei"
+        },
+        {
+            "id": 2,
+            "name": "New Taipei City",
+            "capital": "New Taipei"
+        },
+        {
+            "id": 3,
+            "name": "Taoyuan City",
+            "capital": "Taoyuan"
+        },
+        {
+            "id": 4,
+            "name": "Taichung City",
+            "capital": "Taichung"
+        },
+        {
+            "id": 5,
+            "name": "Tainan City",
+            "capital": "Tainan"
+        },
+        {
+            "id": 6,
+            "name": "Kaohsiung City",
+            "capital": "Kaohsiung"
+        }
+    ]
+}

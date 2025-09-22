@@ -1,0 +1,90 @@
+{
+    "id": "CUB",
+    "name": {
+        "eng": "Cuba",
+        "spa": "Cuba"
+    },
+    "prefix": "+53",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 15,
+    "capital": "Havana",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Artemisa",
+            "capital": "Artemisa"
+        },
+        {
+            "id": 2,
+            "name": "Camagüey",
+            "capital": "Camagüey"
+        },
+        {
+            "id": 3,
+            "name": "Ciego de Ávila",
+            "capital": "Ciego de Ávila"
+        },
+        {
+            "id": 4,
+            "name": "Cienfuegos",
+            "capital": "Cienfuegos"
+        },
+        {
+            "id": 5,
+            "name": "Granma",
+            "capital": "Bayamo"
+        },
+        {
+            "id": 6,
+            "name": "Guantánamo",
+            "capital": "Guantánamo"
+        },
+        {
+            "id": 7,
+            "name": "Holguín",
+            "capital": "Holguín"
+        },
+        {
+            "id": 8,
+            "name": "Isla de la Juventud",
+            "capital": "Nueva Gerona"
+        },
+        {
+            "id": 9,
+            "name": "La Habana",
+            "capital": "La Habana"
+        },
+        {
+            "id": 10,
+            "name": "Las Tunas",
+            "capital": "Las Tunas"
+        },
+        {
+            "id": 11,
+            "name": "Matanzas",
+            "capital": "Matanzas"
+        },
+        {
+            "id": 12,
+            "name": "Mayabeque",
+            "capital": "San José de las Lajas"
+        },
+        {
+            "id": 13,
+            "name": "Pinar del Río",
+            "capital": "Pinar del Río"
+        },
+        {
+            "id": 14,
+            "name": "Sancti Spíritus",
+            "capital": "Sancti Spíritus"
+        },
+        {
+            "id": 15,
+            "name": "Santiago de Cuba",
+            "capital": "Santiago de Cuba"
+        }
+    ]
+}

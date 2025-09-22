@@ -1,0 +1,65 @@
+{
+    "id": "PAN",
+    "name": {
+        "eng": "Panama",
+        "spa": "Panamá"
+    },
+    "prefix": "+507",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 10,
+    "capital": "Panama City",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bocas del Toro Province",
+            "capital": "Bocas Town"
+        },
+        {
+            "id": 2,
+            "name": "Chiriquí Province",
+            "capital": "David"
+        },
+        {
+            "id": 3,
+            "name": "Coclé Province",
+            "capital": "Penonomé"
+        },
+        {
+            "id": 4,
+            "name": "Colón Province",
+            "capital": "Colón"
+        },
+        {
+            "id": 5,
+            "name": "Darién Province",
+            "capital": "La Palma"
+        },
+        {
+            "id": 6,
+            "name": "Herrera Province",
+            "capital": "Chitré"
+        },
+        {
+            "id": 7,
+            "name": "Los Santos Province",
+            "capital": "Las Tablas"
+        },
+        {
+            "id": 8,
+            "name": "Panamá Province",
+            "capital": "Panama City"
+        },
+        {
+            "id": 9,
+            "name": "Veraguas Province",
+            "capital": "Santiago de Veraguas"
+        },
+        {
+            "id": 10,
+            "name": "Guna Yala Comarca",
+            "capital": "El Porvenir"
+        }
+    ]
+}

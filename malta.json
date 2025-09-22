@@ -1,0 +1,41 @@
+{
+    "id": "MLT",
+    "name": {
+        "eng": "Malta",
+        "spa": "Malta"
+    },
+    "prefix": "+356",
+    "languages": [
+        "Maltese",
+        "English"
+    ],
+    "numberProvinces": 5,
+    "capital": "Valletta",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Gozo",
+            "capital": "Victoria"
+        },
+        {
+            "id": 2,
+            "name": "Malta",
+            "capital": "Valletta"
+        },
+        {
+            "id": 3,
+            "name": "Comino",
+            "capital": "Ghajnsielem"
+        },
+        {
+            "id": 4,
+            "name": "Cominotto",
+            "capital": "Ghajnsielem"
+        },
+        {
+            "id": 5,
+            "name": "Filfla",
+            "capital": "Zejtun"
+        }
+    ]
+}

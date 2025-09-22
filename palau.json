@@ -1,0 +1,96 @@
+{
+    "id": "PLW",
+    "name": {
+        "eng": "Palau",
+        "spa": "Palaos"
+    },
+    "prefix": "+680",
+    "languages": [
+        "Palauan",
+        "English"
+    ],
+    "numberProvinces": 16,
+    "capital": "Ngerulmud",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aimeliik",
+            "capital": "Aimeliik"
+        },
+        {
+            "id": 2,
+            "name": "Airai",
+            "capital": "Airai"
+        },
+        {
+            "id": 3,
+            "name": "Angaur",
+            "capital": "Angaur"
+        },
+        {
+            "id": 4,
+            "name": "Hatohobei",
+            "capital": "Hatohobei"
+        },
+        {
+            "id": 5,
+            "name": "Kayangel",
+            "capital": "Kayangel"
+        },
+        {
+            "id": 6,
+            "name": "Koror",
+            "capital": "Koror"
+        },
+        {
+            "id": 7,
+            "name": "Melekeok",
+            "capital": "Melekeok"
+        },
+        {
+            "id": 8,
+            "name": "Ngaraard",
+            "capital": "Ngaraard"
+        },
+        {
+            "id": 9,
+            "name": "Ngarchelong",
+            "capital": "Ngarchelong"
+        },
+        {
+            "id": 10,
+            "name": "Ngardmau",
+            "capital": "Ngardmau"
+        },
+        {
+            "id": 11,
+            "name": "Ngatpang",
+            "capital": "Ngatpang"
+        },
+        {
+            "id": 12,
+            "name": "Ngchesar",
+            "capital": "Ngchesar"
+        },
+        {
+            "id": 13,
+            "name": "Ngeremlengui",
+            "capital": "Ngeremlengui"
+        },
+        {
+            "id": 14,
+            "name": "Ngiwal",
+            "capital": "Ngiwal"
+        },
+        {
+            "id": 15,
+            "name": "Peleliu",
+            "capital": "Peleliu"
+        },
+        {
+            "id": 16,
+            "name": "Sonsorol",
+            "capital": "Sonsorol"
+        }
+    ]
+}

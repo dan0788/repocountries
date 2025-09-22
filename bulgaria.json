@@ -1,0 +1,155 @@
+{
+    "id": "BGR",
+    "name": {
+        "eng": "Bulgaria",
+        "spa": "Bulgaria"
+    },
+    "prefix": "+359",
+    "languages": [
+        "Bulgarian"
+    ],
+    "numberProvinces": 28,
+    "capital": "Sofia",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Blagoevgrad",
+            "capital": "Blagoevgrad"
+        },
+        {
+            "id": 2,
+            "name": "Burgas",
+            "capital": "Burgas"
+        },
+        {
+            "id": 3,
+            "name": "Dobrich",
+            "capital": "Dobrich"
+        },
+        {
+            "id": 4,
+            "name": "Gabrovo",
+            "capital": "Gabrovo"
+        },
+        {
+            "id": 5,
+            "name": "Haskovo",
+            "capital": "Haskovo"
+        },
+        {
+            "id": 6,
+            "name": "Kardzhali",
+            "capital": "Kardzhali"
+        },
+        {
+            "id": 7,
+            "name": "Kyustendil",
+            "capital": "Kyustendil"
+        },
+        {
+            "id": 8,
+            "name": "Lovech",
+            "capital": "Lovech"
+        },
+        {
+            "id": 9,
+            "name": "Montana",
+            "capital": "Montana"
+        },
+        {
+            "id": 10,
+            "name": "Pazardzhik",
+            "capital": "Pazardzhik"
+        },
+        {
+            "id": 11,
+            "name": "Pernik",
+            "capital": "Pernik"
+        },
+        {
+            "id": 12,
+            "name": "Pleven",
+            "capital": "Pleven"
+        },
+        {
+            "id": 13,
+            "name": "Plovdiv",
+            "capital": "Plovdiv"
+        },
+        {
+            "id": 14,
+            "name": "Razgrad",
+            "capital": "Razgrad"
+        },
+        {
+            "id": 15,
+            "name": "Ruse",
+            "capital": "Ruse"
+        },
+        {
+            "id": 16,
+            "name": "Shumen",
+            "capital": "Shumen"
+        },
+        {
+            "id": 17,
+            "name": "Silistra",
+            "capital": "Silistra"
+        },
+        {
+            "id": 18,
+            "name": "Sliven",
+            "capital": "Sliven"
+        },
+        {
+            "id": 19,
+            "name": "Smolyan",
+            "capital": "Smolyan"
+        },
+        {
+            "id": 20,
+            "name": "Sofia City",
+            "capital": "Sofia"
+        },
+        {
+            "id": 21,
+            "name": "Sofia Province",
+            "capital": "Sofia"
+        },
+        {
+            "id": 22,
+            "name": "Stara Zagora",
+            "capital": "Stara Zagora"
+        },
+        {
+            "id": 23,
+            "name": "Targovishte",
+            "capital": "Targovishte"
+        },
+        {
+            "id": 24,
+            "name": "Varna",
+            "capital": "Varna"
+        },
+        {
+            "id": 25,
+            "name": "Veliko Tarnovo",
+            "capital": "Veliko Tarnovo"
+        },
+        {
+            "id": 26,
+            "name": "Vidin",
+            "capital": "Vidin"
+        },
+        {
+            "id": 27,
+            "name": "Vratsa",
+            "capital": "Vratsa"
+        },
+        {
+            "id": 28,
+            "name": "Yambol",
+            "capital": "Yambol"
+        }
+    ]
+}

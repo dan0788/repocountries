@@ -1,0 +1,60 @@
+{
+    "id": "UMI",
+    "name": {
+        "eng": "United States Minor Outlying Islands",
+        "spa": "Islas Ultramarinas Menores de los Estados Unidos"
+    },
+    "prefix": null,
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 9,
+    "capital": null,
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Baker Island",
+            "capital": null
+        },
+        {
+            "id": 2,
+            "name": "Howland Island",
+            "capital": null
+        },
+        {
+            "id": 3,
+            "name": "Jarvis Island",
+            "capital": null
+        },
+        {
+            "id": 4,
+            "name": "Johnston Atoll",
+            "capital": null
+        },
+        {
+            "id": 5,
+            "name": "Kingman Reef",
+            "capital": null
+        },
+        {
+            "id": 6,
+            "name": "Midway Atoll",
+            "capital": "Sand Island"
+        },
+        {
+            "id": 7,
+            "name": "Navassa Island",
+            "capital": null
+        },
+        {
+            "id": 8,
+            "name": "Palmyra Atoll",
+            "capital": "Cooper Island"
+        },
+        {
+            "id": 9,
+            "name": "Wake Island",
+            "capital": "Wake Island"
+        }
+    ]
+}

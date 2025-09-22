@@ -1,0 +1,21 @@
+{
+    "id": "ESH",
+    "name": {
+        "eng": "Western Sahara",
+        "spa": "Sáhara Occidental"
+    },
+    "prefix": "+212",
+    "languages": [
+        "Arabic",
+        "Spanish"
+    ],
+    "numberProvinces": 1,
+    "capital": "El Aaiún",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Sáhara Occidental",
+            "capital": "El Aaiún"
+        }
+    ]
+}

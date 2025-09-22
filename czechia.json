@@ -1,0 +1,85 @@
+{
+    "id": "CZE",
+    "name": {
+        "eng": "Czechia",
+        "spa": "Chequia"
+    },
+    "prefix": "+420",
+    "languages": [
+        "Czech"
+    ],
+    "numberProvinces": 14,
+    "capital": "Prague",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central Bohemia",
+            "capital": "Prague"
+        },
+        {
+            "id": 2,
+            "name": "South Bohemia",
+            "capital": "České Budějovice"
+        },
+        {
+            "id": 3,
+            "name": "Plzeň Region",
+            "capital": "Plzeň"
+        },
+        {
+            "id": 4,
+            "name": "Karlovy Vary Region",
+            "capital": "Karlovy Vary"
+        },
+        {
+            "id": 5,
+            "name": "Ústí nad Labem Region",
+            "capital": "Ústí nad Labem"
+        },
+        {
+            "id": 6,
+            "name": "Liberec Region",
+            "capital": "Liberec"
+        },
+        {
+            "id": 7,
+            "name": "Hradec Králové Region",
+            "capital": "Hradec Králové"
+        },
+        {
+            "id": 8,
+            "name": "Pardubice Region",
+            "capital": "Pardubice"
+        },
+        {
+            "id": 9,
+            "name": "Olomouc Region",
+            "capital": "Olomouc"
+        },
+        {
+            "id": 10,
+            "name": "Moravian-Silesian Region",
+            "capital": "Ostrava"
+        },
+        {
+            "id": 11,
+            "name": "South Moravian Region",
+            "capital": "Brno"
+        },
+        {
+            "id": 12,
+            "name": "Zlín Region",
+            "capital": "Zlín"
+        },
+        {
+            "id": 13,
+            "name": "Vysočina Region",
+            "capital": "Jihlava"
+        },
+        {
+            "id": 14,
+            "name": "Prague",
+            "capital": "Prague"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "id": "WLF",
+    "name": {
+        "eng": "Wallis and Futuna",
+        "spa": "Wallis y Futuna"
+    },
+    "prefix": "+681",
+    "languages": [
+        "Wallisian",
+        "Futunan",
+        "French"
+    ],
+    "numberProvinces": 3,
+    "capital": "Mata-Utu",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alo",
+            "capital": "Mala'e"
+        },
+        {
+            "id": 2,
+            "name": "Sigave",
+            "capital": "Leava"
+        },
+        {
+            "id": 3,
+            "name": "Uvea",
+            "capital": "Mata-Utu"
+        }
+    ]
+}

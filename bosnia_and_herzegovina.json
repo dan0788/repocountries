@@ -1,0 +1,67 @@
+{
+    "id": "BIH",
+    "name": {
+        "eng": "Bosnia and Herzegovina",
+        "spa": "Bosnia y Herzegovina"
+    },
+    "prefix": "+387",
+    "languages": [
+        "Bosnian",
+        "Croatian",
+        "Serbian"
+    ],
+    "numberProvinces": 10,
+    "capital": "Sarajevo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Una-Sana Canton",
+            "capital": "Bihać"
+        },
+        {
+            "id": 2,
+            "name": "Posavina Canton",
+            "capital": "Orašje"
+        },
+        {
+            "id": 3,
+            "name": "Tuzla Canton",
+            "capital": "Tuzla"
+        },
+        {
+            "id": 4,
+            "name": "Zenica-Doboj Canton",
+            "capital": "Zenica"
+        },
+        {
+            "id": 5,
+            "name": "Bosnian Podrinje Canton Goražde",
+            "capital": "Goražde"
+        },
+        {
+            "id": 6,
+            "name": "Central Bosnia Canton",
+            "capital": "Travnik"
+        },
+        {
+            "id": 7,
+            "name": "Herzegovina-Neretva Canton",
+            "capital": "Mostar"
+        },
+        {
+            "id": 8,
+            "name": "West Herzegovina Canton",
+            "capital": "Široki Brijeg"
+        },
+        {
+            "id": 9,
+            "name": "Sarajevo Canton",
+            "capital": "Sarajevo"
+        },
+        {
+            "id": 10,
+            "name": "Canton 10",
+            "capital": "Livno"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "id": "SGP",
+    "name": {
+        "eng": "Singapore",
+        "spa": "Singapur"
+    },
+    "prefix": "+65",
+    "languages": [
+        "English",
+        "Malay",
+        "Mandarin",
+        "Tamil"
+    ],
+    "numberProvinces": 0,
+    "capital": "Singapore",
+    "provinces": []
+}

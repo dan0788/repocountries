@@ -1,0 +1,66 @@
+{
+    "id": "LSO",
+    "name": {
+        "eng": "Lesotho",
+        "spa": "Lesoto"
+    },
+    "prefix": "+266",
+    "languages": [
+        "Sotho",
+        "English"
+    ],
+    "numberProvinces": 10,
+    "capital": "Maseru",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Berea District",
+            "capital": "Teyateyaneng"
+        },
+        {
+            "id": 2,
+            "name": "Butha-Buthe District",
+            "capital": "Butha-Buthe"
+        },
+        {
+            "id": 3,
+            "name": "Leribe District",
+            "capital": "Hlotse"
+        },
+        {
+            "id": 4,
+            "name": "Mafeteng District",
+            "capital": "Mafeteng"
+        },
+        {
+            "id": 5,
+            "name": "Maseru District",
+            "capital": "Maseru"
+        },
+        {
+            "id": 6,
+            "name": "Mohale's Hoek District",
+            "capital": "Mohale's Hoek"
+        },
+        {
+            "id": 7,
+            "name": "Mokhotlong District",
+            "capital": "Mokhotlong"
+        },
+        {
+            "id": 8,
+            "name": "Qacha's Nek District",
+            "capital": "Qacha's Nek"
+        },
+        {
+            "id": 9,
+            "name": "Quthing District",
+            "capital": "Quthing"
+        },
+        {
+            "id": 10,
+            "name": "Thaba-Tseka District",
+            "capital": "Thaba-Tseka"
+        }
+    ]
+}

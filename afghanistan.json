@@ -1,0 +1,186 @@
+{
+    "id": "AFG",
+    "name": {
+        "eng": "Afghanistan",
+        "spa": "Afganistán"
+    },
+    "prefix": "+93",
+    "languages": [
+        "Dari",
+        "Pashto"
+    ],
+    "numberProvinces": 34,
+    "capital": "Kabul",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Badakhshan",
+            "capital": "Fayzabad"
+        },
+        {
+            "id": 2,
+            "name": "Badghis",
+            "capital": "Qala-e Naw"
+        },
+        {
+            "id": 3,
+            "name": "Baghlan",
+            "capital": "Puli Khumri"
+        },
+        {
+            "id": 4,
+            "name": "Balkh",
+            "capital": "Mazar-i-Sharif"
+        },
+        {
+            "id": 5,
+            "name": "Bamyan",
+            "capital": "Bamyan"
+        },
+        {
+            "id": 6,
+            "name": "Daykundi",
+            "capital": "Nili"
+        },
+        {
+            "id": 7,
+            "name": "Farah",
+            "capital": "Farah"
+        },
+        {
+            "id": 8,
+            "name": "Faryab",
+            "capital": "Maymana"
+        },
+        {
+            "id": 9,
+            "name": "Ghazni",
+            "capital": "Ghazni"
+        },
+        {
+            "id": 10,
+            "name": "Ghor",
+            "capital": "Firuzkuh"
+        },
+        {
+            "id": 11,
+            "name": "Helmand",
+            "capital": "Lashkar Gah"
+        },
+        {
+            "id": 12,
+            "name": "Herat",
+            "capital": "Herat"
+        },
+        {
+            "id": 13,
+            "name": "Jowzjan",
+            "capital": "Sheberghan"
+        },
+        {
+            "id": 14,
+            "name": "Kabul",
+            "capital": "Kabul"
+        },
+        {
+            "id": 15,
+            "name": "Kandahar",
+            "capital": "Kandahar"
+        },
+        {
+            "id": 16,
+            "name": "Kapisa",
+            "capital": "Mahmud-i-Raqi"
+        },
+        {
+            "id": 17,
+            "name": "Khost",
+            "capital": "Khost"
+        },
+        {
+            "id": 18,
+            "name": "Kunar",
+            "capital": "Asadabad"
+        },
+        {
+            "id": 19,
+            "name": "Kunduz",
+            "capital": "Kunduz"
+        },
+        {
+            "id": 20,
+            "name": "Laghman",
+            "capital": "Mihtarlam"
+        },
+        {
+            "id": 21,
+            "name": "Logar",
+            "capital": "Pul-i-Alam"
+        },
+        {
+            "id": 22,
+            "name": "Nangarhar",
+            "capital": "Jalalabad"
+        },
+        {
+            "id": 23,
+            "name": "Nimruz",
+            "capital": "Zaranj"
+        },
+        {
+            "id": 24,
+            "name": "Nuristan",
+            "capital": "Parun"
+        },
+        {
+            "id": 25,
+            "name": "Paktia",
+            "capital": "Gardez"
+        },
+        {
+            "id": 26,
+            "name": "Paktika",
+            "capital": "Sharana"
+        },
+        {
+            "id": 27,
+            "name": "Panjshir",
+            "capital": "Bazarak"
+        },
+        {
+            "id": 28,
+            "name": "Parwan",
+            "capital": "Charikar"
+        },
+        {
+            "id": 29,
+            "name": "Samangan",
+            "capital": "Aybak"
+        },
+        {
+            "id": 30,
+            "name": "Sar-e Pol",
+            "capital": "Sar-e Pol"
+        },
+        {
+            "id": 31,
+            "name": "Takhar",
+            "capital": "Taloqan"
+        },
+        {
+            "id": 32,
+            "name": "Uruzgan",
+            "capital": "Tarinkot"
+        },
+        {
+            "id": 33,
+            "name": "Wardak",
+            "capital": "Maidan Shar"
+        },
+        {
+            "id": 34,
+            "name": "Zabul",
+            "capital": "Qalat"
+        }
+    ]
+}

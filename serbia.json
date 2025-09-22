@@ -1,0 +1,25 @@
+{
+    "id": "SRB",
+    "name": {
+        "eng": "Serbia",
+        "spa": "Serbia"
+    },
+    "prefix": "+381",
+    "languages": [
+        "Serbian"
+    ],
+    "numberProvinces": 2,
+    "capital": "Belgrade",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Vojvodina",
+            "capital": "Novi Sad"
+        },
+        {
+            "id": 2,
+            "name": "Central Serbia",
+            "capital": "Belgrade"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "id": "MWI",
+    "name": {
+        "eng": "Malawi",
+        "spa": "Malaui"
+    },
+    "prefix": "+265",
+    "languages": [
+        "Chichewa",
+        "English"
+    ],
+    "numberProvinces": 3,
+    "capital": "Lilongwe",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central Region",
+            "capital": "Lilongwe"
+        },
+        {
+            "id": 2,
+            "name": "Northern Region",
+            "capital": "Mzuzu"
+        },
+        {
+            "id": 3,
+            "name": "Southern Region",
+            "capital": "Blantyre"
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "id": "ARE",
+    "name": {
+        "eng": "United Arab Emirates",
+        "spa": "Emiratos Árabes Unidos"
+    },
+    "prefix": "+971",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 7,
+    "capital": "Abu Dhabi",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Abu Dhabi",
+            "capital": "Abu Dhabi"
+        },
+        {
+            "id": 2,
+            "name": "Ajman",
+            "capital": "Ajman"
+        },
+        {
+            "id": 3,
+            "name": "Dubai",
+            "capital": "Dubai"
+        },
+        {
+            "id": 4,
+            "name": "Fujairah",
+            "capital": "Fujairah"
+        },
+        {
+            "id": 5,
+            "name": "Ras al-Khaimah",
+            "capital": "Ras al-Khaimah"
+        },
+        {
+            "id": 6,
+            "name": "Sharjah",
+            "capital": "Sharjah"
+        },
+        {
+            "id": 7,
+            "name": "Umm al-Quwain",
+            "capital": "Umm al-Quwain"
+        }
+    ]
+}

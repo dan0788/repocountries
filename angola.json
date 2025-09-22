@@ -1,0 +1,105 @@
+{
+    "id": "AGO",
+    "name": {
+        "eng": "Angola",
+        "spa": "Angola"
+    },
+    "prefix": "+244",
+    "languages": [
+        "Portuguese"
+    ],
+    "numberProvinces": 18,
+    "capital": "Luanda",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bengo",
+            "capital": "Caxito"
+        },
+        {
+            "id": 2,
+            "name": "Benguela",
+            "capital": "Benguela"
+        },
+        {
+            "id": 3,
+            "name": "Bié",
+            "capital": "Cuíto"
+        },
+        {
+            "id": 4,
+            "name": "Cabinda",
+            "capital": "Cabinda"
+        },
+        {
+            "id": 5,
+            "name": "Cuando Cubango",
+            "capital": "Menongue"
+        },
+        {
+            "id": 6,
+            "name": "Cuanza Norte",
+            "capital": "N'dalatando"
+        },
+        {
+            "id": 7,
+            "name": "Cuanza Sul",
+            "capital": "Sumbe"
+        },
+        {
+            "id": 8,
+            "name": "Cunene",
+            "capital": "Ondjiva"
+        },
+        {
+            "id": 9,
+            "name": "Huambo",
+            "capital": "Huambo"
+        },
+        {
+            "id": 10,
+            "name": "Huíla",
+            "capital": "Lubango"
+        },
+        {
+            "id": 11,
+            "name": "Luanda",
+            "capital": "Luanda"
+        },
+        {
+            "id": 12,
+            "name": "Lunda Norte",
+            "capital": "Dundo"
+        },
+        {
+            "id": 13,
+            "name": "Lunda Sul",
+            "capital": "Saurimo"
+        },
+        {
+            "id": 14,
+            "name": "Malanje",
+            "capital": "Malanje"
+        },
+        {
+            "id": 15,
+            "name": "Moxico",
+            "capital": "Luena"
+        },
+        {
+            "id": 16,
+            "name": "Namibe",
+            "capital": "Namibe"
+        },
+        {
+            "id": 17,
+            "name": "Uíge",
+            "capital": "Uíge"
+        },
+        {
+            "id": 18,
+            "name": "Zaire",
+            "capital": "M'banza Congo"
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "id": "CAN",
+    "name": {
+        "eng": "Canada",
+        "spa": "Canadá"
+    },
+    "prefix": "+1",
+    "languages": [
+        "English",
+        "French"
+    ],
+    "numberProvinces": 10,
+    "capital": "Ottawa",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alberta",
+            "capital": "Edmonton"
+        },
+        {
+            "id": 2,
+            "name": "British Columbia",
+            "capital": "Victoria"
+        },
+        {
+            "id": 3,
+            "name": "Manitoba",
+            "capital": "Winnipeg"
+        },
+        {
+            "id": 4,
+            "name": "New Brunswick",
+            "capital": "Fredericton"
+        },
+        {
+            "id": 5,
+            "name": "Newfoundland and Labrador",
+            "capital": "St. John's"
+        },
+        {
+            "id": 6,
+            "name": "Nova Scotia",
+            "capital": "Halifax"
+        },
+        {
+            "id": 7,
+            "name": "Ontario",
+            "capital": "Toronto"
+        },
+        {
+            "id": 8,
+            "name": "Prince Edward Island",
+            "capital": "Charlottetown"
+        },
+        {
+            "id": 9,
+            "name": "Quebec",
+            "capital": "Quebec City"
+        },
+        {
+            "id": 10,
+            "name": "Saskatchewan",
+            "capital": "Regina"
+        }
+    ]
+}

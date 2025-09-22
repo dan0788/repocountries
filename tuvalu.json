@@ -1,0 +1,61 @@
+{
+    "id": "TUV",
+    "name": {
+        "eng": "Tuvalu",
+        "spa": "Tuvalu"
+    },
+    "prefix": "+688",
+    "languages": [
+        "Tuvaluan",
+        "English"
+    ],
+    "numberProvinces": 9,
+    "capital": "Funafuti",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Funafuti",
+            "capital": "Funafuti"
+        },
+        {
+            "id": 2,
+            "name": "Nanumaga",
+            "capital": "Nanumaga"
+        },
+        {
+            "id": 3,
+            "name": "Nanumea",
+            "capital": "Nanumea"
+        },
+        {
+            "id": 4,
+            "name": "Niutao",
+            "capital": "Niutao"
+        },
+        {
+            "id": 5,
+            "name": "Nui",
+            "capital": "Nui"
+        },
+        {
+            "id": 6,
+            "name": "Nukufetau",
+            "capital": "Nukufetau"
+        },
+        {
+            "id": 7,
+            "name": "Nukulaelae",
+            "capital": "Nukulaelae"
+        },
+        {
+            "id": 8,
+            "name": "Vaitupu",
+            "capital": "Vaitupu"
+        },
+        {
+            "id": 9,
+            "name": "Funafuti",
+            "capital": "Funafuti"
+        }
+    ]
+}

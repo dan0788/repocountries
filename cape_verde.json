@@ -1,0 +1,125 @@
+{
+    "id": "CPV",
+    "name": {
+        "eng": "Cape Verde",
+        "spa": "Cabo Verde"
+    },
+    "prefix": "+238",
+    "languages": [
+        "Portuguese"
+    ],
+    "numberProvinces": 22,
+    "capital": "Praia",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Boa Vista",
+            "capital": "Sal Rei"
+        },
+        {
+            "id": 2,
+            "name": "Brava",
+            "capital": "Nova Sintra"
+        },
+        {
+            "id": 3,
+            "name": "Maio",
+            "capital": "Vila do Maio"
+        },
+        {
+            "id": 4,
+            "name": "Mosteiros",
+            "capital": "Mosteiros"
+        },
+        {
+            "id": 5,
+            "name": "Paúl",
+            "capital": "Vila das Pombas"
+        },
+        {
+            "id": 6,
+            "name": "Porto Novo",
+            "capital": "Porto Novo"
+        },
+        {
+            "id": 7,
+            "name": "Praia",
+            "capital": "Praia"
+        },
+        {
+            "id": 8,
+            "name": "Ribeira Brava",
+            "capital": "Ribeira Brava"
+        },
+        {
+            "id": 9,
+            "name": "Ribeira Grande",
+            "capital": "Ribeira Grande"
+        },
+        {
+            "id": 10,
+            "name": "Sal",
+            "capital": "Espargos"
+        },
+        {
+            "id": 11,
+            "name": "Santa Catarina",
+            "capital": "Assomada"
+        },
+        {
+            "id": 12,
+            "name": "Santa Cruz",
+            "capital": "Pedra Badejo"
+        },
+        {
+            "id": 13,
+            "name": "São Domingos",
+            "capital": "São Domingos"
+        },
+        {
+            "id": 14,
+            "name": "São Filipe",
+            "capital": "São Filipe"
+        },
+        {
+            "id": 15,
+            "name": "São Miguel",
+            "capital": "Calheta de São Miguel"
+        },
+        {
+            "id": 16,
+            "name": "São Salvador do Mundo",
+            "capital": "Vila de Picos"
+        },
+        {
+            "id": 17,
+            "name": "São Vicente",
+            "capital": "Mindelo"
+        },
+        {
+            "id": 18,
+            "name": "Tarrafal",
+            "capital": "Tarrafal"
+        },
+        {
+            "id": 19,
+            "name": "Tarrafal de São Nicolau",
+            "capital": "Tarrafal de São Nicolau"
+        },
+        {
+            "id": 20,
+            "name": "Ribeira Grande de Santiago",
+            "capital": "Ribeira Grande de Santiago"
+        },
+        {
+            "id": 21,
+            "name": "Santa Catarina do Fogo",
+            "capital": "Cova Figueira"
+        },
+        {
+            "id": 22,
+            "name": "São Lourenço dos Órgãos",
+            "capital": "São Lourenço dos Órgãos"
+        }
+    ]
+}

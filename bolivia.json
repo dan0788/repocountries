@@ -1,0 +1,62 @@
+{
+    "id": "BOL",
+    "name": {
+        "eng": "Bolivia",
+        "spa": "Bolivia"
+    },
+    "prefix": "+591",
+    "languages": [
+        "Spanish",
+        "Quechua",
+        "Aymara"
+    ],
+    "numberProvinces": 9,
+    "capital": "Sucre",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Beni",
+            "capital": "Trinidad"
+        },
+        {
+            "id": 2,
+            "name": "Chuquisaca",
+            "capital": "Sucre"
+        },
+        {
+            "id": 3,
+            "name": "Cochabamba",
+            "capital": "Cochabamba"
+        },
+        {
+            "id": 4,
+            "name": "La Paz",
+            "capital": "La Paz"
+        },
+        {
+            "id": 5,
+            "name": "Oruro",
+            "capital": "Oruro"
+        },
+        {
+            "id": 6,
+            "name": "Pando",
+            "capital": "Cobija"
+        },
+        {
+            "id": 7,
+            "name": "Potosí",
+            "capital": "Potosí"
+        },
+        {
+            "id": 8,
+            "name": "Santa Cruz",
+            "capital": "Santa Cruz de la Sierra"
+        },
+        {
+            "id": 9,
+            "name": "Tarija",
+            "capital": "Tarija"
+        }
+    ]
+}

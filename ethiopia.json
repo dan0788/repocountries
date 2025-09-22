@@ -1,0 +1,75 @@
+{
+    "id": "ETH",
+    "name": {
+        "eng": "Ethiopia",
+        "spa": "Etiopía"
+    },
+    "prefix": "+251",
+    "languages": [
+        "Amharic"
+    ],
+    "numberProvinces": 12,
+    "capital": "Addis Ababa",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Addis Ababa",
+            "capital": "Addis Ababa"
+        },
+        {
+            "id": 2,
+            "name": "Afar Region",
+            "capital": "Semera"
+        },
+        {
+            "id": 3,
+            "name": "Amhara Region",
+            "capital": "Bahir Dar"
+        },
+        {
+            "id": 4,
+            "name": "Benishangul-Gumuz Region",
+            "capital": "Asosa"
+        },
+        {
+            "id": 5,
+            "name": "Dire Dawa",
+            "capital": "Dire Dawa"
+        },
+        {
+            "id": 6,
+            "name": "Gambela Region",
+            "capital": "Gambela"
+        },
+        {
+            "id": 7,
+            "name": "Harari Region",
+            "capital": "Harar"
+        },
+        {
+            "id": 8,
+            "name": "Oromia Region",
+            "capital": "Addis Ababa"
+        },
+        {
+            "id": 9,
+            "name": "Sidama Region",
+            "capital": "Hawassa"
+        },
+        {
+            "id": 10,
+            "name": "Somali Region",
+            "capital": "Jijiga"
+        },
+        {
+            "id": 11,
+            "name": "Southern Nations, Nationalities, and Peoples' Region",
+            "capital": "Awasa"
+        },
+        {
+            "id": 12,
+            "name": "Tigray Region",
+            "capital": "Mekelle"
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "id": "BLZ",
+    "name": {
+        "eng": "Belize",
+        "spa": "Belice"
+    },
+    "prefix": "+501",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 6,
+    "capital": "Belmopan",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Belize District",
+            "capital": "Belize City"
+        },
+        {
+            "id": 2,
+            "name": "Cayo District",
+            "capital": "Belmopan"
+        },
+        {
+            "id": 3,
+            "name": "Corozal District",
+            "capital": "Corozal"
+        },
+        {
+            "id": 4,
+            "name": "Orange Walk District",
+            "capital": "Orange Walk Town"
+        },
+        {
+            "id": 5,
+            "name": "Stann Creek District",
+            "capital": "Dangriga"
+        },
+        {
+            "id": 6,
+            "name": "Toledo District",
+            "capital": "Punta Gorda"
+        }
+    ]
+}

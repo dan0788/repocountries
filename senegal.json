@@ -1,0 +1,85 @@
+{
+    "id": "SEN",
+    "name": {
+        "eng": "Senegal",
+        "spa": "Senegal"
+    },
+    "prefix": "+221",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 14,
+    "capital": "Dakar",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Dakar Region",
+            "capital": "Dakar"
+        },
+        {
+            "id": 2,
+            "name": "Diourbel Region",
+            "capital": "Diourbel"
+        },
+        {
+            "id": 3,
+            "name": "Fatick Region",
+            "capital": "Fatick"
+        },
+        {
+            "id": 4,
+            "name": "Kaffrine Region",
+            "capital": "Kaffrine"
+        },
+        {
+            "id": 5,
+            "name": "Kaolack Region",
+            "capital": "Kaolack"
+        },
+        {
+            "id": 6,
+            "name": "Kédougou Region",
+            "capital": "Kédougou"
+        },
+        {
+            "id": 7,
+            "name": "Kolda Region",
+            "capital": "Kolda"
+        },
+        {
+            "id": 8,
+            "name": "Louga Region",
+            "capital": "Louga"
+        },
+        {
+            "id": 9,
+            "name": "Matam Region",
+            "capital": "Matam"
+        },
+        {
+            "id": 10,
+            "name": "Saint-Louis Region",
+            "capital": "Saint-Louis"
+        },
+        {
+            "id": 11,
+            "name": "Sédhiou Region",
+            "capital": "Sédhiou"
+        },
+        {
+            "id": 12,
+            "name": "Tambacounda Region",
+            "capital": "Tambacounda"
+        },
+        {
+            "id": 13,
+            "name": "Thiès Region",
+            "capital": "Thiès"
+        },
+        {
+            "id": 14,
+            "name": "Ziguinchor Region",
+            "capital": "Ziguinchor"
+        }
+    ]
+}

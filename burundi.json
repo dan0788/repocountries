@@ -1,0 +1,106 @@
+{
+    "id": "BDI",
+    "name": {
+        "eng": "Burundi",
+        "spa": "Burundi"
+    },
+    "prefix": "+257",
+    "languages": [
+        "Kirundi",
+        "French"
+    ],
+    "numberProvinces": 18,
+    "capital": "Gitega",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bubanza",
+            "capital": "Bubanza"
+        },
+        {
+            "id": 2,
+            "name": "Bujumbura Mairie",
+            "capital": "Bujumbura"
+        },
+        {
+            "id": 3,
+            "name": "Bujumbura Rural",
+            "capital": "Isare"
+        },
+        {
+            "id": 4,
+            "name": "Bururi",
+            "capital": "Bururi"
+        },
+        {
+            "id": 5,
+            "name": "Cankuzo",
+            "capital": "Cankuzo"
+        },
+        {
+            "id": 6,
+            "name": "Cibitoke",
+            "capital": "Cibitoke"
+        },
+        {
+            "id": 7,
+            "name": "Gitega",
+            "capital": "Gitega"
+        },
+        {
+            "id": 8,
+            "name": "Karuzi",
+            "capital": "Karuzi"
+        },
+        {
+            "id": 9,
+            "name": "Kayanza",
+            "capital": "Kayanza"
+        },
+        {
+            "id": 10,
+            "name": "Kirundo",
+            "capital": "Kirundo"
+        },
+        {
+            "id": 11,
+            "name": "Makamba",
+            "capital": "Makamba"
+        },
+        {
+            "id": 12,
+            "name": "Muramvya",
+            "capital": "Muramvya"
+        },
+        {
+            "id": 13,
+            "name": "Muyinga",
+            "capital": "Muyinga"
+        },
+        {
+            "id": 14,
+            "name": "Ngozi",
+            "capital": "Ngozi"
+        },
+        {
+            "id": 15,
+            "name": "Rutana",
+            "capital": "Rutana"
+        },
+        {
+            "id": 16,
+            "name": "Ruyigi",
+            "capital": "Ruyigi"
+        },
+        {
+            "id": 17,
+            "name": "Rumonge",
+            "capital": "Rumonge"
+        },
+        {
+            "id": 18,
+            "name": "Bujumbura",
+            "capital": "Bujumbura"
+        }
+    ]
+}

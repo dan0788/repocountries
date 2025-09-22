@@ -1,0 +1,14 @@
+{
+    "id": "VGB",
+    "name": {
+        "eng": "British Virgin Islands",
+        "spa": "Islas Vírgenes Británicas"
+    },
+    "prefix": "+1-284",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Road Town",
+    "provinces": []
+}

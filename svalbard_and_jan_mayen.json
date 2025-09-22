@@ -1,0 +1,25 @@
+{
+    "id": "SJM",
+    "name": {
+        "eng": "Svalbard and Jan Mayen",
+        "spa": "Svalbard y Jan Mayen"
+    },
+    "prefix": "+47",
+    "languages": [
+        "Norwegian"
+    ],
+    "numberProvinces": 2,
+    "capital": "Longyearbyen",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Svalbard",
+            "capital": "Longyearbyen"
+        },
+        {
+            "id": 2,
+            "name": "Jan Mayen",
+            "capital": "Olonkinbyen"
+        }
+    ]
+}

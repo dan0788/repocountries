@@ -1,0 +1,37 @@
+{
+    "id": "FJI",
+    "name": {
+        "eng": "Fiji",
+        "spa": "Fiyi"
+    },
+    "prefix": "+679",
+    "languages": [
+        "English",
+        "Fijian",
+        "Fiji Hindi"
+    ],
+    "numberProvinces": 4,
+    "capital": "Suva",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central Division",
+            "capital": "Suva"
+        },
+        {
+            "id": 2,
+            "name": "Eastern Division",
+            "capital": "Levuka"
+        },
+        {
+            "id": 3,
+            "name": "Northern Division",
+            "capital": "Labasa"
+        },
+        {
+            "id": 4,
+            "name": "Western Division",
+            "capital": "Lautoka"
+        }
+    ]
+}

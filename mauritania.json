@@ -1,0 +1,91 @@
+{
+    "id": "MRT",
+    "name": {
+        "eng": "Mauritania",
+        "spa": "Mauritania"
+    },
+    "prefix": "+222",
+    "languages": [
+        "Arabic",
+        "French"
+    ],
+    "numberProvinces": 15,
+    "capital": "Nouakchott",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Adrar Region",
+            "capital": "Atar"
+        },
+        {
+            "id": 2,
+            "name": "Assaba Region",
+            "capital": "Kiffa"
+        },
+        {
+            "id": 3,
+            "name": "Brakna Region",
+            "capital": "Aleg"
+        },
+        {
+            "id": 4,
+            "name": "Dakhlet Nouadhibou Region",
+            "capital": "Nouadhibou"
+        },
+        {
+            "id": 5,
+            "name": "Gorgol Region",
+            "capital": "Kaédi"
+        },
+        {
+            "id": 6,
+            "name": "Guidimaka Region",
+            "capital": "Sélibaby"
+        },
+        {
+            "id": 7,
+            "name": "Hodh Ech Chargui Region",
+            "capital": "Néma"
+        },
+        {
+            "id": 8,
+            "name": "Hodh El Gharbi Region",
+            "capital": "Ayoun el Atrous"
+        },
+        {
+            "id": 9,
+            "name": "Inchiri Region",
+            "capital": "Akjoujt"
+        },
+        {
+            "id": 10,
+            "name": "Nouakchott-Nord Region",
+            "capital": "Dar Naim"
+        },
+        {
+            "id": 11,
+            "name": "Nouakchott-Ouest Region",
+            "capital": "Tevragh-Zeina"
+        },
+        {
+            "id": 12,
+            "name": "Nouakchott-Sud Region",
+            "capital": "Arafat"
+        },
+        {
+            "id": 13,
+            "name": "Tagant Region",
+            "capital": "Tidjikja"
+        },
+        {
+            "id": 14,
+            "name": "Tiris Zemmour Region",
+            "capital": "Zouérat"
+        },
+        {
+            "id": 15,
+            "name": "Trarza Region",
+            "capital": "Rosso"
+        }
+    ]
+}

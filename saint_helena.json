@@ -1,0 +1,30 @@
+{
+    "id": "SHN",
+    "name": {
+        "eng": "Saint Helena, Ascension and Tristan da Cunha",
+        "spa": "Santa Elena, Ascensión y Tristán de Acuña"
+    },
+    "prefix": "+290",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 3,
+    "capital": "Jamestown",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Saint Helena",
+            "capital": "Jamestown"
+        },
+        {
+            "id": 2,
+            "name": "Ascension Island",
+            "capital": "Georgetown"
+        },
+        {
+            "id": 3,
+            "name": "Tristan da Cunha",
+            "capital": "Edinburgh of the Seven Seas"
+        }
+    ]
+}

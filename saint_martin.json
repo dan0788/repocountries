@@ -1,0 +1,20 @@
+{
+    "id": "MAF",
+    "name": {
+        "eng": "Saint Martin (French part)",
+        "spa": "San Martín (parte francesa)"
+    },
+    "prefix": "+590",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 1,
+    "capital": "Marigot",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Saint Martin",
+            "capital": "Marigot"
+        }
+    ]
+}

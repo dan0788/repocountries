@@ -1,0 +1,105 @@
+{
+    "id": "HND",
+    "name": {
+        "eng": "Honduras",
+        "spa": "Honduras"
+    },
+    "prefix": "+504",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 18,
+    "capital": "Tegucigalpa",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Atlántida",
+            "capital": "La Ceiba"
+        },
+        {
+            "id": 2,
+            "name": "Choluteca",
+            "capital": "Choluteca"
+        },
+        {
+            "id": 3,
+            "name": "Colón",
+            "capital": "Trujillo"
+        },
+        {
+            "id": 4,
+            "name": "Comayagua",
+            "capital": "Comayagua"
+        },
+        {
+            "id": 5,
+            "name": "Copán",
+            "capital": "Santa Rosa de Copán"
+        },
+        {
+            "id": 6,
+            "name": "Cortés",
+            "capital": "San Pedro Sula"
+        },
+        {
+            "id": 7,
+            "name": "El Paraíso",
+            "capital": "Yuscarán"
+        },
+        {
+            "id": 8,
+            "name": "Francisco Morazán",
+            "capital": "Tegucigalpa"
+        },
+        {
+            "id": 9,
+            "name": "Gracias a Dios",
+            "capital": "Puerto Lempira"
+        },
+        {
+            "id": 10,
+            "name": "Intibucá",
+            "capital": "La Esperanza"
+        },
+        {
+            "id": 11,
+            "name": "Islas de la Bahía",
+            "capital": "Roatán"
+        },
+        {
+            "id": 12,
+            "name": "La Paz",
+            "capital": "La Paz"
+        },
+        {
+            "id": 13,
+            "name": "Lempira",
+            "capital": "Gracias"
+        },
+        {
+            "id": 14,
+            "name": "Ocotepeque",
+            "capital": "Nueva Ocotepeque"
+        },
+        {
+            "id": 15,
+            "name": "Olancho",
+            "capital": "Juticalpa"
+        },
+        {
+            "id": 16,
+            "name": "Santa Bárbara",
+            "capital": "Santa Bárbara"
+        },
+        {
+            "id": 17,
+            "name": "Valle",
+            "capital": "Nacaome"
+        },
+        {
+            "id": 18,
+            "name": "Yoro",
+            "capital": "Yoro"
+        }
+    ]
+}

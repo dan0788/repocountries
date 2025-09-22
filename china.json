@@ -1,0 +1,130 @@
+{
+    "id": "CHN",
+    "name": {
+        "eng": "China",
+        "spa": "China"
+    },
+    "prefix": "+86",
+    "languages": [
+        "Mandarin"
+    ],
+    "numberProvinces": 23,
+    "capital": "Beijing",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Anhui",
+            "capital": "Hefei"
+        },
+        {
+            "id": 2,
+            "name": "Fujian",
+            "capital": "Fuzhou"
+        },
+        {
+            "id": 3,
+            "name": "Gansu",
+            "capital": "Lanzhou"
+        },
+        {
+            "id": 4,
+            "name": "Guangdong",
+            "capital": "Guangzhou"
+        },
+        {
+            "id": 5,
+            "name": "Guizhou",
+            "capital": "Guiyang"
+        },
+        {
+            "id": 6,
+            "name": "Hainan",
+            "capital": "Haikou"
+        },
+        {
+            "id": 7,
+            "name": "Hebei",
+            "capital": "Shijiazhuang"
+        },
+        {
+            "id": 8,
+            "name": "Heilongjiang",
+            "capital": "Harbin"
+        },
+        {
+            "id": 9,
+            "name": "Henan",
+            "capital": "Zhengzhou"
+        },
+        {
+            "id": 10,
+            "name": "Hubei",
+            "capital": "Wuhan"
+        },
+        {
+            "id": 11,
+            "name": "Hunan",
+            "capital": "Changsha"
+        },
+        {
+            "id": 12,
+            "name": "Jiangsu",
+            "capital": "Nanjing"
+        },
+        {
+            "id": 13,
+            "name": "Jiangxi",
+            "capital": "Nanchang"
+        },
+        {
+            "id": 14,
+            "name": "Jilin",
+            "capital": "Changchun"
+        },
+        {
+            "id": 15,
+            "name": "Liaoning",
+            "capital": "Shenyang"
+        },
+        {
+            "id": 16,
+            "name": "Qinghai",
+            "capital": "Xining"
+        },
+        {
+            "id": 17,
+            "name": "Shaanxi",
+            "capital": "Xi'an"
+        },
+        {
+            "id": 18,
+            "name": "Shandong",
+            "capital": "Jinan"
+        },
+        {
+            "id": 19,
+            "name": "Shanxi",
+            "capital": "Taiyuan"
+        },
+        {
+            "id": 20,
+            "name": "Sichuan",
+            "capital": "Chengdu"
+        },
+        {
+            "id": 21,
+            "name": "Yunnan",
+            "capital": "Kunming"
+        },
+        {
+            "id": 22,
+            "name": "Zhejiang",
+            "capital": "Hangzhou"
+        },
+        {
+            "id": 23,
+            "name": "Taiwan",
+            "capital": "Taipei"
+        }
+    ]
+}

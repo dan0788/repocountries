@@ -1,0 +1,55 @@
+{
+    "id": "GIN",
+    "name": {
+        "eng": "Guinea",
+        "spa": "Guinea"
+    },
+    "prefix": "+224",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 8,
+    "capital": "Conakry",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Boké Region",
+            "capital": "Boké"
+        },
+        {
+            "id": 2,
+            "name": "Faranah Region",
+            "capital": "Faranah"
+        },
+        {
+            "id": 3,
+            "name": "Kankan Region",
+            "capital": "Kankan"
+        },
+        {
+            "id": 4,
+            "name": "Kindia Region",
+            "capital": "Kindia"
+        },
+        {
+            "id": 5,
+            "name": "Labé Region",
+            "capital": "Labé"
+        },
+        {
+            "id": 6,
+            "name": "Mamou Region",
+            "capital": "Mamou"
+        },
+        {
+            "id": 7,
+            "name": "Nzérékoré Region",
+            "capital": "Nzérékoré"
+        },
+        {
+            "id": 8,
+            "name": "Conakry",
+            "capital": "Conakry"
+        }
+    ]
+}

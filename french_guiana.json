@@ -1,0 +1,14 @@
+{
+    "id": "GUF",
+    "name": {
+        "eng": "French Guiana",
+        "spa": "Guayana Francesa"
+    },
+    "prefix": "+594",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 0,
+    "capital": "Cayenne",
+    "provinces": []
+}

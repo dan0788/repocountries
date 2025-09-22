@@ -1,0 +1,35 @@
+{
+    "id": "TJK",
+    "name": {
+        "eng": "Tajikistan",
+        "spa": "Tayikistán"
+    },
+    "prefix": "+992",
+    "languages": [
+        "Tajik"
+    ],
+    "numberProvinces": 4,
+    "capital": "Dushanbe",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Sughd Province",
+            "capital": "Khujand"
+        },
+        {
+            "id": 2,
+            "name": "Khatlon Province",
+            "capital": "Bokhtar"
+        },
+        {
+            "id": 3,
+            "name": "Gorno-Badakhshan Autonomous Province",
+            "capital": "Khorugh"
+        },
+        {
+            "id": 4,
+            "name": "Districts of Republican Subordination",
+            "capital": "Dushanbe"
+        }
+    ]
+}

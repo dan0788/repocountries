@@ -1,0 +1,150 @@
+{
+    "id": "EGY",
+    "name": {
+        "eng": "Egypt",
+        "spa": "Egipto"
+    },
+    "prefix": "+20",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 27,
+    "capital": "Cairo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alexandria",
+            "capital": "Alexandria"
+        },
+        {
+            "id": 2,
+            "name": "Aswan",
+            "capital": "Aswan"
+        },
+        {
+            "id": 3,
+            "name": "Assiut",
+            "capital": "Assiut"
+        },
+        {
+            "id": 4,
+            "name": "Beheira",
+            "capital": "Damanhur"
+        },
+        {
+            "id": 5,
+            "name": "Beni Suef",
+            "capital": "Beni Suef"
+        },
+        {
+            "id": 6,
+            "name": "Cairo",
+            "capital": "Cairo"
+        },
+        {
+            "id": 7,
+            "name": "Dakahlia",
+            "capital": "Mansoura"
+        },
+        {
+            "id": 8,
+            "name": "Damietta",
+            "capital": "Damietta"
+        },
+        {
+            "id": 9,
+            "name": "Faiyum",
+            "capital": "Faiyum"
+        },
+        {
+            "id": 10,
+            "name": "Gharbia",
+            "capital": "Tanta"
+        },
+        {
+            "id": 11,
+            "name": "Giza",
+            "capital": "Giza"
+        },
+        {
+            "id": 12,
+            "name": "Ismailia",
+            "capital": "Ismailia"
+        },
+        {
+            "id": 13,
+            "name": "Kafr El Sheikh",
+            "capital": "Kafr El Sheikh"
+        },
+        {
+            "id": 14,
+            "name": "Luxor",
+            "capital": "Luxor"
+        },
+        {
+            "id": 15,
+            "name": "Matrouh",
+            "capital": "Marsa Matrouh"
+        },
+        {
+            "id": 16,
+            "name": "Minya",
+            "capital": "Minya"
+        },
+        {
+            "id": 17,
+            "name": "Monufia",
+            "capital": "Shibin El Kom"
+        },
+        {
+            "id": 18,
+            "name": "New Valley",
+            "capital": "Kharga Oasis"
+        },
+        {
+            "id": 19,
+            "name": "North Sinai",
+            "capital": "Arish"
+        },
+        {
+            "id": 20,
+            "name": "Port Said",
+            "capital": "Port Said"
+        },
+        {
+            "id": 21,
+            "name": "Qalyubia",
+            "capital": "Banha"
+        },
+        {
+            "id": 22,
+            "name": "Qena",
+            "capital": "Qena"
+        },
+        {
+            "id": 23,
+            "name": "Red Sea",
+            "capital": "Hurghada"
+        },
+        {
+            "id": 24,
+            "name": "Sharqia",
+            "capital": "Zagazig"
+        },
+        {
+            "id": 25,
+            "name": "Sohag",
+            "capital": "Sohag"
+        },
+        {
+            "id": 26,
+            "name": "South Sinai",
+            "capital": "El Tor"
+        },
+        {
+            "id": 27,
+            "name": "Suez",
+            "capital": "Suez"
+        }
+    ]
+}

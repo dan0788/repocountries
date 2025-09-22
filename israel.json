@@ -1,0 +1,46 @@
+{
+    "id": "ISR",
+    "name": {
+        "eng": "Israel",
+        "spa": "Israel"
+    },
+    "prefix": "+972",
+    "languages": [
+        "Hebrew",
+        "Arabic"
+    ],
+    "numberProvinces": 6,
+    "capital": "Jerusalem",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central District",
+            "capital": "Ramla"
+        },
+        {
+            "id": 2,
+            "name": "Haifa District",
+            "capital": "Haifa"
+        },
+        {
+            "id": 3,
+            "name": "Jerusalem District",
+            "capital": "Jerusalem"
+        },
+        {
+            "id": 4,
+            "name": "Northern District",
+            "capital": "Nazareth"
+        },
+        {
+            "id": 5,
+            "name": "Southern District",
+            "capital": "Beersheba"
+        },
+        {
+            "id": 6,
+            "name": "Tel Aviv District",
+            "capital": "Tel Aviv"
+        }
+    ]
+}

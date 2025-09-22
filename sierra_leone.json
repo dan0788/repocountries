@@ -1,0 +1,35 @@
+{
+    "id": "SLE",
+    "name": {
+        "eng": "Sierra Leone",
+        "spa": "Sierra Leona"
+    },
+    "prefix": "+232",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 4,
+    "capital": "Freetown",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Eastern Province",
+            "capital": "Kenema"
+        },
+        {
+            "id": 2,
+            "name": "Northern Province",
+            "capital": "Makeni"
+        },
+        {
+            "id": 3,
+            "name": "Southern Province",
+            "capital": "Bo"
+        },
+        {
+            "id": 4,
+            "name": "Western Area",
+            "capital": "Freetown"
+        }
+    ]
+}

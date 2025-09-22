@@ -1,0 +1,90 @@
+{
+    "id": "EST",
+    "name": {
+        "eng": "Estonia",
+        "spa": "Estonia"
+    },
+    "prefix": "+372",
+    "languages": [
+        "Estonian"
+    ],
+    "numberProvinces": 15,
+    "capital": "Tallinn",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Harju County",
+            "capital": "Tallinn"
+        },
+        {
+            "id": 2,
+            "name": "Hiiu County",
+            "capital": "Kärdla"
+        },
+        {
+            "id": 3,
+            "name": "Ida-Viru County",
+            "capital": "Jõhvi"
+        },
+        {
+            "id": 4,
+            "name": "Jõgeva County",
+            "capital": "Jõgeva"
+        },
+        {
+            "id": 5,
+            "name": "Järva County",
+            "capital": "Paide"
+        },
+        {
+            "id": 6,
+            "name": "Lääne County",
+            "capital": "Haapsalu"
+        },
+        {
+            "id": 7,
+            "name": "Lääne-Viru County",
+            "capital": "Rakvere"
+        },
+        {
+            "id": 8,
+            "name": "Põlva County",
+            "capital": "Põlva"
+        },
+        {
+            "id": 9,
+            "name": "Pärnu County",
+            "capital": "Pärnu"
+        },
+        {
+            "id": 10,
+            "name": "Rapla County",
+            "capital": "Rapla"
+        },
+        {
+            "id": 11,
+            "name": "Saare County",
+            "capital": "Kuressaare"
+        },
+        {
+            "id": 12,
+            "name": "Tartu County",
+            "capital": "Tartu"
+        },
+        {
+            "id": 13,
+            "name": "Valga County",
+            "capital": "Valga"
+        },
+        {
+            "id": 14,
+            "name": "Viljandi County",
+            "capital": "Viljandi"
+        },
+        {
+            "id": 15,
+            "name": "Võru County",
+            "capital": "Võru"
+        }
+    ]
+}

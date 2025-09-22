@@ -1,0 +1,86 @@
+{
+    "id": "CAF",
+    "name": {
+        "eng": "Central African Republic",
+        "spa": "República Centroafricana"
+    },
+    "prefix": "+236",
+    "languages": [
+        "French",
+        "Sango"
+    ],
+    "numberProvinces": 14,
+    "capital": "Bangui",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bamingui-Bangoran",
+            "capital": "Ndélé"
+        },
+        {
+            "id": 2,
+            "name": "Basse-Kotto",
+            "capital": "Mobaye"
+        },
+        {
+            "id": 3,
+            "name": "Haute-Kotto",
+            "capital": "Bria"
+        },
+        {
+            "id": 4,
+            "name": "Haut-Mbomou",
+            "capital": "Obo"
+        },
+        {
+            "id": 5,
+            "name": "Mambéré-Kadéï",
+            "capital": "Berbérati"
+        },
+        {
+            "id": 6,
+            "name": "Mbomou",
+            "capital": "Bangassou"
+        },
+        {
+            "id": 7,
+            "name": "Nana-Grébizi",
+            "capital": "Kaga-Bandoro"
+        },
+        {
+            "id": 8,
+            "name": "Nana-Mambéré",
+            "capital": "Bouar"
+        },
+        {
+            "id": 9,
+            "name": "Ombella-M'Poko",
+            "capital": "Bimbo"
+        },
+        {
+            "id": 10,
+            "name": "Ouaka",
+            "capital": "Bambari"
+        },
+        {
+            "id": 11,
+            "name": "Ouham",
+            "capital": "Bossangoa"
+        },
+        {
+            "id": 12,
+            "name": "Ouham-Pendé",
+            "capital": "Bozoum"
+        },
+        {
+            "id": 13,
+            "name": "Vakaga",
+            "capital": "Birao"
+        },
+        {
+            "id": 14,
+            "name": "Sangha-Mbaéré",
+            "capital": "Nola"
+        }
+    ]
+}

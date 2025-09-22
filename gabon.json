@@ -1,0 +1,60 @@
+{
+    "id": "GAB",
+    "name": {
+        "eng": "Gabon",
+        "spa": "Gabón"
+    },
+    "prefix": "+241",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 9,
+    "capital": "Libreville",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Estuaire",
+            "capital": "Libreville"
+        },
+        {
+            "id": 2,
+            "name": "Haut-Ogooué",
+            "capital": "Franceville"
+        },
+        {
+            "id": 3,
+            "name": "Moyen-Ogooué",
+            "capital": "Lambaréné"
+        },
+        {
+            "id": 4,
+            "name": "Ngounié",
+            "capital": "Mouila"
+        },
+        {
+            "id": 5,
+            "name": "Nyanga",
+            "capital": "Tchibanga"
+        },
+        {
+            "id": 6,
+            "name": "Ogooué-Ivindo",
+            "capital": "Makokou"
+        },
+        {
+            "id": 7,
+            "name": "Ogooué-Lolo",
+            "capital": "Koulamoutou"
+        },
+        {
+            "id": 8,
+            "name": "Ogooué-Maritime",
+            "capital": "Port-Gentil"
+        },
+        {
+            "id": 9,
+            "name": "Woleu-Ntem",
+            "capital": "Oyem"
+        }
+    ]
+}

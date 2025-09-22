@@ -1,0 +1,130 @@
+{
+    "id": "ARG",
+    "name": {
+        "eng": "Argentina",
+        "spa": "Argentina"
+    },
+    "prefix": "+54",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 23,
+    "capital": "Buenos Aires",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Buenos Aires",
+            "capital": "La Plata"
+        },
+        {
+            "id": 2,
+            "name": "Catamarca",
+            "capital": "San Fernando del Valle de Catamarca"
+        },
+        {
+            "id": 3,
+            "name": "Chaco",
+            "capital": "Resistencia"
+        },
+        {
+            "id": 4,
+            "name": "Chubut",
+            "capital": "Rawson"
+        },
+        {
+            "id": 5,
+            "name": "Córdoba",
+            "capital": "Córdoba"
+        },
+        {
+            "id": 6,
+            "name": "Corrientes",
+            "capital": "Corrientes"
+        },
+        {
+            "id": 7,
+            "name": "Entre Ríos",
+            "capital": "Paraná"
+        },
+        {
+            "id": 8,
+            "name": "Formosa",
+            "capital": "Formosa"
+        },
+        {
+            "id": 9,
+            "name": "Jujuy",
+            "capital": "San Salvador de Jujuy"
+        },
+        {
+            "id": 10,
+            "name": "La Pampa",
+            "capital": "Santa Rosa"
+        },
+        {
+            "id": 11,
+            "name": "La Rioja",
+            "capital": "La Rioja"
+        },
+        {
+            "id": 12,
+            "name": "Mendoza",
+            "capital": "Mendoza"
+        },
+        {
+            "id": 13,
+            "name": "Misiones",
+            "capital": "Posadas"
+        },
+        {
+            "id": 14,
+            "name": "Neuquén",
+            "capital": "Neuquén"
+        },
+        {
+            "id": 15,
+            "name": "Río Negro",
+            "capital": "Viedma"
+        },
+        {
+            "id": 16,
+            "name": "Salta",
+            "capital": "Salta"
+        },
+        {
+            "id": 17,
+            "name": "San Juan",
+            "capital": "San Juan"
+        },
+        {
+            "id": 18,
+            "name": "San Luis",
+            "capital": "San Luis"
+        },
+        {
+            "id": 19,
+            "name": "Santa Cruz",
+            "capital": "Río Gallegos"
+        },
+        {
+            "id": 20,
+            "name": "Santa Fe",
+            "capital": "Santa Fe"
+        },
+        {
+            "id": 21,
+            "name": "Santiago del Estero",
+            "capital": "Santiago del Estero"
+        },
+        {
+            "id": 22,
+            "name": "Tierra del Fuego",
+            "capital": "Ushuaia"
+        },
+        {
+            "id": 23,
+            "name": "Tucumán",
+            "capital": "San Miguel de Tucumán"
+        }
+    ]
+}

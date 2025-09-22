@@ -1,0 +1,41 @@
+{
+    "id": "DJI",
+    "name": {
+        "eng": "Djibouti",
+        "spa": "Yibuti"
+    },
+    "prefix": "+253",
+    "languages": [
+        "French",
+        "Arabic"
+    ],
+    "numberProvinces": 5,
+    "capital": "Djibouti",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Arta Region",
+            "capital": "Arta"
+        },
+        {
+            "id": 2,
+            "name": "Dikhil Region",
+            "capital": "Dikhil"
+        },
+        {
+            "id": 3,
+            "name": "Djibouti Region",
+            "capital": "Djibouti"
+        },
+        {
+            "id": 4,
+            "name": "Obock Region",
+            "capital": "Obock"
+        },
+        {
+            "id": 5,
+            "name": "Tadjourah Region",
+            "capital": "Tadjourah"
+        }
+    ]
+}

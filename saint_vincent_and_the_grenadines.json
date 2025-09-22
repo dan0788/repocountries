@@ -1,0 +1,45 @@
+{
+    "id": "VCT",
+    "name": {
+        "eng": "Saint Vincent and the Grenadines",
+        "spa": "San Vicente y las Granadinas"
+    },
+    "prefix": "+1-784",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 6,
+    "capital": "Kingstown",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Charlotte Parish",
+            "capital": "Georgetown"
+        },
+        {
+            "id": 2,
+            "name": "Saint George Parish",
+            "capital": "Kingstown"
+        },
+        {
+            "id": 3,
+            "name": "Saint Andrew Parish",
+            "capital": "Layou"
+        },
+        {
+            "id": 4,
+            "name": "Saint Patrick Parish",
+            "capital": "Barrouallie"
+        },
+        {
+            "id": 5,
+            "name": "Saint David Parish",
+            "capital": "Chateaubelair"
+        },
+        {
+            "id": 6,
+            "name": "Grenadines Parish",
+            "capital": "Port Elizabeth"
+        }
+    ]
+}

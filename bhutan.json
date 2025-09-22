@@ -1,0 +1,115 @@
+{
+    "id": "BTN",
+    "name": {
+        "eng": "Bhutan",
+        "spa": "Bután"
+    },
+    "prefix": "+975",
+    "languages": [
+        "Dzongkha"
+    ],
+    "numberProvinces": 20,
+    "capital": "Thimphu",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bumthang",
+            "capital": "Jakar"
+        },
+        {
+            "id": 2,
+            "name": "Chhukha",
+            "capital": "Phuentsholing"
+        },
+        {
+            "id": 3,
+            "name": "Dagana",
+            "capital": "Dagana"
+        },
+        {
+            "id": 4,
+            "name": "Gasa",
+            "capital": "Gasa Dzong"
+        },
+        {
+            "id": 5,
+            "name": "Haa",
+            "capital": "Ha"
+        },
+        {
+            "id": 6,
+            "name": "Lhuntse",
+            "capital": "Lhuntse"
+        },
+        {
+            "id": 7,
+            "name": "Mongar",
+            "capital": "Mongar"
+        },
+        {
+            "id": 8,
+            "name": "Paro",
+            "capital": "Paro"
+        },
+        {
+            "id": 9,
+            "name": "Pemagatshel",
+            "capital": "Pemagatshel"
+        },
+        {
+            "id": 10,
+            "name": "Punakha",
+            "capital": "Punakha"
+        },
+        {
+            "id": 11,
+            "name": "Samdrup Jongkhar",
+            "capital": "Samdrup Jongkhar"
+        },
+        {
+            "id": 12,
+            "name": "Samtse",
+            "capital": "Samtse"
+        },
+        {
+            "id": 13,
+            "name": "Sarpang",
+            "capital": "Sarpang"
+        },
+        {
+            "id": 14,
+            "name": "Thimphu",
+            "capital": "Thimphu"
+        },
+        {
+            "id": 15,
+            "name": "Trashigang",
+            "capital": "Trashigang"
+        },
+        {
+            "id": 16,
+            "name": "Trashiyangtse",
+            "capital": "Trashiyangtse"
+        },
+        {
+            "id": 17,
+            "name": "Trongsa",
+            "capital": "Trongsa"
+        },
+        {
+            "id": 18,
+            "name": "Tsirang",
+            "capital": "Damphu"
+        },
+        {
+            "id": 19,
+            "name": "Wangdue Phodrang",
+            "capital": "Wangdue Phodrang"
+        },
+        {
+            "id": 20,
+            "name": "Zhemgang",
+            "capital": "Zhemgang"
+        }
+    ]
+}

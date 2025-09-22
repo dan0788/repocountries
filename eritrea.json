@@ -1,0 +1,46 @@
+{
+    "id": "ERI",
+    "name": {
+        "eng": "Eritrea",
+        "spa": "Eritrea"
+    },
+    "prefix": "+291",
+    "languages": [
+        "Tigrinya",
+        "Arabic"
+    ],
+    "numberProvinces": 6,
+    "capital": "Asmara",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Anseba Region",
+            "capital": "Keren"
+        },
+        {
+            "id": 2,
+            "name": "Gash-Barka Region",
+            "capital": "Barentu"
+        },
+        {
+            "id": 3,
+            "name": "Debub Region",
+            "capital": "Mendefera"
+        },
+        {
+            "id": 4,
+            "name": "Maekel Region",
+            "capital": "Asmara"
+        },
+        {
+            "id": 5,
+            "name": "Northern Red Sea Region",
+            "capital": "Massawa"
+        },
+        {
+            "id": 6,
+            "name": "Southern Red Sea Region",
+            "capital": "Assab"
+        }
+    ]
+}

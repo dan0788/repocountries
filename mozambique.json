@@ -1,0 +1,70 @@
+{
+    "id": "MOZ",
+    "name": {
+        "eng": "Mozambique",
+        "spa": "Mozambique"
+    },
+    "prefix": "+258",
+    "languages": [
+        "Portuguese"
+    ],
+    "numberProvinces": 11,
+    "capital": "Maputo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Cabo Delgado Province",
+            "capital": "Pemba"
+        },
+        {
+            "id": 2,
+            "name": "Gaza Province",
+            "capital": "Xai-Xai"
+        },
+        {
+            "id": 3,
+            "name": "Inhambane Province",
+            "capital": "Inhambane"
+        },
+        {
+            "id": 4,
+            "name": "Manica Province",
+            "capital": "Chimoio"
+        },
+        {
+            "id": 5,
+            "name": "Maputo Province",
+            "capital": "Maputo"
+        },
+        {
+            "id": 6,
+            "name": "Nampula Province",
+            "capital": "Nampula"
+        },
+        {
+            "id": 7,
+            "name": "Niassa Province",
+            "capital": "Lichinga"
+        },
+        {
+            "id": 8,
+            "name": "Sofala Province",
+            "capital": "Beira"
+        },
+        {
+            "id": 9,
+            "name": "Tete Province",
+            "capital": "Tete"
+        },
+        {
+            "id": 10,
+            "name": "Zambezia Province",
+            "capital": "Quelimane"
+        },
+        {
+            "id": 11,
+            "name": "Maputo City",
+            "capital": "Maputo"
+        }
+    ]
+}

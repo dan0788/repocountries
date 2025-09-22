@@ -1,0 +1,330 @@
+{
+    "id": "VNM",
+    "name": {
+        "eng": "Vietnam",
+        "spa": "Vietnam"
+    },
+    "prefix": "+84",
+    "languages": [
+        "Vietnamese"
+    ],
+    "numberProvinces": 63,
+    "capital": "Hanoi",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ha Noi",
+            "capital": "Hanoi"
+        },
+        {
+            "id": 2,
+            "name": "Ho Chi Minh City",
+            "capital": "Ho Chi Minh City"
+        },
+        {
+            "id": 3,
+            "name": "Can Tho",
+            "capital": "Can Tho"
+        },
+        {
+            "id": 4,
+            "name": "Da Nang",
+            "capital": "Da Nang"
+        },
+        {
+            "id": 5,
+            "name": "Hai Phong",
+            "capital": "Hai Phong"
+        },
+        {
+            "id": 6,
+            "name": "An Giang",
+            "capital": "Long Xuyen"
+        },
+        {
+            "id": 7,
+            "name": "Ba Ria-Vung Tau",
+            "capital": "Vung Tau"
+        },
+        {
+            "id": 8,
+            "name": "Bac Giang",
+            "capital": "Bac Giang"
+        },
+        {
+            "id": 9,
+            "name": "Bac Kan",
+            "capital": "Bac Kan"
+        },
+        {
+            "id": 10,
+            "name": "Bac Lieu",
+            "capital": "Bac Lieu"
+        },
+        {
+            "id": 11,
+            "name": "Bac Ninh",
+            "capital": "Bac Ninh"
+        },
+        {
+            "id": 12,
+            "name": "Ben Tre",
+            "capital": "Ben Tre"
+        },
+        {
+            "id": 13,
+            "name": "Binh Dinh",
+            "capital": "Quy Nhon"
+        },
+        {
+            "id": 14,
+            "name": "Binh Duong",
+            "capital": "Thu Dau Mot"
+        },
+        {
+            "id": 15,
+            "name": "Binh Phuoc",
+            "capital": "Dong Xoai"
+        },
+        {
+            "id": 16,
+            "name": "Binh Thuan",
+            "capital": "Phan Thiet"
+        },
+        {
+            "id": 17,
+            "name": "Ca Mau",
+            "capital": "Ca Mau"
+        },
+        {
+            "id": 18,
+            "name": "Cao Bang",
+            "capital": "Cao Bang"
+        },
+        {
+            "id": 19,
+            "name": "Dak Lak",
+            "capital": "Buon Ma Thuot"
+        },
+        {
+            "id": 20,
+            "name": "Dak Nong",
+            "capital": "Gia Nghia"
+        },
+        {
+            "id": 21,
+            "name": "Dien Bien",
+            "capital": "Dien Bien Phu"
+        },
+        {
+            "id": 22,
+            "name": "Dong Nai",
+            "capital": "Bien Hoa"
+        },
+        {
+            "id": 23,
+            "name": "Dong Thap",
+            "capital": "Cao Lanh"
+        },
+        {
+            "id": 24,
+            "name": "Gia Lai",
+            "capital": "Pleiku"
+        },
+        {
+            "id": 25,
+            "name": "Ha Giang",
+            "capital": "Ha Giang"
+        },
+        {
+            "id": 26,
+            "name": "Ha Nam",
+            "capital": "Phu Ly"
+        },
+        {
+            "id": 27,
+            "name": "Ha Tinh",
+            "capital": "Ha Tinh"
+        },
+        {
+            "id": 28,
+            "name": "Hai Duong",
+            "capital": "Hai Duong"
+        },
+        {
+            "id": 29,
+            "name": "Hau Giang",
+            "capital": "Vi Thanh"
+        },
+        {
+            "id": 30,
+            "name": "Hoa Binh",
+            "capital": "Hoa Binh"
+        },
+        {
+            "id": 31,
+            "name": "Hung Yen",
+            "capital": "Hung Yen"
+        },
+        {
+            "id": 32,
+            "name": "Khanh Hoa",
+            "capital": "Nha Trang"
+        },
+        {
+            "id": 33,
+            "name": "Kien Giang",
+            "capital": "Rach Gia"
+        },
+        {
+            "id": 34,
+            "name": "Kon Tum",
+            "capital": "Kon Tum"
+        },
+        {
+            "id": 35,
+            "name": "Lai Chau",
+            "capital": "Lai Chau"
+        },
+        {
+            "id": 36,
+            "name": "Lam Dong",
+            "capital": "Da Lat"
+        },
+        {
+            "id": 37,
+            "name": "Lang Son",
+            "capital": "Lang Son"
+        },
+        {
+            "id": 38,
+            "name": "Lao Cai",
+            "capital": "Lao Cai"
+        },
+        {
+            "id": 39,
+            "name": "Long An",
+            "capital": "Tan An"
+        },
+        {
+            "id": 40,
+            "name": "Nam Dinh",
+            "capital": "Nam Dinh"
+        },
+        {
+            "id": 41,
+            "name": "Nghe An",
+            "capital": "Vinh"
+        },
+        {
+            "id": 42,
+            "name": "Ninh Binh",
+            "capital": "Ninh Binh"
+        },
+        {
+            "id": 43,
+            "name": "Ninh Thuan",
+            "capital": "Phan Rang-Thap Cham"
+        },
+        {
+            "id": 44,
+            "name": "Phu Tho",
+            "capital": "Viet Tri"
+        },
+        {
+            "id": 45,
+            "name": "Phu Yen",
+            "capital": "Tuy Hoa"
+        },
+        {
+            "id": 46,
+            "name": "Quang Binh",
+            "capital": "Dong Hoi"
+        },
+        {
+            "id": 47,
+            "name": "Quang Nam",
+            "capital": "Tam Ky"
+        },
+        {
+            "id": 48,
+            "name": "Quang Ngai",
+            "capital": "Quang Ngai"
+        },
+        {
+            "id": 49,
+            "name": "Quang Ninh",
+            "capital": "Ha Long"
+        },
+        {
+            "id": 50,
+            "name": "Quang Tri",
+            "capital": "Dong Ha"
+        },
+        {
+            "id": 51,
+            "name": "Soc Trang",
+            "capital": "Soc Trang"
+        },
+        {
+            "id": 52,
+            "name": "Son La",
+            "capital": "Son La"
+        },
+        {
+            "id": 53,
+            "name": "Tay Ninh",
+            "capital": "Tay Ninh"
+        },
+        {
+            "id": 54,
+            "name": "Thai Binh",
+            "capital": "Thai Binh"
+        },
+        {
+            "id": 55,
+            "name": "Thai Nguyen",
+            "capital": "Thai Nguyen"
+        },
+        {
+            "id": 56,
+            "name": "Thanh Hoa",
+            "capital": "Thanh Hoa"
+        },
+        {
+            "id": 57,
+            "name": "Thua Thien Hue",
+            "capital": "Hue"
+        },
+        {
+            "id": 58,
+            "name": "Tien Giang",
+            "capital": "My Tho"
+        },
+        {
+            "id": 59,
+            "name": "Tra Vinh",
+            "capital": "Tra Vinh"
+        },
+        {
+            "id": 60,
+            "name": "Tuyen Quang",
+            "capital": "Tuyen Quang"
+        },
+        {
+            "id": 61,
+            "name": "Vinh Long",
+            "capital": "Vinh Long"
+        },
+        {
+            "id": 62,
+            "name": "Vinh Phuc",
+            "capital": "Vinh Yen"
+        },
+        {
+            "id": 63,
+            "name": "Yen Bai",
+            "capital": "Yen Bai"
+        }
+    ]
+}

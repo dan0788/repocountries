@@ -1,0 +1,115 @@
+{
+    "id": "ITA",
+    "name": {
+        "eng": "Italy",
+        "spa": "Italia"
+    },
+    "prefix": "+39",
+    "languages": [
+        "Italian"
+    ],
+    "numberProvinces": 20,
+    "capital": "Rome",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Abruzzo",
+            "capital": "L'Aquila"
+        },
+        {
+            "id": 2,
+            "name": "Aosta Valley",
+            "capital": "Aosta"
+        },
+        {
+            "id": 3,
+            "name": "Apulia",
+            "capital": "Bari"
+        },
+        {
+            "id": 4,
+            "name": "Basilicata",
+            "capital": "Potenza"
+        },
+        {
+            "id": 5,
+            "name": "Calabria",
+            "capital": "Catanzaro"
+        },
+        {
+            "id": 6,
+            "name": "Campania",
+            "capital": "Naples"
+        },
+        {
+            "id": 7,
+            "name": "Emilia-Romagna",
+            "capital": "Bologna"
+        },
+        {
+            "id": 8,
+            "name": "Friuli-Venezia Giulia",
+            "capital": "Trieste"
+        },
+        {
+            "id": 9,
+            "name": "Lazio",
+            "capital": "Rome"
+        },
+        {
+            "id": 10,
+            "name": "Liguria",
+            "capital": "Genoa"
+        },
+        {
+            "id": 11,
+            "name": "Lombardy",
+            "capital": "Milan"
+        },
+        {
+            "id": 12,
+            "name": "Marche",
+            "capital": "Ancona"
+        },
+        {
+            "id": 13,
+            "name": "Molise",
+            "capital": "Campobasso"
+        },
+        {
+            "id": 14,
+            "name": "Piedmont",
+            "capital": "Turin"
+        },
+        {
+            "id": 15,
+            "name": "Sardinia",
+            "capital": "Cagliari"
+        },
+        {
+            "id": 16,
+            "name": "Sicily",
+            "capital": "Palermo"
+        },
+        {
+            "id": 17,
+            "name": "Trentino-South Tyrol",
+            "capital": "Trento"
+        },
+        {
+            "id": 18,
+            "name": "Tuscany",
+            "capital": "Florence"
+        },
+        {
+            "id": 19,
+            "name": "Umbria",
+            "capital": "Perugia"
+        },
+        {
+            "id": 20,
+            "name": "Veneto",
+            "capital": "Venice"
+        }
+    ]
+}

@@ -1,0 +1,85 @@
+{
+    "id": "TTO",
+    "name": {
+        "eng": "Trinidad and Tobago",
+        "spa": "Trinidad y Tobago"
+    },
+    "prefix": "+1-868",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 14,
+    "capital": "Port of Spain",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Couva-Tabaquite-Talparo",
+            "capital": "Couva"
+        },
+        {
+            "id": 2,
+            "name": "Diego Martin",
+            "capital": "Diego Martin"
+        },
+        {
+            "id": 3,
+            "name": "Penal-Debe",
+            "capital": "Penal"
+        },
+        {
+            "id": 4,
+            "name": "Princes Town",
+            "capital": "Princes Town"
+        },
+        {
+            "id": 5,
+            "name": "Rio Claro-Mayaro",
+            "capital": "Mayaro"
+        },
+        {
+            "id": 6,
+            "name": "San Juan-Laventille",
+            "capital": "San Juan"
+        },
+        {
+            "id": 7,
+            "name": "Sangre Grande",
+            "capital": "Sangre Grande"
+        },
+        {
+            "id": 8,
+            "name": "Siparia",
+            "capital": "Siparia"
+        },
+        {
+            "id": 9,
+            "name": "Tunapuna-Piarco",
+            "capital": "Tunapuna"
+        },
+        {
+            "id": 10,
+            "name": "Arima",
+            "capital": "Arima"
+        },
+        {
+            "id": 11,
+            "name": "Chaguanas",
+            "capital": "Chaguanas"
+        },
+        {
+            "id": 12,
+            "name": "Point Fortin",
+            "capital": "Point Fortin"
+        },
+        {
+            "id": 13,
+            "name": "Port of Spain",
+            "capital": "Port of Spain"
+        },
+        {
+            "id": 14,
+            "name": "San Fernando",
+            "capital": "San Fernando"
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "id": "MYS",
+    "name": {
+        "eng": "Malaysia",
+        "spa": "Malasia"
+    },
+    "prefix": "+60",
+    "languages": [
+        "Malay"
+    ],
+    "numberProvinces": 13,
+    "capital": "Kuala Lumpur",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Johor",
+            "capital": "Johor Bahru"
+        },
+        {
+            "id": 2,
+            "name": "Kedah",
+            "capital": "Alor Setar"
+        },
+        {
+            "id": 3,
+            "name": "Kelantan",
+            "capital": "Kota Bharu"
+        },
+        {
+            "id": 4,
+            "name": "Malacca",
+            "capital": "Malacca City"
+        },
+        {
+            "id": 5,
+            "name": "Negeri Sembilan",
+            "capital": "Seremban"
+        },
+        {
+            "id": 6,
+            "name": "Pahang",
+            "capital": "Kuantan"
+        },
+        {
+            "id": 7,
+            "name": "Perak",
+            "capital": "Ipoh"
+        },
+        {
+            "id": 8,
+            "name": "Perlis",
+            "capital": "Kangar"
+        },
+        {
+            "id": 9,
+            "name": "Penang",
+            "capital": "George Town"
+        },
+        {
+            "id": 10,
+            "name": "Sabah",
+            "capital": "Kota Kinabalu"
+        },
+        {
+            "id": 11,
+            "name": "Sarawak",
+            "capital": "Kuching"
+        },
+        {
+            "id": 12,
+            "name": "Selangor",
+            "capital": "Shah Alam"
+        },
+        {
+            "id": 13,
+            "name": "Terengganu",
+            "capital": "Kuala Terengganu"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "PYF",
+    "name": {
+        "eng": "French Polynesia",
+        "spa": "Polinesia Francesa"
+    },
+    "prefix": "+689",
+    "languages": [
+        "French",
+        "Tahitian"
+    ],
+    "numberProvinces": 0,
+    "capital": "Papeete",
+    "provinces": []
+}

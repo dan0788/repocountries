@@ -1,0 +1,65 @@
+{
+    "id": "SLB",
+    "name": {
+        "eng": "Solomon Islands",
+        "spa": "Islas Salomón"
+    },
+    "prefix": "+677",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 10,
+    "capital": "Honiara",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central Province",
+            "capital": "Tulagi"
+        },
+        {
+            "id": 2,
+            "name": "Choiseul Province",
+            "capital": "Taro Island"
+        },
+        {
+            "id": 3,
+            "name": "Guadalcanal Province",
+            "capital": "Honiara"
+        },
+        {
+            "id": 4,
+            "name": "Isabel Province",
+            "capital": "Buala"
+        },
+        {
+            "id": 5,
+            "name": "Makira-Ulawa Province",
+            "capital": "Kirakira"
+        },
+        {
+            "id": 6,
+            "name": "Malaita Province",
+            "capital": "Auki"
+        },
+        {
+            "id": 7,
+            "name": "Rennell and Bellona Province",
+            "capital": "Tigoa"
+        },
+        {
+            "id": 8,
+            "name": "Temotu Province",
+            "capital": "Lata"
+        },
+        {
+            "id": 9,
+            "name": "Western Province",
+            "capital": "Gizo"
+        },
+        {
+            "id": 10,
+            "name": "Honiara",
+            "capital": "Honiara"
+        }
+    ]
+}

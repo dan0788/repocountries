@@ -1,0 +1,20 @@
+{
+    "id": "MYT",
+    "name": {
+        "eng": "Mayotte",
+        "spa": "Mayotte"
+    },
+    "prefix": "+262",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 1,
+    "capital": "Mamoudzou",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Mayotte",
+            "capital": "Mamoudzou"
+        }
+    ]
+}

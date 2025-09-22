@@ -1,0 +1,14 @@
+{
+    "id": "CCK",
+    "name": {
+        "eng": "Cocos (Keeling) Islands",
+        "spa": "Islas Cocos (Keeling)"
+    },
+    "prefix": "+61",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "West Island",
+    "provinces": []
+}

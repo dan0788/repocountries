@@ -1,0 +1,75 @@
+{
+    "id": "JOR",
+    "name": {
+        "eng": "Jordan",
+        "spa": "Jordania"
+    },
+    "prefix": "+962",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 12,
+    "capital": "Amman",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ajloun Governorate",
+            "capital": "Ajloun"
+        },
+        {
+            "id": 2,
+            "name": "Amman Governorate",
+            "capital": "Amman"
+        },
+        {
+            "id": 3,
+            "name": "Aqaba Governorate",
+            "capital": "Aqaba"
+        },
+        {
+            "id": 4,
+            "name": "Balqa Governorate",
+            "capital": "Salt"
+        },
+        {
+            "id": 5,
+            "name": "Irbid Governorate",
+            "capital": "Irbid"
+        },
+        {
+            "id": 6,
+            "name": "Jerash Governorate",
+            "capital": "Jerash"
+        },
+        {
+            "id": 7,
+            "name": "Karak Governorate",
+            "capital": "Karak"
+        },
+        {
+            "id": 8,
+            "name": "Ma'an Governorate",
+            "capital": "Ma'an"
+        },
+        {
+            "id": 9,
+            "name": "Madaba Governorate",
+            "capital": "Madaba"
+        },
+        {
+            "id": 10,
+            "name": "Mafraq Governorate",
+            "capital": "Mafraq"
+        },
+        {
+            "id": 11,
+            "name": "Tafilah Governorate",
+            "capital": "Tafilah"
+        },
+        {
+            "id": 12,
+            "name": "Zarqa Governorate",
+            "capital": "Zarqa"
+        }
+    ]
+}

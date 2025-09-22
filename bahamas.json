@@ -1,0 +1,170 @@
+{
+    "id": "BHS",
+    "name": {
+        "eng": "Bahamas",
+        "spa": "Bahamas"
+    },
+    "prefix": "+1-242",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 31,
+    "capital": "Nassau",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Acklins",
+            "capital": "Snug Corner"
+        },
+        {
+            "id": 2,
+            "name": "Berry Islands",
+            "capital": "Bullock Harbour"
+        },
+        {
+            "id": 3,
+            "name": "Bimini",
+            "capital": "Alice Town"
+        },
+        {
+            "id": 4,
+            "name": "Black Point",
+            "capital": "Black Point"
+        },
+        {
+            "id": 5,
+            "name": "Cat Island",
+            "capital": "Arthur's Town"
+        },
+        {
+            "id": 6,
+            "name": "Central Abaco",
+            "capital": "Marsh Harbour"
+        },
+        {
+            "id": 7,
+            "name": "Central Andros",
+            "capital": "Fresh Creek"
+        },
+        {
+            "id": 8,
+            "name": "Central Eleuthera",
+            "capital": "Governor's Harbour"
+        },
+        {
+            "id": 9,
+            "name": "City of Freeport",
+            "capital": "Freeport"
+        },
+        {
+            "id": 10,
+            "name": "Crooked Island and Long Cay",
+            "capital": "Colonel Hill"
+        },
+        {
+            "id": 11,
+            "name": "East Grand Bahama",
+            "capital": "High Rock"
+        },
+        {
+            "id": 12,
+            "name": "Exuma",
+            "capital": "George Town"
+        },
+        {
+            "id": 13,
+            "name": "Grand Cay",
+            "capital": "Grand Cay"
+        },
+        {
+            "id": 14,
+            "name": "Harbour Island",
+            "capital": "Dunmore Town"
+        },
+        {
+            "id": 15,
+            "name": "Hope Town",
+            "capital": "Hope Town"
+        },
+        {
+            "id": 16,
+            "name": "Inagua",
+            "capital": "Matthew Town"
+        },
+        {
+            "id": 17,
+            "name": "Long Island",
+            "capital": "Clarence Town"
+        },
+        {
+            "id": 18,
+            "name": "Mangrove Cay",
+            "capital": "Mangrove Cay"
+        },
+        {
+            "id": 19,
+            "name": "Mayaguana",
+            "capital": "Abraham's Bay"
+        },
+        {
+            "id": 20,
+            "name": "Moore's Island",
+            "capital": "Hard Bargain"
+        },
+        {
+            "id": 21,
+            "name": "North Abaco",
+            "capital": "Cooper's Town"
+        },
+        {
+            "id": 22,
+            "name": "North Andros",
+            "capital": "Nicolls Town"
+        },
+        {
+            "id": 23,
+            "name": "North Eleuthera",
+            "capital": "Lower Bogue"
+        },
+        {
+            "id": 24,
+            "name": "Ragged Island",
+            "capital": "Duncan Town"
+        },
+        {
+            "id": 25,
+            "name": "Rum Cay",
+            "capital": "Port Nelson"
+        },
+        {
+            "id": 26,
+            "name": "San Salvador",
+            "capital": "Cockburn Town"
+        },
+        {
+            "id": 27,
+            "name": "South Abaco",
+            "capital": "Sandy Point"
+        },
+        {
+            "id": 28,
+            "name": "South Andros",
+            "capital": "Kemp's Bay"
+        },
+        {
+            "id": 29,
+            "name": "South Eleuthera",
+            "capital": "Rock Sound"
+        },
+        {
+            "id": 30,
+            "name": "Spanish Wells",
+            "capital": "Spanish Wells"
+        },
+        {
+            "id": 31,
+            "name": "West Grand Bahama",
+            "capital": "Eight Mile Rock"
+        }
+    ]
+}

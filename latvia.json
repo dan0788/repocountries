@@ -1,0 +1,610 @@
+{
+    "id": "LVA",
+    "name": {
+        "eng": "Latvia",
+        "spa": "Letonia"
+    },
+    "prefix": "+371",
+    "languages": [
+        "Latvian"
+    ],
+    "numberProvinces": 119,
+    "capital": "Riga",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aglona Municipality",
+            "capital": "Aglona"
+        },
+        {
+            "id": 2,
+            "name": "Aizkraukle Municipality",
+            "capital": "Aizkraukle"
+        },
+        {
+            "id": 3,
+            "name": "Aizpute Municipality",
+            "capital": "Aizpute"
+        },
+        {
+            "id": 4,
+            "name": "Aknīste Municipality",
+            "capital": "Aknīste"
+        },
+        {
+            "id": 5,
+            "name": "Aloja Municipality",
+            "capital": "Aloja"
+        },
+        {
+            "id": 6,
+            "name": "Alūksne Municipality",
+            "capital": "Alūksne"
+        },
+        {
+            "id": 7,
+            "name": "Amata Municipality",
+            "capital": "Drabeši"
+        },
+        {
+            "id": 8,
+            "name": "Ape Municipality",
+            "capital": "Ape"
+        },
+        {
+            "id": 9,
+            "name": "Auce Municipality",
+            "capital": "Auce"
+        },
+        {
+            "id": 10,
+            "name": "Babīte Municipality",
+            "capital": "Piņķi"
+        },
+        {
+            "id": 11,
+            "name": "Baldone Municipality",
+            "capital": "Baldone"
+        },
+        {
+            "id": 12,
+            "name": "Baltinava Municipality",
+            "capital": "Baltinava"
+        },
+        {
+            "id": 13,
+            "name": "Balvi Municipality",
+            "capital": "Balvi"
+        },
+        {
+            "id": 14,
+            "name": "Bauska Municipality",
+            "capital": "Bauska"
+        },
+        {
+            "id": 15,
+            "name": "Beverīna Municipality",
+            "capital": "Mūrmuiža"
+        },
+        {
+            "id": 16,
+            "name": "Brocēni Municipality",
+            "capital": "Brocēni"
+        },
+        {
+            "id": 17,
+            "name": "Burtnieki Municipality",
+            "capital": "Matīši"
+        },
+        {
+            "id": 18,
+            "name": "Carnikava Municipality",
+            "capital": "Carnikava"
+        },
+        {
+            "id": 19,
+            "name": "Cēsis Municipality",
+            "capital": "Cēsis"
+        },
+        {
+            "id": 20,
+            "name": "Cesvaine Municipality",
+            "capital": "Cesvaine"
+        },
+        {
+            "id": 21,
+            "name": "Cibla Municipality",
+            "capital": "Blonti"
+        },
+        {
+            "id": 22,
+            "name": "Dagda Municipality",
+            "capital": "Dagda"
+        },
+        {
+            "id": 23,
+            "name": "Daugavpils Municipality",
+            "capital": "Daugavpils"
+        },
+        {
+            "id": 24,
+            "name": "Dobele Municipality",
+            "capital": "Dobele"
+        },
+        {
+            "id": 25,
+            "name": "Dundaga Municipality",
+            "capital": "Dundaga"
+        },
+        {
+            "id": 26,
+            "name": "Durbes Municipality",
+            "capital": "Durbe"
+        },
+        {
+            "id": 27,
+            "name": "Engure Municipality",
+            "capital": "Smārde"
+        },
+        {
+            "id": 28,
+            "name": "Ērgļi Municipality",
+            "capital": "Ērgļi"
+        },
+        {
+            "id": 29,
+            "name": "Garkalne Municipality",
+            "capital": "Berģi"
+        },
+        {
+            "id": 30,
+            "name": "Grobiņa Municipality",
+            "capital": "Grobiņa"
+        },
+        {
+            "id": 31,
+            "name": "Gulbene Municipality",
+            "capital": "Gulbene"
+        },
+        {
+            "id": 32,
+            "name": "Iecava Municipality",
+            "capital": "Iecava"
+        },
+        {
+            "id": 33,
+            "name": "Ikšķile Municipality",
+            "capital": "Ikšķile"
+        },
+        {
+            "id": 34,
+            "name": "Ilūkste Municipality",
+            "capital": "Ilūkste"
+        },
+        {
+            "id": 35,
+            "name": "Inčukalns Municipality",
+            "capital": "Inčukalns"
+        },
+        {
+            "id": 36,
+            "name": "Jaunjelgava Municipality",
+            "capital": "Jaunjelgava"
+        },
+        {
+            "id": 37,
+            "name": "Jaunpiebalga Municipality",
+            "capital": "Jaunpiebalga"
+        },
+        {
+            "id": 38,
+            "name": "Jaunpils Municipality",
+            "capital": "Jaunpils"
+        },
+        {
+            "id": 39,
+            "name": "Jēkabpils Municipality",
+            "capital": "Jēkabpils"
+        },
+        {
+            "id": 40,
+            "name": "Jelgava Municipality",
+            "capital": "Jelgava"
+        },
+        {
+            "id": 41,
+            "name": "Kandava Municipality",
+            "capital": "Kandava"
+        },
+        {
+            "id": 42,
+            "name": "Kārsava Municipality",
+            "capital": "Kārsava"
+        },
+        {
+            "id": 43,
+            "name": "Koknese Municipality",
+            "capital": "Koknese"
+        },
+        {
+            "id": 44,
+            "name": "Krāslava Municipality",
+            "capital": "Krāslava"
+        },
+        {
+            "id": 45,
+            "name": "Krimulda Municipality",
+            "capital": "Ragana"
+        },
+        {
+            "id": 46,
+            "name": "Krustpils Municipality",
+            "capital": "Krustpils"
+        },
+        {
+            "id": 47,
+            "name": "Kuldīga Municipality",
+            "capital": "Kuldīga"
+        },
+        {
+            "id": 48,
+            "name": "Ķegums Municipality",
+            "capital": "Ķegums"
+        },
+        {
+            "id": 49,
+            "name": "Ķekava Municipality",
+            "capital": "Ķekava"
+        },
+        {
+            "id": 50,
+            "name": "Lielvārde Municipality",
+            "capital": "Lielvārde"
+        },
+        {
+            "id": 51,
+            "name": "Līgatne Municipality",
+            "capital": "Līgatne"
+        },
+        {
+            "id": 52,
+            "name": "Limbaži Municipality",
+            "capital": "Limbaži"
+        },
+        {
+            "id": 53,
+            "name": "Līvāni Municipality",
+            "capital": "Līvāni"
+        },
+        {
+            "id": 54,
+            "name": "Lubāna Municipality",
+            "capital": "Lubāna"
+        },
+        {
+            "id": 55,
+            "name": "Ludza Municipality",
+            "capital": "Ludza"
+        },
+        {
+            "id": 56,
+            "name": "Madona Municipality",
+            "capital": "Madona"
+        },
+        {
+            "id": 57,
+            "name": "Mazsalaca Municipality",
+            "capital": "Mazsalaca"
+        },
+        {
+            "id": 58,
+            "name": "Mālpils Municipality",
+            "capital": "Mālpils"
+        },
+        {
+            "id": 59,
+            "name": "Mārupe Municipality",
+            "capital": "Mārupe"
+        },
+        {
+            "id": 60,
+            "name": "Naukšēni Municipality",
+            "capital": "Naukšēni"
+        },
+        {
+            "id": 61,
+            "name": "Nereta Municipality",
+            "capital": "Nereta"
+        },
+        {
+            "id": 62,
+            "name": "Nīca Municipality",
+            "capital": "Nīca"
+        },
+        {
+            "id": 63,
+            "name": "Ogre Municipality",
+            "capital": "Ogre"
+        },
+        {
+            "id": 64,
+            "name": "Olaine Municipality",
+            "capital": "Olaine"
+        },
+        {
+            "id": 65,
+            "name": "Ozolnieki Municipality",
+            "capital": "Ozolnieki"
+        },
+        {
+            "id": 66,
+            "name": "Pārgauja Municipality",
+            "capital": "Stalbe"
+        },
+        {
+            "id": 67,
+            "name": "Pāvilosta Municipality",
+            "capital": "Pāvilosta"
+        },
+        {
+            "id": 68,
+            "name": "Pļaviņas Municipality",
+            "capital": "Pļaviņas"
+        },
+        {
+            "id": 69,
+            "name": "Preiļi Municipality",
+            "capital": "Preiļi"
+        },
+        {
+            "id": 70,
+            "name": "Priekule Municipality",
+            "capital": "Priekule"
+        },
+        {
+            "id": 71,
+            "name": "Priekuļi Municipality",
+            "capital": "Priekuļi"
+        },
+        {
+            "id": 72,
+            "name": "Rauna Municipality",
+            "capital": "Rauna"
+        },
+        {
+            "id": 73,
+            "name": "Rēzekne Municipality",
+            "capital": "Rēzekne"
+        },
+        {
+            "id": 74,
+            "name": "Riebiņi Municipality",
+            "capital": "Riebiņi"
+        },
+        {
+            "id": 75,
+            "name": "Roja Municipality",
+            "capital": "Roja"
+        },
+        {
+            "id": 76,
+            "name": "Ropaži Municipality",
+            "capital": "Ropaži"
+        },
+        {
+            "id": 77,
+            "name": "Rucava Municipality",
+            "capital": "Rucava"
+        },
+        {
+            "id": 78,
+            "name": "Rugāji Municipality",
+            "capital": "Rugāji"
+        },
+        {
+            "id": 79,
+            "name": "Rūjiena Municipality",
+            "capital": "Rūjiena"
+        },
+        {
+            "id": 80,
+            "name": "Salacgrīva Municipality",
+            "capital": "Salacgrīva"
+        },
+        {
+            "id": 81,
+            "name": "Salaspils Municipality",
+            "capital": "Salaspils"
+        },
+        {
+            "id": 82,
+            "name": "Saldus Municipality",
+            "capital": "Saldus"
+        },
+        {
+            "id": 83,
+            "name": "Saulkrasti Municipality",
+            "capital": "Saulkrasti"
+        },
+        {
+            "id": 84,
+            "name": "Sēja Municipality",
+            "capital": "Murjāņi"
+        },
+        {
+            "id": 85,
+            "name": "Sigulda Municipality",
+            "capital": "Sigulda"
+        },
+        {
+            "id": 86,
+            "name": "Skrīveri Municipality",
+            "capital": "Skrīveri"
+        },
+        {
+            "id": 87,
+            "name": "Skrunda Municipality",
+            "capital": "Skrunda"
+        },
+        {
+            "id": 88,
+            "name": "Smiltene Municipality",
+            "capital": "Smiltene"
+        },
+        {
+            "id": 89,
+            "name": "Stopiņi Municipality",
+            "capital": "Ulbroka"
+        },
+        {
+            "id": 90,
+            "name": "Strenči Municipality",
+            "capital": "Strenči"
+        },
+        {
+            "id": 91,
+            "name": "Talsi Municipality",
+            "capital": "Talsi"
+        },
+        {
+            "id": 92,
+            "name": "Tērvete Municipality",
+            "capital": "Zelmeņi"
+        },
+        {
+            "id": 93,
+            "name": "Tukums Municipality",
+            "capital": "Tukums"
+        },
+        {
+            "id": 94,
+            "name": "Vaiņode Municipality",
+            "capital": "Vaiņode"
+        },
+        {
+            "id": 95,
+            "name": "Valka Municipality",
+            "capital": "Valka"
+        },
+        {
+            "id": 96,
+            "name": "Varakļāni Municipality",
+            "capital": "Varakļāni"
+        },
+        {
+            "id": 97,
+            "name": "Vārkava Municipality",
+            "capital": "Vārkava"
+        },
+        {
+            "id": 98,
+            "name": "Vecpiebalga Municipality",
+            "capital": "Vecpiebalga"
+        },
+        {
+            "id": 99,
+            "name": "Vecumnieki Municipality",
+            "capital": "Vecumnieki"
+        },
+        {
+            "id": 100,
+            "name": "Ventspils Municipality",
+            "capital": "Ventspils"
+        },
+        {
+            "id": 101,
+            "name": "Viesīte Municipality",
+            "capital": "Viesīte"
+        },
+        {
+            "id": 102,
+            "name": "Viļaka Municipality",
+            "capital": "Viļaka"
+        },
+        {
+            "id": 103,
+            "name": "Viļāni Municipality",
+            "capital": "Viļāni"
+        },
+        {
+            "id": 104,
+            "name": "Zilupe Municipality",
+            "capital": "Zilupe"
+        },
+        {
+            "id": 105,
+            "name": "Daugavpils",
+            "capital": "Daugavpils"
+        },
+        {
+            "id": 106,
+            "name": "Jēkabpils",
+            "capital": "Jēkabpils"
+        },
+        {
+            "id": 107,
+            "name": "Jelgava",
+            "capital": "Jelgava"
+        },
+        {
+            "id": 108,
+            "name": "Jūrmala",
+            "capital": "Jūrmala"
+        },
+        {
+            "id": 109,
+            "name": "Liepāja",
+            "capital": "Liepāja"
+        },
+        {
+            "id": 110,
+            "name": "Rēzekne",
+            "capital": "Rēzekne"
+        },
+        {
+            "id": 111,
+            "name": "Riga",
+            "capital": "Riga"
+        },
+        {
+            "id": 112,
+            "name": "Ventspils",
+            "capital": "Ventspils"
+        },
+        {
+            "id": 113,
+            "name": "Aizkraukle",
+            "capital": "Aizkraukle"
+        },
+        {
+            "id": 114,
+            "name": "Alūksne",
+            "capital": "Alūksne"
+        },
+        {
+            "id": 115,
+            "name": "Balvi",
+            "capital": "Balvi"
+        },
+        {
+            "id": 116,
+            "name": "Bauska",
+            "capital": "Bauska"
+        },
+        {
+            "id": 117,
+            "name": "Cēsis",
+            "capital": "Cēsis"
+        },
+        {
+            "id": 118,
+            "name": "Dobele",
+            "capital": "Dobele"
+        },
+        {
+            "id": 119,
+            "name": "Limbaži",
+            "capital": "Limbaži"
+        }
+    ]
+}

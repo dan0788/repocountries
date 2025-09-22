@@ -1,0 +1,110 @@
+{
+    "id": "ESP",
+    "name": {
+        "eng": "Spain",
+        "spa": "España"
+    },
+    "prefix": "+34",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 19,
+    "capital": "Madrid",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Andalucía",
+            "capital": "Sevilla"
+        },
+        {
+            "id": 2,
+            "name": "Aragón",
+            "capital": "Zaragoza"
+        },
+        {
+            "id": 3,
+            "name": "Principado de Asturias",
+            "capital": "Oviedo"
+        },
+        {
+            "id": 4,
+            "name": "Illes Balears",
+            "capital": "Palma de Mallorca"
+        },
+        {
+            "id": 5,
+            "name": "País Vasco",
+            "capital": "Vitoria-Gasteiz"
+        },
+        {
+            "id": 6,
+            "name": "Canarias",
+            "capital": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
+        },
+        {
+            "id": 7,
+            "name": "Cantabria",
+            "capital": "Santander"
+        },
+        {
+            "id": 8,
+            "name": "Castilla-La Mancha",
+            "capital": "Toledo"
+        },
+        {
+            "id": 9,
+            "name": "Castilla y León",
+            "capital": "Valladolid"
+        },
+        {
+            "id": 10,
+            "name": "Cataluña",
+            "capital": "Barcelona"
+        },
+        {
+            "id": 11,
+            "name": "Extremadura",
+            "capital": "Mérida"
+        },
+        {
+            "id": 12,
+            "name": "Galicia",
+            "capital": "Santiago de Compostela"
+        },
+        {
+            "id": 13,
+            "name": "Comunidad de Madrid",
+            "capital": "Madrid"
+        },
+        {
+            "id": 14,
+            "name": "Región de Murcia",
+            "capital": "Murcia"
+        },
+        {
+            "id": 15,
+            "name": "Comunidad Foral de Navarra",
+            "capital": "Pamplona"
+        },
+        {
+            "id": 16,
+            "name": "La Rioja",
+            "capital": "Logroño"
+        },
+        {
+            "id": 17,
+            "name": "Comunitat Valenciana",
+            "capital": "Valencia"
+        },
+        {
+            "id": 18,
+            "name": "Ceuta",
+            "capital": "Ceuta"
+        },
+        {
+            "id": 19,
+            "name": "Melilla",
+            "capital": "Melilla"
+        }
+    ]
+}

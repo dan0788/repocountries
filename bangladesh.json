@@ -1,0 +1,55 @@
+{
+    "id": "BGD",
+    "name": {
+        "eng": "Bangladesh",
+        "spa": "Bangladés"
+    },
+    "prefix": "+880",
+    "languages": [
+        "Bengali"
+    ],
+    "numberProvinces": 8,
+    "capital": "Dhaka",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Barishal Division",
+            "capital": "Barishal"
+        },
+        {
+            "id": 2,
+            "name": "Chittagong Division",
+            "capital": "Chittagong"
+        },
+        {
+            "id": 3,
+            "name": "Dhaka Division",
+            "capital": "Dhaka"
+        },
+        {
+            "id": 4,
+            "name": "Khulna Division",
+            "capital": "Khulna"
+        },
+        {
+            "id": 5,
+            "name": "Mymensingh Division",
+            "capital": "Mymensingh"
+        },
+        {
+            "id": 6,
+            "name": "Rajshahi Division",
+            "capital": "Rajshahi"
+        },
+        {
+            "id": 7,
+            "name": "Rangpur Division",
+            "capital": "Rangpur"
+        },
+        {
+            "id": 8,
+            "name": "Sylhet Division",
+            "capital": "Sylhet"
+        }
+    ]
+}

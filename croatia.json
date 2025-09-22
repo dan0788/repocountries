@@ -1,0 +1,115 @@
+{
+    "id": "HRV",
+    "name": {
+        "eng": "Croatia",
+        "spa": "Croacia"
+    },
+    "prefix": "+385",
+    "languages": [
+        "Croatian"
+    ],
+    "numberProvinces": 20,
+    "capital": "Zagreb",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bjelovar-Bilogora",
+            "capital": "Bjelovar"
+        },
+        {
+            "id": 2,
+            "name": "Brod-Posavina",
+            "capital": "Slavonski Brod"
+        },
+        {
+            "id": 3,
+            "name": "Dubrovnik-Neretva",
+            "capital": "Dubrovnik"
+        },
+        {
+            "id": 4,
+            "name": "Istria",
+            "capital": "Pazin"
+        },
+        {
+            "id": 5,
+            "name": "Karlovac",
+            "capital": "Karlovac"
+        },
+        {
+            "id": 6,
+            "name": "Koprivnica-Križevci",
+            "capital": "Koprivnica"
+        },
+        {
+            "id": 7,
+            "name": "Krapina-Zagorje",
+            "capital": "Krapina"
+        },
+        {
+            "id": 8,
+            "name": "Lika-Senj",
+            "capital": "Gospić"
+        },
+        {
+            "id": 9,
+            "name": "Međimurje",
+            "capital": "Čakovec"
+        },
+        {
+            "id": 10,
+            "name": "Osijek-Baranja",
+            "capital": "Osijek"
+        },
+        {
+            "id": 11,
+            "name": "Požega-Slavonia",
+            "capital": "Požega"
+        },
+        {
+            "id": 12,
+            "name": "Primorje-Gorski Kotar",
+            "capital": "Rijeka"
+        },
+        {
+            "id": 13,
+            "name": "Šibenik-Knin",
+            "capital": "Šibenik"
+        },
+        {
+            "id": 14,
+            "name": "Sisak-Moslavina",
+            "capital": "Sisak"
+        },
+        {
+            "id": 15,
+            "name": "Split-Dalmatia",
+            "capital": "Split"
+        },
+        {
+            "id": 16,
+            "name": "Varaždin",
+            "capital": "Varaždin"
+        },
+        {
+            "id": 17,
+            "name": "Virovitica-Podravina",
+            "capital": "Virovitica"
+        },
+        {
+            "id": 18,
+            "name": "Vukovar-Srijem",
+            "capital": "Vukovar"
+        },
+        {
+            "id": 19,
+            "name": "Zadar",
+            "capital": "Zadar"
+        },
+        {
+            "id": 20,
+            "name": "Zagreb County",
+            "capital": "Zagreb"
+        }
+    ]
+}

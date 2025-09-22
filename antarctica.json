@@ -1,0 +1,14 @@
+{
+    "id": "ATA",
+    "name": {
+        "eng": "Antarctica",
+        "spa": "Antártida"
+    },
+    "prefix": "+672",
+    "languages": [
+        "N/A"
+    ],
+    "numberProvinces": 0,
+    "capital": "N/A",
+    "provinces": []
+}

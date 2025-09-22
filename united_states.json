@@ -1,0 +1,270 @@
+{
+    "id": "USA",
+    "name": {
+        "eng": "United States",
+        "spa": "Estados Unidos"
+    },
+    "prefix": "+1",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 51,
+    "capital": "Washington, D.C.",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alabama",
+            "capital": "Montgomery"
+        },
+        {
+            "id": 2,
+            "name": "Alaska",
+            "capital": "Juneau"
+        },
+        {
+            "id": 3,
+            "name": "Arizona",
+            "capital": "Phoenix"
+        },
+        {
+            "id": 4,
+            "name": "Arkansas",
+            "capital": "Little Rock"
+        },
+        {
+            "id": 5,
+            "name": "California",
+            "capital": "Sacramento"
+        },
+        {
+            "id": 6,
+            "name": "Colorado",
+            "capital": "Denver"
+        },
+        {
+            "id": 7,
+            "name": "Connecticut",
+            "capital": "Hartford"
+        },
+        {
+            "id": 8,
+            "name": "Delaware",
+            "capital": "Dover"
+        },
+        {
+            "id": 9,
+            "name": "Florida",
+            "capital": "Tallahassee"
+        },
+        {
+            "id": 10,
+            "name": "Georgia",
+            "capital": "Atlanta"
+        },
+        {
+            "id": 11,
+            "name": "Hawaii",
+            "capital": "Honolulu"
+        },
+        {
+            "id": 12,
+            "name": "Idaho",
+            "capital": "Boise"
+        },
+        {
+            "id": 13,
+            "name": "Illinois",
+            "capital": "Springfield"
+        },
+        {
+            "id": 14,
+            "name": "Indiana",
+            "capital": "Indianapolis"
+        },
+        {
+            "id": 15,
+            "name": "Iowa",
+            "capital": "Des Moines"
+        },
+        {
+            "id": 16,
+            "name": "Kansas",
+            "capital": "Topeka"
+        },
+        {
+            "id": 17,
+            "name": "Kentucky",
+            "capital": "Frankfort"
+        },
+        {
+            "id": 18,
+            "name": "Louisiana",
+            "capital": "Baton Rouge"
+        },
+        {
+            "id": 19,
+            "name": "Maine",
+            "capital": "Augusta"
+        },
+        {
+            "id": 20,
+            "name": "Maryland",
+            "capital": "Annapolis"
+        },
+        {
+            "id": 21,
+            "name": "Massachusetts",
+            "capital": "Boston"
+        },
+        {
+            "id": 22,
+            "name": "Michigan",
+            "capital": "Lansing"
+        },
+        {
+            "id": 23,
+            "name": "Minnesota",
+            "capital": "St. Paul"
+        },
+        {
+            "id": 24,
+            "name": "Mississippi",
+            "capital": "Jackson"
+        },
+        {
+            "id": 25,
+            "name": "Missouri",
+            "capital": "Jefferson City"
+        },
+        {
+            "id": 26,
+            "name": "Montana",
+            "capital": "Helena"
+        },
+        {
+            "id": 27,
+            "name": "Nebraska",
+            "capital": "Lincoln"
+        },
+        {
+            "id": 28,
+            "name": "Nevada",
+            "capital": "Carson City"
+        },
+        {
+            "id": 29,
+            "name": "New Hampshire",
+            "capital": "Concord"
+        },
+        {
+            "id": 30,
+            "name": "New Jersey",
+            "capital": "Trenton"
+        },
+        {
+            "id": 31,
+            "name": "New Mexico",
+            "capital": "Santa Fe"
+        },
+        {
+            "id": 32,
+            "name": "New York",
+            "capital": "Albany"
+        },
+        {
+            "id": 33,
+            "name": "North Carolina",
+            "capital": "Raleigh"
+        },
+        {
+            "id": 34,
+            "name": "North Dakota",
+            "capital": "Bismarck"
+        },
+        {
+            "id": 35,
+            "name": "Ohio",
+            "capital": "Columbus"
+        },
+        {
+            "id": 36,
+            "name": "Oklahoma",
+            "capital": "Oklahoma City"
+        },
+        {
+            "id": 37,
+            "name": "Oregon",
+            "capital": "Salem"
+        },
+        {
+            "id": 38,
+            "name": "Pennsylvania",
+            "capital": "Harrisburg"
+        },
+        {
+            "id": 39,
+            "name": "Rhode Island",
+            "capital": "Providence"
+        },
+        {
+            "id": 40,
+            "name": "South Carolina",
+            "capital": "Columbia"
+        },
+        {
+            "id": 41,
+            "name": "South Dakota",
+            "capital": "Pierre"
+        },
+        {
+            "id": 42,
+            "name": "Tennessee",
+            "capital": "Nashville"
+        },
+        {
+            "id": 43,
+            "name": "Texas",
+            "capital": "Austin"
+        },
+        {
+            "id": 44,
+            "name": "Utah",
+            "capital": "Salt Lake City"
+        },
+        {
+            "id": 45,
+            "name": "Vermont",
+            "capital": "Montpelier"
+        },
+        {
+            "id": 46,
+            "name": "Virginia",
+            "capital": "Richmond"
+        },
+        {
+            "id": 47,
+            "name": "Washington",
+            "capital": "Olympia"
+        },
+        {
+            "id": 48,
+            "name": "West Virginia",
+            "capital": "Charleston"
+        },
+        {
+            "id": 49,
+            "name": "Wisconsin",
+            "capital": "Madison"
+        },
+        {
+            "id": 50,
+            "name": "Wyoming",
+            "capital": "Cheyenne"
+        },
+        {
+            "id": 51,
+            "name": "District of Columbia",
+            "capital": "Washington, D.C."
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "FRO",
+    "name": {
+        "eng": "Faroe Islands",
+        "spa": "Islas Feroe"
+    },
+    "prefix": "+298",
+    "languages": [
+        "Faroese",
+        "Danish"
+    ],
+    "numberProvinces": 0,
+    "capital": "Tórshavn",
+    "provinces": []
+}

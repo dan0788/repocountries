@@ -1,0 +1,14 @@
+{
+    "id": "CYM",
+    "name": {
+        "eng": "Cayman Islands",
+        "spa": "Islas Caimán"
+    },
+    "prefix": "+1-345",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "George Town",
+    "provinces": []
+}

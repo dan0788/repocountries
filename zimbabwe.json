@@ -1,0 +1,67 @@
+{
+    "id": "ZWE",
+    "name": {
+        "eng": "Zimbabwe",
+        "spa": "Zimbabue"
+    },
+    "prefix": "+263",
+    "languages": [
+        "English",
+        "Shona",
+        "Ndebele"
+    ],
+    "numberProvinces": 10,
+    "capital": "Harare",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bulawayo Province",
+            "capital": "Bulawayo"
+        },
+        {
+            "id": 2,
+            "name": "Harare Province",
+            "capital": "Harare"
+        },
+        {
+            "id": 3,
+            "name": "Manicaland Province",
+            "capital": "Mutare"
+        },
+        {
+            "id": 4,
+            "name": "Mashonaland Central Province",
+            "capital": "Bindura"
+        },
+        {
+            "id": 5,
+            "name": "Mashonaland East Province",
+            "capital": "Marondera"
+        },
+        {
+            "id": 6,
+            "name": "Mashonaland West Province",
+            "capital": "Chinhoyi"
+        },
+        {
+            "id": 7,
+            "name": "Masvingo Province",
+            "capital": "Masvingo"
+        },
+        {
+            "id": 8,
+            "name": "Matabeleland North Province",
+            "capital": "Lupane"
+        },
+        {
+            "id": 9,
+            "name": "Matabeleland South Province",
+            "capital": "Gwanda"
+        },
+        {
+            "id": 10,
+            "name": "Midlands Province",
+            "capital": "Gweru"
+        }
+    ]
+}

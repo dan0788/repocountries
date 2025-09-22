@@ -1,0 +1,135 @@
+{
+    "id": "MNE",
+    "name": {
+        "eng": "Montenegro",
+        "spa": "Montenegro"
+    },
+    "prefix": "+382",
+    "languages": [
+        "Montenegrin"
+    ],
+    "numberProvinces": 24,
+    "capital": "Podgorica",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Andrijevica Municipality",
+            "capital": "Andrijevica"
+        },
+        {
+            "id": 2,
+            "name": "Bar Municipality",
+            "capital": "Bar"
+        },
+        {
+            "id": 3,
+            "name": "Berane Municipality",
+            "capital": "Berane"
+        },
+        {
+            "id": 4,
+            "name": "Bijelo Polje Municipality",
+            "capital": "Bijelo Polje"
+        },
+        {
+            "id": 5,
+            "name": "Budva Municipality",
+            "capital": "Budva"
+        },
+        {
+            "id": 6,
+            "name": "Danilovgrad Municipality",
+            "capital": "Danilovgrad"
+        },
+        {
+            "id": 7,
+            "name": "Gusinje Municipality",
+            "capital": "Gusinje"
+        },
+        {
+            "id": 8,
+            "name": "Herceg Novi Municipality",
+            "capital": "Herceg Novi"
+        },
+        {
+            "id": 9,
+            "name": "Kolašin Municipality",
+            "capital": "Kolašin"
+        },
+        {
+            "id": 10,
+            "name": "Kotor Municipality",
+            "capital": "Kotor"
+        },
+        {
+            "id": 11,
+            "name": "Mojkovac Municipality",
+            "capital": "Mojkovac"
+        },
+        {
+            "id": 12,
+            "name": "Nikšić Municipality",
+            "capital": "Nikšić"
+        },
+        {
+            "id": 13,
+            "name": "Petnjica Municipality",
+            "capital": "Petnjica"
+        },
+        {
+            "id": 14,
+            "name": "Plav Municipality",
+            "capital": "Plav"
+        },
+        {
+            "id": 15,
+            "name": "Pljevlja Municipality",
+            "capital": "Pljevlja"
+        },
+        {
+            "id": 16,
+            "name": "Plužine Municipality",
+            "capital": "Plužine"
+        },
+        {
+            "id": 17,
+            "name": "Podgorica Municipality",
+            "capital": "Podgorica"
+        },
+        {
+            "id": 18,
+            "name": "Rožaje Municipality",
+            "capital": "Rožaje"
+        },
+        {
+            "id": 19,
+            "name": "Šavnik Municipality",
+            "capital": "Šavnik"
+        },
+        {
+            "id": 20,
+            "name": "Tivat Municipality",
+            "capital": "Tivat"
+        },
+        {
+            "id": 21,
+            "name": "Ulcinj Municipality",
+            "capital": "Ulcinj"
+        },
+        {
+            "id": 22,
+            "name": "Žabljak Municipality",
+            "capital": "Žabljak"
+        },
+        {
+            "id": 23,
+            "name": "Tuzi Municipality",
+            "capital": "Tuzi"
+        },
+        {
+            "id": 24,
+            "name": "Zeta Municipality",
+            "capital": "Golubovci"
+        }
+    ]
+}

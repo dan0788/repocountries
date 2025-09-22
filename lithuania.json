@@ -1,0 +1,65 @@
+{
+    "id": "LTU",
+    "name": {
+        "eng": "Lithuania",
+        "spa": "Lituania"
+    },
+    "prefix": "+370",
+    "languages": [
+        "Lithuanian"
+    ],
+    "numberProvinces": 10,
+    "capital": "Vilnius",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Alytus County",
+            "capital": "Alytus"
+        },
+        {
+            "id": 2,
+            "name": "Kaunas County",
+            "capital": "Kaunas"
+        },
+        {
+            "id": 3,
+            "name": "Klaipėda County",
+            "capital": "Klaipėda"
+        },
+        {
+            "id": 4,
+            "name": "Marijampolė County",
+            "capital": "Marijampolė"
+        },
+        {
+            "id": 5,
+            "name": "Panevėžys County",
+            "capital": "Panevėžys"
+        },
+        {
+            "id": 6,
+            "name": "Šiauliai County",
+            "capital": "Šiauliai"
+        },
+        {
+            "id": 7,
+            "name": "Tauragė County",
+            "capital": "Tauragė"
+        },
+        {
+            "id": 8,
+            "name": "Telšiai County",
+            "capital": "Telšiai"
+        },
+        {
+            "id": 9,
+            "name": "Utena County",
+            "capital": "Utena"
+        },
+        {
+            "id": 10,
+            "name": "Vilnius County",
+            "capital": "Vilnius"
+        }
+    ]
+}

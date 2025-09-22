@@ -1,0 +1,25 @@
+{
+    "id": "VIR",
+    "name": {
+        "eng": "United States Virgin Islands",
+        "spa": "Islas Vírgenes de los Estados Unidos"
+    },
+    "prefix": "+1-340",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 2,
+    "capital": "Charlotte Amalie",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Saint Croix District",
+            "capital": "Christiansted"
+        },
+        {
+            "id": 2,
+            "name": "Saint Thomas-Saint John District",
+            "capital": "Charlotte Amalie"
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "id": "WSM",
+    "name": {
+        "eng": "Samoa",
+        "spa": "Samoa"
+    },
+    "prefix": "+685",
+    "languages": [
+        "Samoan",
+        "English"
+    ],
+    "numberProvinces": 11,
+    "capital": "Apia",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "A'ana",
+            "capital": "Leulumoega"
+        },
+        {
+            "id": 2,
+            "name": "Aiga-i-le-Tai",
+            "capital": "Mulifanua"
+        },
+        {
+            "id": 3,
+            "name": "Atua",
+            "capital": "Lufilufi"
+        },
+        {
+            "id": 4,
+            "name": "Fa'asaleleaga",
+            "capital": "Sapapali'i"
+        },
+        {
+            "id": 5,
+            "name": "Gaga'emauga",
+            "capital": "Sale'aula"
+        },
+        {
+            "id": 6,
+            "name": "Gaga'ifomauga",
+            "capital": "Aopo"
+        },
+        {
+            "id": 7,
+            "name": "Palauli",
+            "capital": "Vailoa"
+        },
+        {
+            "id": 8,
+            "name": "Satupa'itea",
+            "capital": "Satupa'itea"
+        },
+        {
+            "id": 9,
+            "name": "Tuamasaga",
+            "capital": "Apia"
+        },
+        {
+            "id": 10,
+            "name": "Va'a-o-Fonoti",
+            "capital": "Samamea"
+        },
+        {
+            "id": 11,
+            "name": "Vaisigano",
+            "capital": "Asau"
+        }
+    ]
+}

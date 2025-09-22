@@ -1,0 +1,185 @@
+{
+    "id": "IDN",
+    "name": {
+        "eng": "Indonesia",
+        "spa": "Indonesia"
+    },
+    "prefix": "+62",
+    "languages": [
+        "Indonesian"
+    ],
+    "numberProvinces": 34,
+    "capital": "Jakarta",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aceh",
+            "capital": "Banda Aceh"
+        },
+        {
+            "id": 2,
+            "name": "Bali",
+            "capital": "Denpasar"
+        },
+        {
+            "id": 3,
+            "name": "Banten",
+            "capital": "Serang"
+        },
+        {
+            "id": 4,
+            "name": "Bengkulu",
+            "capital": "Bengkulu"
+        },
+        {
+            "id": 5,
+            "name": "Central Java",
+            "capital": "Semarang"
+        },
+        {
+            "id": 6,
+            "name": "Central Kalimantan",
+            "capital": "Palangkaraya"
+        },
+        {
+            "id": 7,
+            "name": "Central Sulawesi",
+            "capital": "Palu"
+        },
+        {
+            "id": 8,
+            "name": "East Java",
+            "capital": "Surabaya"
+        },
+        {
+            "id": 9,
+            "name": "East Kalimantan",
+            "capital": "Samarinda"
+        },
+        {
+            "id": 10,
+            "name": "East Nusa Tenggara",
+            "capital": "Kupang"
+        },
+        {
+            "id": 11,
+            "name": "Gorontalo",
+            "capital": "Gorontalo"
+        },
+        {
+            "id": 12,
+            "name": "Jambi",
+            "capital": "Jambi"
+        },
+        {
+            "id": 13,
+            "name": "Lampung",
+            "capital": "Bandar Lampung"
+        },
+        {
+            "id": 14,
+            "name": "Maluku",
+            "capital": "Ambon"
+        },
+        {
+            "id": 15,
+            "name": "North Kalimantan",
+            "capital": "Tanjung Selor"
+        },
+        {
+            "id": 16,
+            "name": "North Maluku",
+            "capital": "Sofifi"
+        },
+        {
+            "id": 17,
+            "name": "North Sulawesi",
+            "capital": "Manado"
+        },
+        {
+            "id": 18,
+            "name": "North Sumatra",
+            "capital": "Medan"
+        },
+        {
+            "id": 19,
+            "name": "Papua",
+            "capital": "Jayapura"
+        },
+        {
+            "id": 20,
+            "name": "Riau",
+            "capital": "Pekanbaru"
+        },
+        {
+            "id": 21,
+            "name": "Riau Islands",
+            "capital": "Tanjung Pinang"
+        },
+        {
+            "id": 22,
+            "name": "Southeast Sulawesi",
+            "capital": "Kendari"
+        },
+        {
+            "id": 23,
+            "name": "South Kalimantan",
+            "capital": "Banjarmasin"
+        },
+        {
+            "id": 24,
+            "name": "South Sulawesi",
+            "capital": "Makassar"
+        },
+        {
+            "id": 25,
+            "name": "South Sumatra",
+            "capital": "Palembang"
+        },
+        {
+            "id": 26,
+            "name": "West Java",
+            "capital": "Bandung"
+        },
+        {
+            "id": 27,
+            "name": "West Kalimantan",
+            "capital": "Pontianak"
+        },
+        {
+            "id": 28,
+            "name": "West Nusa Tenggara",
+            "capital": "Mataram"
+        },
+        {
+            "id": 29,
+            "name": "West Papua",
+            "capital": "Manokwari"
+        },
+        {
+            "id": 30,
+            "name": "West Sulawesi",
+            "capital": "Mamuju"
+        },
+        {
+            "id": 31,
+            "name": "West Sumatra",
+            "capital": "Padang"
+        },
+        {
+            "id": 32,
+            "name": "Special Capital Region of Jakarta",
+            "capital": "Jakarta"
+        },
+        {
+            "id": 33,
+            "name": "Special Region of Yogyakarta",
+            "capital": "Yogyakarta"
+        },
+        {
+            "id": 34,
+            "name": "Papua Pegunungan",
+            "capital": "Wamena"
+        }
+    ]
+}

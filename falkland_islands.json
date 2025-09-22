@@ -1,0 +1,14 @@
+{
+    "id": "FLK",
+    "name": {
+        "eng": "Falkland Islands",
+        "spa": "Islas Malvinas"
+    },
+    "prefix": "+500",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Stanley",
+    "provinces": []
+}

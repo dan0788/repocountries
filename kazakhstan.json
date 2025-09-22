@@ -1,0 +1,101 @@
+{
+    "id": "KAZ",
+    "name": {
+        "eng": "Kazakhstan",
+        "spa": "Kazajistán"
+    },
+    "prefix": "+7",
+    "languages": [
+        "Kazakh",
+        "Russian"
+    ],
+    "numberProvinces": 17,
+    "capital": "Astana",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Akmola Region",
+            "capital": "Kokshetau"
+        },
+        {
+            "id": 2,
+            "name": "Aktobe Region",
+            "capital": "Aktobe"
+        },
+        {
+            "id": 3,
+            "name": "Almaty Region",
+            "capital": "Almaty"
+        },
+        {
+            "id": 4,
+            "name": "Atyrau Region",
+            "capital": "Atyrau"
+        },
+        {
+            "id": 5,
+            "name": "East Kazakhstan Region",
+            "capital": "Oskemen"
+        },
+        {
+            "id": 6,
+            "name": "Jambyl Region",
+            "capital": "Taraz"
+        },
+        {
+            "id": 7,
+            "name": "Karaganda Region",
+            "capital": "Karaganda"
+        },
+        {
+            "id": 8,
+            "name": "Kostanay Region",
+            "capital": "Kostanay"
+        },
+        {
+            "id": 9,
+            "name": "Kyzylorda Region",
+            "capital": "Kyzylorda"
+        },
+        {
+            "id": 10,
+            "name": "Mangystau Region",
+            "capital": "Aktau"
+        },
+        {
+            "id": 11,
+            "name": "Pavlodar Region",
+            "capital": "Pavlodar"
+        },
+        {
+            "id": 12,
+            "name": "North Kazakhstan Region",
+            "capital": "Petropavl"
+        },
+        {
+            "id": 13,
+            "name": "Turkistan Region",
+            "capital": "Turkistan"
+        },
+        {
+            "id": 14,
+            "name": "West Kazakhstan Region",
+            "capital": "Oral"
+        },
+        {
+            "id": 15,
+            "name": "Astana",
+            "capital": "Astana"
+        },
+        {
+            "id": 16,
+            "name": "Almaty",
+            "capital": "Almaty"
+        },
+        {
+            "id": 17,
+            "name": "Shymkent",
+            "capital": "Shymkent"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "id": "JEY",
+    "name": {
+        "eng": "Jersey",
+        "spa": "Jersey"
+    },
+    "prefix": "+44",
+    "languages": [
+        "English",
+        "French",
+        "Jèrriais"
+    ],
+    "numberProvinces": 0,
+    "capital": "Saint Helier",
+    "provinces": []
+}

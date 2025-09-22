@@ -1,0 +1,90 @@
+{
+    "id": "LBR",
+    "name": {
+        "eng": "Liberia",
+        "spa": "Liberia"
+    },
+    "prefix": "+231",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 15,
+    "capital": "Monrovia",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bomi County",
+            "capital": "Tubmanburg"
+        },
+        {
+            "id": 2,
+            "name": "Bong County",
+            "capital": "Gbarnga"
+        },
+        {
+            "id": 3,
+            "name": "Gbarpolu County",
+            "capital": "Bopolu"
+        },
+        {
+            "id": 4,
+            "name": "Grand Bassa County",
+            "capital": "Buchanan"
+        },
+        {
+            "id": 5,
+            "name": "Grand Cape Mount County",
+            "capital": "Robertsport"
+        },
+        {
+            "id": 6,
+            "name": "Grand Gedeh County",
+            "capital": "Zwedru"
+        },
+        {
+            "id": 7,
+            "name": "Grand Kru County",
+            "capital": "Barclayville"
+        },
+        {
+            "id": 8,
+            "name": "Lofa County",
+            "capital": "Voinjama"
+        },
+        {
+            "id": 9,
+            "name": "Margibi County",
+            "capital": "Kakata"
+        },
+        {
+            "id": 10,
+            "name": "Maryland County",
+            "capital": "Harper"
+        },
+        {
+            "id": 11,
+            "name": "Montserrado County",
+            "capital": "Bensonville"
+        },
+        {
+            "id": 12,
+            "name": "Nimba County",
+            "capital": "Sanniquellie"
+        },
+        {
+            "id": 13,
+            "name": "Rivercess County",
+            "capital": "River Cess"
+        },
+        {
+            "id": 14,
+            "name": "River Gee County",
+            "capital": "Fish Town"
+        },
+        {
+            "id": 15,
+            "name": "Sinoe County",
+            "capital": "Greenville"
+        }
+    ]
+}

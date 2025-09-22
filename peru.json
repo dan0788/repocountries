@@ -1,0 +1,140 @@
+{
+    "id": "PER",
+    "name": {
+        "eng": "Peru",
+        "spa": "Perú"
+    },
+    "prefix": "+51",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 25,
+    "capital": "Lima",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Amazonas",
+            "capital": "Chachapoyas"
+        },
+        {
+            "id": 2,
+            "name": "Ancash",
+            "capital": "Huaraz"
+        },
+        {
+            "id": 3,
+            "name": "Apurímac",
+            "capital": "Abancay"
+        },
+        {
+            "id": 4,
+            "name": "Arequipa",
+            "capital": "Arequipa"
+        },
+        {
+            "id": 5,
+            "name": "Ayacucho",
+            "capital": "Ayacucho"
+        },
+        {
+            "id": 6,
+            "name": "Cajamarca",
+            "capital": "Cajamarca"
+        },
+        {
+            "id": 7,
+            "name": "Callao",
+            "capital": "Callao"
+        },
+        {
+            "id": 8,
+            "name": "Cusco",
+            "capital": "Cusco"
+        },
+        {
+            "id": 9,
+            "name": "Huancavelica",
+            "capital": "Huancavelica"
+        },
+        {
+            "id": 10,
+            "name": "Huánuco",
+            "capital": "Huánuco"
+        },
+        {
+            "id": 11,
+            "name": "Ica",
+            "capital": "Ica"
+        },
+        {
+            "id": 12,
+            "name": "Junín",
+            "capital": "Huancayo"
+        },
+        {
+            "id": 13,
+            "name": "La Libertad",
+            "capital": "Trujillo"
+        },
+        {
+            "id": 14,
+            "name": "Lambayeque",
+            "capital": "Chiclayo"
+        },
+        {
+            "id": 15,
+            "name": "Lima",
+            "capital": "Lima"
+        },
+        {
+            "id": 16,
+            "name": "Loreto",
+            "capital": "Iquitos"
+        },
+        {
+            "id": 17,
+            "name": "Madre de Dios",
+            "capital": "Puerto Maldonado"
+        },
+        {
+            "id": 18,
+            "name": "Moquegua",
+            "capital": "Moquegua"
+        },
+        {
+            "id": 19,
+            "name": "Pasco",
+            "capital": "Cerro de Pasco"
+        },
+        {
+            "id": 20,
+            "name": "Piura",
+            "capital": "Piura"
+        },
+        {
+            "id": 21,
+            "name": "Puno",
+            "capital": "Puno"
+        },
+        {
+            "id": 22,
+            "name": "San Martín",
+            "capital": "Moyobamba"
+        },
+        {
+            "id": 23,
+            "name": "Tacna",
+            "capital": "Tacna"
+        },
+        {
+            "id": 24,
+            "name": "Tumbes",
+            "capital": "Tumbes"
+        },
+        {
+            "id": 25,
+            "name": "Ucayali",
+            "capital": "Pucallpa"
+        }
+    ]
+}

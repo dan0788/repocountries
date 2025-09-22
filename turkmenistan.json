@@ -1,0 +1,41 @@
+{
+    "id": "TKM",
+    "name": {
+        "eng": "Turkmenistan",
+        "spa": "Turkmenistán"
+    },
+    "prefix": "+993",
+    "languages": [
+        "Turkmen",
+        "Russian"
+    ],
+    "numberProvinces": 5,
+    "capital": "Ashgabat",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ahal Province",
+            "capital": "Anau"
+        },
+        {
+            "id": 2,
+            "name": "Balkan Province",
+            "capital": "Balkanabat"
+        },
+        {
+            "id": 3,
+            "name": "Daşoguz Province",
+            "capital": "Daşoguz"
+        },
+        {
+            "id": 4,
+            "name": "Lebap Province",
+            "capital": "Türkmenabat"
+        },
+        {
+            "id": 5,
+            "name": "Mary Province",
+            "capital": "Mary"
+        }
+    ]
+}

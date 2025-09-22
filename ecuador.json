@@ -1,0 +1,135 @@
+{
+    "id": "ECU",
+    "name": {
+        "eng": "Ecuador",
+        "spa": "Ecuador"
+    },
+    "prefix": "+593",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 24,
+    "capital": "Quito",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Azuay",
+            "capital": "Cuenca"
+        },
+        {
+            "id": 2,
+            "name": "Bolívar",
+            "capital": "Guaranda"
+        },
+        {
+            "id": 3,
+            "name": "Cañar",
+            "capital": "Azogues"
+        },
+        {
+            "id": 4,
+            "name": "Carchi",
+            "capital": "Tulcán"
+        },
+        {
+            "id": 5,
+            "name": "Chimborazo",
+            "capital": "Riobamba"
+        },
+        {
+            "id": 6,
+            "name": "Cotopaxi",
+            "capital": "Latacunga"
+        },
+        {
+            "id": 7,
+            "name": "El Oro",
+            "capital": "Machala"
+        },
+        {
+            "id": 8,
+            "name": "Esmeraldas",
+            "capital": "Esmeraldas"
+        },
+        {
+            "id": 9,
+            "name": "Galápagos",
+            "capital": "Puerto Baquerizo Moreno"
+        },
+        {
+            "id": 10,
+            "name": "Guayas",
+            "capital": "Guayaquil"
+        },
+        {
+            "id": 11,
+            "name": "Imbabura",
+            "capital": "Ibarra"
+        },
+        {
+            "id": 12,
+            "name": "Loja",
+            "capital": "Loja"
+        },
+        {
+            "id": 13,
+            "name": "Los Ríos",
+            "capital": "Babahoyo"
+        },
+        {
+            "id": 14,
+            "name": "Manabí",
+            "capital": "Portoviejo"
+        },
+        {
+            "id": 15,
+            "name": "Morona Santiago",
+            "capital": "Macas"
+        },
+        {
+            "id": 16,
+            "name": "Napo",
+            "capital": "Tena"
+        },
+        {
+            "id": 17,
+            "name": "Orellana",
+            "capital": "Puerto Francisco de Orellana"
+        },
+        {
+            "id": 18,
+            "name": "Pastaza",
+            "capital": "Puyo"
+        },
+        {
+            "id": 19,
+            "name": "Pichincha",
+            "capital": "Quito"
+        },
+        {
+            "id": 20,
+            "name": "Santa Elena",
+            "capital": "Santa Elena"
+        },
+        {
+            "id": 21,
+            "name": "Santo Domingo de los Tsáchilas",
+            "capital": "Santo Domingo"
+        },
+        {
+            "id": 22,
+            "name": "Sucumbíos",
+            "capital": "Nueva Loja"
+        },
+        {
+            "id": 23,
+            "name": "Tungurahua",
+            "capital": "Ambato"
+        },
+        {
+            "id": 24,
+            "name": "Zamora Chinchipe",
+            "capital": "Zamora"
+        }
+    ]
+}

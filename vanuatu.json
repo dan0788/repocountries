@@ -1,0 +1,47 @@
+{
+    "id": "VUT",
+    "name": {
+        "eng": "Vanuatu",
+        "spa": "Vanuatu"
+    },
+    "prefix": "+678",
+    "languages": [
+        "Bislama",
+        "English",
+        "French"
+    ],
+    "numberProvinces": 6,
+    "capital": "Port Vila",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Malampa",
+            "capital": "Lakatoro"
+        },
+        {
+            "id": 2,
+            "name": "Penama",
+            "capital": "Saratamata"
+        },
+        {
+            "id": 3,
+            "name": "Sanma",
+            "capital": "Luganville"
+        },
+        {
+            "id": 4,
+            "name": "Shefa",
+            "capital": "Port Vila"
+        },
+        {
+            "id": 5,
+            "name": "Tafea",
+            "capital": "Isangel"
+        },
+        {
+            "id": 6,
+            "name": "Torba",
+            "capital": "Sola"
+        }
+    ]
+}

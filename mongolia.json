@@ -1,0 +1,120 @@
+{
+    "id": "MNG",
+    "name": {
+        "eng": "Mongolia",
+        "spa": "Mongolia"
+    },
+    "prefix": "+976",
+    "languages": [
+        "Mongolian"
+    ],
+    "numberProvinces": 21,
+    "capital": "Ulaanbaatar",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Arkhangai Province",
+            "capital": "Tsetserleg"
+        },
+        {
+            "id": 2,
+            "name": "Bayankhongor Province",
+            "capital": "Bayankhongor"
+        },
+        {
+            "id": 3,
+            "name": "Bayan-Ölgii Province",
+            "capital": "Ölgii"
+        },
+        {
+            "id": 4,
+            "name": "Bulgan Province",
+            "capital": "Bulgan"
+        },
+        {
+            "id": 5,
+            "name": "Darkhan-Uul Province",
+            "capital": "Darkhan"
+        },
+        {
+            "id": 6,
+            "name": "Dornod Province",
+            "capital": "Choibalsan"
+        },
+        {
+            "id": 7,
+            "name": "Dornogovi Province",
+            "capital": "Sainshand"
+        },
+        {
+            "id": 8,
+            "name": "Dundgovi Province",
+            "capital": "Mandalgovi"
+        },
+        {
+            "id": 9,
+            "name": "Govi-Altai Province",
+            "capital": "Altai"
+        },
+        {
+            "id": 10,
+            "name": "Govisümber Province",
+            "capital": "Choir"
+        },
+        {
+            "id": 11,
+            "name": "Khentii Province",
+            "capital": "Öndörkhaan"
+        },
+        {
+            "id": 12,
+            "name": "Khovd Province",
+            "capital": "Khovd"
+        },
+        {
+            "id": 13,
+            "name": "Khövsgöl Province",
+            "capital": "Mörön"
+        },
+        {
+            "id": 14,
+            "name": "Ömnögovi Province",
+            "capital": "Dalanzadgad"
+        },
+        {
+            "id": 15,
+            "name": "Orkhon Province",
+            "capital": "Erdenet"
+        },
+        {
+            "id": 16,
+            "name": "Övörkhangai Province",
+            "capital": "Arvaikheer"
+        },
+        {
+            "id": 17,
+            "name": "Selenge Province",
+            "capital": "Sükhbaatar"
+        },
+        {
+            "id": 18,
+            "name": "Sükhbaatar Province",
+            "capital": "Baruun-Urt"
+        },
+        {
+            "id": 19,
+            "name": "Töv Province",
+            "capital": "Zuunmod"
+        },
+        {
+            "id": 20,
+            "name": "Uvs Province",
+            "capital": "Ulaangom"
+        },
+        {
+            "id": 21,
+            "name": "Zavkhan Province",
+            "capital": "Uliastai"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "id": "SXM",
+    "name": {
+        "eng": "Sint Maarten (Dutch part)",
+        "spa": "Sint Maarten (parte neerlandesa)"
+    },
+    "prefix": "+1-721",
+    "languages": [
+        "Dutch",
+        "English"
+    ],
+    "numberProvinces": 1,
+    "capital": "Philipsburg",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Sint Maarten",
+            "capital": "Philipsburg"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "id": "BLM",
+    "name": {
+        "eng": "Saint Barthélemy",
+        "spa": "San Bartolomé"
+    },
+    "prefix": "+590",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 1,
+    "capital": "Gustavia",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Saint Barthélemy",
+            "capital": "Gustavia"
+        }
+    ]
+}

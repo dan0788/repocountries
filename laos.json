@@ -1,0 +1,100 @@
+{
+    "id": "LAO",
+    "name": {
+        "eng": "Laos",
+        "spa": "Laos"
+    },
+    "prefix": "+856",
+    "languages": [
+        "Lao"
+    ],
+    "numberProvinces": 17,
+    "capital": "Vientiane",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Attapeu",
+            "capital": "Attapeu"
+        },
+        {
+            "id": 2,
+            "name": "Bokeo",
+            "capital": "Huay Xai"
+        },
+        {
+            "id": 3,
+            "name": "Bolikhamsai",
+            "capital": "Pakxan"
+        },
+        {
+            "id": 4,
+            "name": "Champasak",
+            "capital": "Pakse"
+        },
+        {
+            "id": 5,
+            "name": "Houaphanh",
+            "capital": "Xam Neua"
+        },
+        {
+            "id": 6,
+            "name": "Khammouane",
+            "capital": "Thakhek"
+        },
+        {
+            "id": 7,
+            "name": "Luang Namtha",
+            "capital": "Luang Namtha"
+        },
+        {
+            "id": 8,
+            "name": "Luang Prabang",
+            "capital": "Luang Prabang"
+        },
+        {
+            "id": 9,
+            "name": "Oudomxay",
+            "capital": "Muang Xay"
+        },
+        {
+            "id": 10,
+            "name": "Phongsaly",
+            "capital": "Phongsaly"
+        },
+        {
+            "id": 11,
+            "name": "Salavan",
+            "capital": "Salavan"
+        },
+        {
+            "id": 12,
+            "name": "Savannakhet",
+            "capital": "Savannakhet"
+        },
+        {
+            "id": 13,
+            "name": "Vientiane Province",
+            "capital": "Muang Phôn-Hông"
+        },
+        {
+            "id": 14,
+            "name": "Vientiane Capital",
+            "capital": "Vientiane"
+        },
+        {
+            "id": 15,
+            "name": "Sekong",
+            "capital": "Sekong"
+        },
+        {
+            "id": 16,
+            "name": "Xaisomboun",
+            "capital": "Phonsavan"
+        },
+        {
+            "id": 17,
+            "name": "Xaysomboun",
+            "capital": "Anouvong"
+        }
+    ]
+}

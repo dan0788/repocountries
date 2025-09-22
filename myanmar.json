@@ -1,0 +1,85 @@
+{
+    "id": "MMR",
+    "name": {
+        "eng": "Myanmar",
+        "spa": "Birmania"
+    },
+    "prefix": "+95",
+    "languages": [
+        "Burmese"
+    ],
+    "numberProvinces": 14,
+    "capital": "Naypyidaw",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ayeyarwady Region",
+            "capital": "Pathein"
+        },
+        {
+            "id": 2,
+            "name": "Bago Region",
+            "capital": "Bago"
+        },
+        {
+            "id": 3,
+            "name": "Chin State",
+            "capital": "Hakha"
+        },
+        {
+            "id": 4,
+            "name": "Kachin State",
+            "capital": "Myitkyina"
+        },
+        {
+            "id": 5,
+            "name": "Kayah State",
+            "capital": "Loikaw"
+        },
+        {
+            "id": 6,
+            "name": "Kayin State",
+            "capital": "Hpa-an"
+        },
+        {
+            "id": 7,
+            "name": "Magway Region",
+            "capital": "Magway"
+        },
+        {
+            "id": 8,
+            "name": "Mandalay Region",
+            "capital": "Mandalay"
+        },
+        {
+            "id": 9,
+            "name": "Mon State",
+            "capital": "Mawlamyine"
+        },
+        {
+            "id": 10,
+            "name": "Rakhine State",
+            "capital": "Sittwe"
+        },
+        {
+            "id": 11,
+            "name": "Sagaing Region",
+            "capital": "Sagaing"
+        },
+        {
+            "id": 12,
+            "name": "Shan State",
+            "capital": "Taunggyi"
+        },
+        {
+            "id": 13,
+            "name": "Tanintharyi Region",
+            "capital": "Dawei"
+        },
+        {
+            "id": 14,
+            "name": "Yangon Region",
+            "capital": "Yangon"
+        }
+    ]
+}

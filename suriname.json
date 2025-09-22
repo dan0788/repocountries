@@ -1,0 +1,65 @@
+{
+    "id": "SUR",
+    "name": {
+        "eng": "Suriname",
+        "spa": "Surinam"
+    },
+    "prefix": "+597",
+    "languages": [
+        "Dutch"
+    ],
+    "numberProvinces": 10,
+    "capital": "Paramaribo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Brokopondo District",
+            "capital": "Brokopondo"
+        },
+        {
+            "id": 2,
+            "name": "Commewijne District",
+            "capital": "Nieuw Amsterdam"
+        },
+        {
+            "id": 3,
+            "name": "Coronie District",
+            "capital": "Totness"
+        },
+        {
+            "id": 4,
+            "name": "Marowijne District",
+            "capital": "Albina"
+        },
+        {
+            "id": 5,
+            "name": "Nickerie District",
+            "capital": "Nieuw Nickerie"
+        },
+        {
+            "id": 6,
+            "name": "Para District",
+            "capital": "Onverwacht"
+        },
+        {
+            "id": 7,
+            "name": "Paramaribo District",
+            "capital": "Paramaribo"
+        },
+        {
+            "id": 8,
+            "name": "Saramacca District",
+            "capital": "Groningen"
+        },
+        {
+            "id": 9,
+            "name": "Sipaliwini District",
+            "capital": "none"
+        },
+        {
+            "id": 10,
+            "name": "Wanica District",
+            "capital": "Lelydorp"
+        }
+    ]
+}

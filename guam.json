@@ -1,0 +1,15 @@
+{
+    "id": "GUM",
+    "name": {
+        "eng": "Guam",
+        "spa": "Guam"
+    },
+    "prefix": "+1-671",
+    "languages": [
+        "English",
+        "Chamorro"
+    ],
+    "numberProvinces": 0,
+    "capital": "Hagåtña",
+    "provinces": []
+}

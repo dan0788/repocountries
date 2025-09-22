@@ -1,0 +1,145 @@
+{
+    "id": "BRA",
+    "name": {
+        "eng": "Brazil",
+        "spa": "Brasil"
+    },
+    "prefix": "+55",
+    "languages": [
+        "Portuguese"
+    ],
+    "numberProvinces": 26,
+    "capital": "Brasília",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Acre",
+            "capital": "Rio Branco"
+        },
+        {
+            "id": 2,
+            "name": "Alagoas",
+            "capital": "Maceió"
+        },
+        {
+            "id": 3,
+            "name": "Amapá",
+            "capital": "Macapá"
+        },
+        {
+            "id": 4,
+            "name": "Amazonas",
+            "capital": "Manaus"
+        },
+        {
+            "id": 5,
+            "name": "Bahia",
+            "capital": "Salvador"
+        },
+        {
+            "id": 6,
+            "name": "Ceará",
+            "capital": "Fortaleza"
+        },
+        {
+            "id": 7,
+            "name": "Espírito Santo",
+            "capital": "Vitória"
+        },
+        {
+            "id": 8,
+            "name": "Goiás",
+            "capital": "Goiânia"
+        },
+        {
+            "id": 9,
+            "name": "Maranhão",
+            "capital": "São Luís"
+        },
+        {
+            "id": 10,
+            "name": "Mato Grosso",
+            "capital": "Cuiabá"
+        },
+        {
+            "id": 11,
+            "name": "Mato Grosso do Sul",
+            "capital": "Campo Grande"
+        },
+        {
+            "id": 12,
+            "name": "Minas Gerais",
+            "capital": "Belo Horizonte"
+        },
+        {
+            "id": 13,
+            "name": "Pará",
+            "capital": "Belém"
+        },
+        {
+            "id": 14,
+            "name": "Paraíba",
+            "capital": "João Pessoa"
+        },
+        {
+            "id": 15,
+            "name": "Paraná",
+            "capital": "Curitiba"
+        },
+        {
+            "id": 16,
+            "name": "Pernambuco",
+            "capital": "Recife"
+        },
+        {
+            "id": 17,
+            "name": "Piauí",
+            "capital": "Teresina"
+        },
+        {
+            "id": 18,
+            "name": "Rio de Janeiro",
+            "capital": "Rio de Janeiro"
+        },
+        {
+            "id": 19,
+            "name": "Rio Grande do Norte",
+            "capital": "Natal"
+        },
+        {
+            "id": 20,
+            "name": "Rio Grande do Sul",
+            "capital": "Porto Alegre"
+        },
+        {
+            "id": 21,
+            "name": "Rondônia",
+            "capital": "Porto Velho"
+        },
+        {
+            "id": 22,
+            "name": "Roraima",
+            "capital": "Boa Vista"
+        },
+        {
+            "id": 23,
+            "name": "Santa Catarina",
+            "capital": "Florianópolis"
+        },
+        {
+            "id": 24,
+            "name": "São Paulo",
+            "capital": "São Paulo"
+        },
+        {
+            "id": 25,
+            "name": "Sergipe",
+            "capital": "Aracaju"
+        },
+        {
+            "id": 26,
+            "name": "Tocantins",
+            "capital": "Palmas"
+        }
+    ]
+}

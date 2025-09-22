@@ -1,0 +1,95 @@
+{
+    "id": "PSE",
+    "name": {
+        "eng": "Palestine, State of",
+        "spa": "Estado de Palestina"
+    },
+    "prefix": "+970",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 16,
+    "capital": "Ramallah (de facto)",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Gaza Strip",
+            "capital": "Gaza"
+        },
+        {
+            "id": 2,
+            "name": "Jenin Governorate",
+            "capital": "Jenin"
+        },
+        {
+            "id": 3,
+            "name": "Tubas Governorate",
+            "capital": "Tubas"
+        },
+        {
+            "id": 4,
+            "name": "Tulkarm Governorate",
+            "capital": "Tulkarm"
+        },
+        {
+            "id": 5,
+            "name": "Nablus Governorate",
+            "capital": "Nablus"
+        },
+        {
+            "id": 6,
+            "name": "Qalqilya Governorate",
+            "capital": "Qalqilya"
+        },
+        {
+            "id": 7,
+            "name": "Salfit Governorate",
+            "capital": "Salfit"
+        },
+        {
+            "id": 8,
+            "name": "Ramallah and Al-Bireh Governorate",
+            "capital": "Ramallah"
+        },
+        {
+            "id": 9,
+            "name": "Jericho Governorate",
+            "capital": "Jericho"
+        },
+        {
+            "id": 10,
+            "name": "Jerusalem Governorate",
+            "capital": "East Jerusalem"
+        },
+        {
+            "id": 11,
+            "name": "Bethlehem Governorate",
+            "capital": "Bethlehem"
+        },
+        {
+            "id": 12,
+            "name": "Hebron Governorate",
+            "capital": "Hebron"
+        },
+        {
+            "id": 13,
+            "name": "North Gaza Governorate",
+            "capital": "Jabalia"
+        },
+        {
+            "id": 14,
+            "name": "Gaza Governorate",
+            "capital": "Gaza City"
+        },
+        {
+            "id": 15,
+            "name": "Deir al-Balah Governorate",
+            "capital": "Deir al-Balah"
+        },
+        {
+            "id": 16,
+            "name": "Khan Yunis Governorate",
+            "capital": "Khan Yunis"
+        }
+    ]
+}

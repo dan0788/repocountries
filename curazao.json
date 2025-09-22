@@ -1,0 +1,16 @@
+{
+    "id": "CUW",
+    "name": {
+        "eng": "Curaçao",
+        "spa": "Curazao"
+    },
+    "prefix": "+599",
+    "languages": [
+        "Dutch",
+        "Papiamento",
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Willemstad",
+    "provinces": []
+}

@@ -1,0 +1,65 @@
+{
+    "id": "ARM",
+    "name": {
+        "eng": "Armenia",
+        "spa": "Armenia"
+    },
+    "prefix": "+374",
+    "languages": [
+        "Armenian"
+    ],
+    "numberProvinces": 10,
+    "capital": "Yerevan",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Aragatsotn",
+            "capital": "Ashtarak"
+        },
+        {
+            "id": 2,
+            "name": "Ararat",
+            "capital": "Artashat"
+        },
+        {
+            "id": 3,
+            "name": "Armavir",
+            "capital": "Armavir"
+        },
+        {
+            "id": 4,
+            "name": "Gegharkunik",
+            "capital": "Gavar"
+        },
+        {
+            "id": 5,
+            "name": "Kotayk",
+            "capital": "Hrazdan"
+        },
+        {
+            "id": 6,
+            "name": "Lori",
+            "capital": "Vanadzor"
+        },
+        {
+            "id": 7,
+            "name": "Shirak",
+            "capital": "Gyumri"
+        },
+        {
+            "id": 8,
+            "name": "Syunik",
+            "capital": "Kapan"
+        },
+        {
+            "id": 9,
+            "name": "Tavush",
+            "capital": "Ijevan"
+        },
+        {
+            "id": 10,
+            "name": "Vayots Dzor",
+            "capital": "Yeghegnadzor"
+        }
+    ]
+}

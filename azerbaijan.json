@@ -1,0 +1,345 @@
+{
+    "id": "AZE",
+    "name": {
+        "eng": "Azerbaijan",
+        "spa": "Azerbaiyán"
+    },
+    "prefix": "+994",
+    "languages": [
+        "Azerbaijani"
+    ],
+    "numberProvinces": 66,
+    "capital": "Baku",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Absheron",
+            "capital": "Khirdalan"
+        },
+        {
+            "id": 2,
+            "name": "Agdam",
+            "capital": "Agdam"
+        },
+        {
+            "id": 3,
+            "name": "Agdash",
+            "capital": "Agdash"
+        },
+        {
+            "id": 4,
+            "name": "Agjabadi",
+            "capital": "Agjabadi"
+        },
+        {
+            "id": 5,
+            "name": "Agstafa",
+            "capital": "Agstafa"
+        },
+        {
+            "id": 6,
+            "name": "Agsu",
+            "capital": "Agsu"
+        },
+        {
+            "id": 7,
+            "name": "Astara",
+            "capital": "Astara"
+        },
+        {
+            "id": 8,
+            "name": "Babek",
+            "capital": "Babek"
+        },
+        {
+            "id": 9,
+            "name": "Baku",
+            "capital": "Baku"
+        },
+        {
+            "id": 10,
+            "name": "Balakan",
+            "capital": "Balakan"
+        },
+        {
+            "id": 11,
+            "name": "Barda",
+            "capital": "Barda"
+        },
+        {
+            "id": 12,
+            "name": "Beylagan",
+            "capital": "Beylagan"
+        },
+        {
+            "id": 13,
+            "name": "Bilasuvar",
+            "capital": "Bilasuvar"
+        },
+        {
+            "id": 14,
+            "name": "Dashkasan",
+            "capital": "Dashkasan"
+        },
+        {
+            "id": 15,
+            "name": "Fizuli",
+            "capital": "Fizuli"
+        },
+        {
+            "id": 16,
+            "name": "Gadabay",
+            "capital": "Gadabay"
+        },
+        {
+            "id": 17,
+            "name": "Ganja",
+            "capital": "Ganja"
+        },
+        {
+            "id": 18,
+            "name": "Goranboy",
+            "capital": "Goranboy"
+        },
+        {
+            "id": 19,
+            "name": "Goychay",
+            "capital": "Goychay"
+        },
+        {
+            "id": 20,
+            "name": "Goygol",
+            "capital": "Goygol"
+        },
+        {
+            "id": 21,
+            "name": "Hajigabul",
+            "capital": "Hajigabul"
+        },
+        {
+            "id": 22,
+            "name": "Imishli",
+            "capital": "Imishli"
+        },
+        {
+            "id": 23,
+            "name": "Ismailli",
+            "capital": "Ismailli"
+        },
+        {
+            "id": 24,
+            "name": "Kalbajar",
+            "capital": "Kalbajar"
+        },
+        {
+            "id": 25,
+            "name": "Kurdamir",
+            "capital": "Kurdamir"
+        },
+        {
+            "id": 26,
+            "name": "Lachin",
+            "capital": "Lachin"
+        },
+        {
+            "id": 27,
+            "name": "Lankaran",
+            "capital": "Lankaran"
+        },
+        {
+            "id": 28,
+            "name": "Lankaran City",
+            "capital": "Lankaran"
+        },
+        {
+            "id": 29,
+            "name": "Lerik",
+            "capital": "Lerik"
+        },
+        {
+            "id": 30,
+            "name": "Masally",
+            "capital": "Masally"
+        },
+        {
+            "id": 31,
+            "name": "Mingachevir",
+            "capital": "Mingachevir"
+        },
+        {
+            "id": 32,
+            "name": "Nakhchivan Autonomous Republic",
+            "capital": "Nakhchivan"
+        },
+        {
+            "id": 33,
+            "name": "Naftalan",
+            "capital": "Naftalan"
+        },
+        {
+            "id": 34,
+            "name": "Neftchala",
+            "capital": "Neftchala"
+        },
+        {
+            "id": 35,
+            "name": "Oghuz",
+            "capital": "Oghuz"
+        },
+        {
+            "id": 36,
+            "name": "Qabala",
+            "capital": "Qabala"
+        },
+        {
+            "id": 37,
+            "name": "Qakh",
+            "capital": "Qakh"
+        },
+        {
+            "id": 38,
+            "name": "Qazakh",
+            "capital": "Qazakh"
+        },
+        {
+            "id": 39,
+            "name": "Quba",
+            "capital": "Quba"
+        },
+        {
+            "id": 40,
+            "name": "Qubadli",
+            "capital": "Qubadli"
+        },
+        {
+            "id": 41,
+            "name": "Qusar",
+            "capital": "Qusar"
+        },
+        {
+            "id": 42,
+            "name": "Saatli",
+            "capital": "Saatli"
+        },
+        {
+            "id": 43,
+            "name": "Sabirabad",
+            "capital": "Sabirabad"
+        },
+        {
+            "id": 44,
+            "name": "Shaki",
+            "capital": "Shaki"
+        },
+        {
+            "id": 45,
+            "name": "Shaki City",
+            "capital": "Shaki"
+        },
+        {
+            "id": 46,
+            "name": "Salyan",
+            "capital": "Salyan"
+        },
+        {
+            "id": 47,
+            "name": "Samukh",
+            "capital": "Samukh"
+        },
+        {
+            "id": 48,
+            "name": "Siyazan",
+            "capital": "Siyazan"
+        },
+        {
+            "id": 49,
+            "name": "Sumqayit",
+            "capital": "Sumqayit"
+        },
+        {
+            "id": 50,
+            "name": "Shusha",
+            "capital": "Shusha"
+        },
+        {
+            "id": 51,
+            "name": "Tartar",
+            "capital": "Tartar"
+        },
+        {
+            "id": 52,
+            "name": "Tovuz",
+            "capital": "Tovuz"
+        },
+        {
+            "id": 53,
+            "name": "Ujar",
+            "capital": "Ujar"
+        },
+        {
+            "id": 54,
+            "name": "Khachmaz",
+            "capital": "Khachmaz"
+        },
+        {
+            "id": 55,
+            "name": "Khankendi",
+            "capital": "Khankendi"
+        },
+        {
+            "id": 56,
+            "name": "Khojavend",
+            "capital": "Khojavend"
+        },
+        {
+            "id": 57,
+            "name": "Khizi",
+            "capital": "Khizi"
+        },
+        {
+            "id": 58,
+            "name": "Khirdalan",
+            "capital": "Khirdalan"
+        },
+        {
+            "id": 59,
+            "name": "Gobustan",
+            "capital": "Gobustan"
+        },
+        {
+            "id": 60,
+            "name": "Shamkir",
+            "capital": "Shamkir"
+        },
+        {
+            "id": 61,
+            "name": "Shusha",
+            "capital": "Shusha"
+        },
+        {
+            "id": 62,
+            "name": "Tartar",
+            "capital": "Tartar"
+        },
+        {
+            "id": 63,
+            "name": "Yevlakh",
+            "capital": "Yevlakh"
+        },
+        {
+            "id": 64,
+            "name": "Yevlakh City",
+            "capital": "Yevlakh"
+        },
+        {
+            "id": 65,
+            "name": "Zangilan",
+            "capital": "Zangilan"
+        },
+        {
+            "id": 66,
+            "name": "Zaqatala",
+            "capital": "Zaqatala"
+        }
+    ]
+}

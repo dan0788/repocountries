@@ -1,0 +1,75 @@
+{
+    "id": "SVN",
+    "name": {
+        "eng": "Slovenia",
+        "spa": "Eslovenia"
+    },
+    "prefix": "+386",
+    "languages": [
+        "Slovene"
+    ],
+    "numberProvinces": 12,
+    "capital": "Liubliana",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central Slovenia",
+            "capital": "Ljubljana"
+        },
+        {
+            "id": 2,
+            "name": "Savinja",
+            "capital": "Celje"
+        },
+        {
+            "id": 3,
+            "name": "Upper Carniola",
+            "capital": "Kranj"
+        },
+        {
+            "id": 4,
+            "name": "Drava",
+            "capital": "Maribor"
+        },
+        {
+            "id": 5,
+            "name": "Carinthia",
+            "capital": "Slovenj Gradec"
+        },
+        {
+            "id": 6,
+            "name": "Gorizia",
+            "capital": "Nova Gorica"
+        },
+        {
+            "id": 7,
+            "name": "Littoral-Inner Carniola",
+            "capital": "Postojna"
+        },
+        {
+            "id": 8,
+            "name": "Mura",
+            "capital": "Murska Sobota"
+        },
+        {
+            "id": 9,
+            "name": "Lower Sava",
+            "capital": "Krško"
+        },
+        {
+            "id": 10,
+            "name": "Southeast Slovenia",
+            "capital": "Novo Mesto"
+        },
+        {
+            "id": 11,
+            "name": "Coastal-Karst",
+            "capital": "Koper"
+        },
+        {
+            "id": 12,
+            "name": "Zasavje",
+            "capital": "Trbovlje"
+        }
+    ]
+}

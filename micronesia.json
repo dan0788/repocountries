@@ -1,0 +1,35 @@
+{
+    "id": "FSM",
+    "name": {
+        "eng": "Micronesia",
+        "spa": "Micronesia"
+    },
+    "prefix": "+691",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 4,
+    "capital": "Palikir",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Chuuk State",
+            "capital": "Weno"
+        },
+        {
+            "id": 2,
+            "name": "Kosrae State",
+            "capital": "Tofol"
+        },
+        {
+            "id": 3,
+            "name": "Pohnpei State",
+            "capital": "Kolonia"
+        },
+        {
+            "id": 4,
+            "name": "Yap State",
+            "capital": "Colonia"
+        }
+    ]
+}

@@ -1,0 +1,70 @@
+{
+    "id": "LIE",
+    "name": {
+        "eng": "Liechtenstein",
+        "spa": "Liechtenstein"
+    },
+    "prefix": "+423",
+    "languages": [
+        "German"
+    ],
+    "numberProvinces": 11,
+    "capital": "Vaduz",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Balzers",
+            "capital": "Balzers"
+        },
+        {
+            "id": 2,
+            "name": "Eschen",
+            "capital": "Eschen"
+        },
+        {
+            "id": 3,
+            "name": "Gamprin",
+            "capital": "Gamprin"
+        },
+        {
+            "id": 4,
+            "name": "Mauren",
+            "capital": "Mauren"
+        },
+        {
+            "id": 5,
+            "name": "Planken",
+            "capital": "Planken"
+        },
+        {
+            "id": 6,
+            "name": "Ruggell",
+            "capital": "Ruggell"
+        },
+        {
+            "id": 7,
+            "name": "Schaan",
+            "capital": "Schaan"
+        },
+        {
+            "id": 8,
+            "name": "Schellenberg",
+            "capital": "Schellenberg"
+        },
+        {
+            "id": 9,
+            "name": "Triesen",
+            "capital": "Triesen"
+        },
+        {
+            "id": 10,
+            "name": "Triesenberg",
+            "capital": "Triesenberg"
+        },
+        {
+            "id": 11,
+            "name": "Vaduz",
+            "capital": "Vaduz"
+        }
+    ]
+}

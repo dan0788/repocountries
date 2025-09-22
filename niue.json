@@ -1,0 +1,15 @@
+{
+    "id": "NIU",
+    "name": {
+        "eng": "Niue",
+        "spa": "Niue"
+    },
+    "prefix": "+683",
+    "languages": [
+        "Niuean",
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Alofi",
+    "provinces": []
+}

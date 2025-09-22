@@ -1,0 +1,76 @@
+{
+    "id": "MAR",
+    "name": {
+        "eng": "Morocco",
+        "spa": "Marruecos"
+    },
+    "prefix": "+212",
+    "languages": [
+        "Arabic",
+        "Berber"
+    ],
+    "numberProvinces": 12,
+    "capital": "Rabat",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Tanger-Tetouan-Al Hoceima",
+            "capital": "Tanger"
+        },
+        {
+            "id": 2,
+            "name": "Oriental",
+            "capital": "Oujda"
+        },
+        {
+            "id": 3,
+            "name": "Fès-Meknès",
+            "capital": "Fès"
+        },
+        {
+            "id": 4,
+            "name": "Rabat-Salé-Kénitra",
+            "capital": "Rabat"
+        },
+        {
+            "id": 5,
+            "name": "Béni Mellal-Khénifra",
+            "capital": "Béni Mellal"
+        },
+        {
+            "id": 6,
+            "name": "Casablanca-Settat",
+            "capital": "Casablanca"
+        },
+        {
+            "id": 7,
+            "name": "Marrakech-Safi",
+            "capital": "Marrakech"
+        },
+        {
+            "id": 8,
+            "name": "Drâa-Tafilalet",
+            "capital": "Errachidia"
+        },
+        {
+            "id": 9,
+            "name": "Souss-Massa",
+            "capital": "Agadir"
+        },
+        {
+            "id": 10,
+            "name": "Guelmim-Oued Noun",
+            "capital": "Guelmim"
+        },
+        {
+            "id": 11,
+            "name": "Laâyoune-Sakia El Hamra",
+            "capital": "Laâyoune"
+        },
+        {
+            "id": 12,
+            "name": "Dakhla-Oued Ed-Dahab",
+            "capital": "Dakhla"
+        }
+    ]
+}

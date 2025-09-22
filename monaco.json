@@ -1,0 +1,14 @@
+{
+    "id": "MCO",
+    "name": {
+        "eng": "Monaco",
+        "spa": "Mónaco"
+    },
+    "prefix": "+377",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 0,
+    "capital": "Monaco",
+    "provinces": []
+}

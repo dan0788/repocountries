@@ -1,0 +1,46 @@
+{
+    "id": "BLR",
+    "name": {
+        "eng": "Belarus",
+        "spa": "Bielorrusia"
+    },
+    "prefix": "+375",
+    "languages": [
+        "Belarusian",
+        "Russian"
+    ],
+    "numberProvinces": 6,
+    "capital": "Minsk",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Brest Region",
+            "capital": "Brest"
+        },
+        {
+            "id": 2,
+            "name": "Gomel Region",
+            "capital": "Gomel"
+        },
+        {
+            "id": 3,
+            "name": "Grodno Region",
+            "capital": "Grodno"
+        },
+        {
+            "id": 4,
+            "name": "Mogilev Region",
+            "capital": "Mogilev"
+        },
+        {
+            "id": 5,
+            "name": "Minsk Region",
+            "capital": "Minsk"
+        },
+        {
+            "id": 6,
+            "name": "Vitebsk Region",
+            "capital": "Vitebsk"
+        }
+    ]
+}

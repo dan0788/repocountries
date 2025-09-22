@@ -1,0 +1,96 @@
+{
+    "id": "NZL",
+    "name": {
+        "eng": "New Zealand",
+        "spa": "Nueva Zelanda"
+    },
+    "prefix": "+64",
+    "languages": [
+        "English",
+        "Maori"
+    ],
+    "numberProvinces": 16,
+    "capital": "Wellington",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Auckland Region",
+            "capital": "Auckland"
+        },
+        {
+            "id": 2,
+            "name": "Bay of Plenty Region",
+            "capital": "Tauranga"
+        },
+        {
+            "id": 3,
+            "name": "Canterbury Region",
+            "capital": "Christchurch"
+        },
+        {
+            "id": 4,
+            "name": "Gisborne Region",
+            "capital": "Gisborne"
+        },
+        {
+            "id": 5,
+            "name": "Hawke's Bay Region",
+            "capital": "Napier"
+        },
+        {
+            "id": 6,
+            "name": "Manawatu-Wanganui Region",
+            "capital": "Palmerston North"
+        },
+        {
+            "id": 7,
+            "name": "Marlborough Region",
+            "capital": "Blenheim"
+        },
+        {
+            "id": 8,
+            "name": "Nelson Region",
+            "capital": "Nelson"
+        },
+        {
+            "id": 9,
+            "name": "Northland Region",
+            "capital": "Whangārei"
+        },
+        {
+            "id": 10,
+            "name": "Otago Region",
+            "capital": "Dunedin"
+        },
+        {
+            "id": 11,
+            "name": "Southland Region",
+            "capital": "Invercargill"
+        },
+        {
+            "id": 12,
+            "name": "Taranaki Region",
+            "capital": "New Plymouth"
+        },
+        {
+            "id": 13,
+            "name": "Tasman Region",
+            "capital": "Richmond"
+        },
+        {
+            "id": 14,
+            "name": "Waikato Region",
+            "capital": "Hamilton"
+        },
+        {
+            "id": 15,
+            "name": "Wellington Region",
+            "capital": "Wellington"
+        },
+        {
+            "id": 16,
+            "name": "West Coast Region",
+            "capital": "Greymouth"
+        }
+    ]
+}

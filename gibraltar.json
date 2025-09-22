@@ -1,0 +1,14 @@
+{
+    "id": "GIB",
+    "name": {
+        "eng": "Gibraltar",
+        "spa": "Gibraltar"
+    },
+    "prefix": "+350",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "Gibraltar",
+    "provinces": []
+}

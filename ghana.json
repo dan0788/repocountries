@@ -1,0 +1,95 @@
+{
+    "id": "GHA",
+    "name": {
+        "eng": "Ghana",
+        "spa": "Ghana"
+    },
+    "prefix": "+233",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 16,
+    "capital": "Accra",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ahafo Region",
+            "capital": "Goaso"
+        },
+        {
+            "id": 2,
+            "name": "Ashanti Region",
+            "capital": "Kumasi"
+        },
+        {
+            "id": 3,
+            "name": "Bono Region",
+            "capital": "Sunyani"
+        },
+        {
+            "id": 4,
+            "name": "Bono East Region",
+            "capital": "Techiman"
+        },
+        {
+            "id": 5,
+            "name": "Central Region",
+            "capital": "Cape Coast"
+        },
+        {
+            "id": 6,
+            "name": "Eastern Region",
+            "capital": "Koforidua"
+        },
+        {
+            "id": 7,
+            "name": "Greater Accra Region",
+            "capital": "Accra"
+        },
+        {
+            "id": 8,
+            "name": "North East Region",
+            "capital": "Nalerigu"
+        },
+        {
+            "id": 9,
+            "name": "Northern Region",
+            "capital": "Tamale"
+        },
+        {
+            "id": 10,
+            "name": "Oti Region",
+            "capital": "Dambai"
+        },
+        {
+            "id": 11,
+            "name": "Savannah Region",
+            "capital": "Damongo"
+        },
+        {
+            "id": 12,
+            "name": "Upper East Region",
+            "capital": "Bolgatanga"
+        },
+        {
+            "id": 13,
+            "name": "Upper West Region",
+            "capital": "Wa"
+        },
+        {
+            "id": 14,
+            "name": "Volta Region",
+            "capital": "Ho"
+        },
+        {
+            "id": 15,
+            "name": "Western Region",
+            "capital": "Sekondi-Takoradi"
+        },
+        {
+            "id": 16,
+            "name": "Western North Region",
+            "capital": "Sefwi Wiawso"
+        }
+    ]
+}

@@ -1,0 +1,420 @@
+{
+    "id": "TUR",
+    "name": {
+        "eng": "Turkey",
+        "spa": "Turquía"
+    },
+    "prefix": "+90",
+    "languages": [
+        "Turkish"
+    ],
+    "numberProvinces": 81,
+    "capital": "Ankara",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Adana",
+            "capital": "Adana"
+        },
+        {
+            "id": 2,
+            "name": "Adıyaman",
+            "capital": "Adıyaman"
+        },
+        {
+            "id": 3,
+            "name": "Afyonkarahisar",
+            "capital": "Afyonkarahisar"
+        },
+        {
+            "id": 4,
+            "name": "Ağrı",
+            "capital": "Ağrı"
+        },
+        {
+            "id": 5,
+            "name": "Amasya",
+            "capital": "Amasya"
+        },
+        {
+            "id": 6,
+            "name": "Ankara",
+            "capital": "Ankara"
+        },
+        {
+            "id": 7,
+            "name": "Antalya",
+            "capital": "Antalya"
+        },
+        {
+            "id": 8,
+            "name": "Artvin",
+            "capital": "Artvin"
+        },
+        {
+            "id": 9,
+            "name": "Aydın",
+            "capital": "Aydın"
+        },
+        {
+            "id": 10,
+            "name": "Balıkesir",
+            "capital": "Balıkesir"
+        },
+        {
+            "id": 11,
+            "name": "Bilecik",
+            "capital": "Bilecik"
+        },
+        {
+            "id": 12,
+            "name": "Bingöl",
+            "capital": "Bingöl"
+        },
+        {
+            "id": 13,
+            "name": "Bitlis",
+            "capital": "Bitlis"
+        },
+        {
+            "id": 14,
+            "name": "Bolu",
+            "capital": "Bolu"
+        },
+        {
+            "id": 15,
+            "name": "Burdur",
+            "capital": "Burdur"
+        },
+        {
+            "id": 16,
+            "name": "Bursa",
+            "capital": "Bursa"
+        },
+        {
+            "id": 17,
+            "name": "Çanakkale",
+            "capital": "Çanakkale"
+        },
+        {
+            "id": 18,
+            "name": "Çankırı",
+            "capital": "Çankırı"
+        },
+        {
+            "id": 19,
+            "name": "Çorum",
+            "capital": "Çorum"
+        },
+        {
+            "id": 20,
+            "name": "Denizli",
+            "capital": "Denizli"
+        },
+        {
+            "id": 21,
+            "name": "Diyarbakır",
+            "capital": "Diyarbakır"
+        },
+        {
+            "id": 22,
+            "name": "Edirne",
+            "capital": "Edirne"
+        },
+        {
+            "id": 23,
+            "name": "Elazığ",
+            "capital": "Elazığ"
+        },
+        {
+            "id": 24,
+            "name": "Erzincan",
+            "capital": "Erzincan"
+        },
+        {
+            "id": 25,
+            "name": "Erzurum",
+            "capital": "Erzurum"
+        },
+        {
+            "id": 26,
+            "name": "Eskişehir",
+            "capital": "Eskişehir"
+        },
+        {
+            "id": 27,
+            "name": "Gaziantep",
+            "capital": "Gaziantep"
+        },
+        {
+            "id": 28,
+            "name": "Giresun",
+            "capital": "Giresun"
+        },
+        {
+            "id": 29,
+            "name": "Gümüşhane",
+            "capital": "Gümüşhane"
+        },
+        {
+            "id": 30,
+            "name": "Hakkari",
+            "capital": "Hakkari"
+        },
+        {
+            "id": 31,
+            "name": "Hatay",
+            "capital": "Hatay"
+        },
+        {
+            "id": 32,
+            "name": "Isparta",
+            "capital": "Isparta"
+        },
+        {
+            "id": 33,
+            "name": "Mersin",
+            "capital": "Mersin"
+        },
+        {
+            "id": 34,
+            "name": "İstanbul",
+            "capital": "İstanbul"
+        },
+        {
+            "id": 35,
+            "name": "İzmir",
+            "capital": "İzmir"
+        },
+        {
+            "id": 36,
+            "name": "Kars",
+            "capital": "Kars"
+        },
+        {
+            "id": 37,
+            "name": "Kastamonu",
+            "capital": "Kastamonu"
+        },
+        {
+            "id": 38,
+            "name": "Kayseri",
+            "capital": "Kayseri"
+        },
+        {
+            "id": 39,
+            "name": "Kırklareli",
+            "capital": "Kırklareli"
+        },
+        {
+            "id": 40,
+            "name": "Kırşehir",
+            "capital": "Kırşehir"
+        },
+        {
+            "id": 41,
+            "name": "Kocaeli",
+            "capital": "İzmit"
+        },
+        {
+            "id": 42,
+            "name": "Konya",
+            "capital": "Konya"
+        },
+        {
+            "id": 43,
+            "name": "Kütahya",
+            "capital": "Kütahya"
+        },
+        {
+            "id": 44,
+            "name": "Malatya",
+            "capital": "Malatya"
+        },
+        {
+            "id": 45,
+            "name": "Manisa",
+            "capital": "Manisa"
+        },
+        {
+            "id": 46,
+            "name": "Kahramanmaraş",
+            "capital": "Kahramanmaraş"
+        },
+        {
+            "id": 47,
+            "name": "Mardin",
+            "capital": "Mardin"
+        },
+        {
+            "id": 48,
+            "name": "Muğla",
+            "capital": "Muğla"
+        },
+        {
+            "id": 49,
+            "name": "Muş",
+            "capital": "Muş"
+        },
+        {
+            "id": 50,
+            "name": "Nevşehir",
+            "capital": "Nevşehir"
+        },
+        {
+            "id": 51,
+            "name": "Niğde",
+            "capital": "Niğde"
+        },
+        {
+            "id": 52,
+            "name": "Ordu",
+            "capital": "Ordu"
+        },
+        {
+            "id": 53,
+            "name": "Rize",
+            "capital": "Rize"
+        },
+        {
+            "id": 54,
+            "name": "Sakarya",
+            "capital": "Adapazarı"
+        },
+        {
+            "id": 55,
+            "name": "Samsun",
+            "capital": "Samsun"
+        },
+        {
+            "id": 56,
+            "name": "Siirt",
+            "capital": "Siirt"
+        },
+        {
+            "id": 57,
+            "name": "Sinop",
+            "capital": "Sinop"
+        },
+        {
+            "id": 58,
+            "name": "Sivas",
+            "capital": "Sivas"
+        },
+        {
+            "id": 59,
+            "name": "Tekirdağ",
+            "capital": "Tekirdağ"
+        },
+        {
+            "id": 60,
+            "name": "Tokat",
+            "capital": "Tokat"
+        },
+        {
+            "id": 61,
+            "name": "Trabzon",
+            "capital": "Trabzon"
+        },
+        {
+            "id": 62,
+            "name": "Tunceli",
+            "capital": "Tunceli"
+        },
+        {
+            "id": 63,
+            "name": "Şanlıurfa",
+            "capital": "Şanlıurfa"
+        },
+        {
+            "id": 64,
+            "name": "Uşak",
+            "capital": "Uşak"
+        },
+        {
+            "id": 65,
+            "name": "Van",
+            "capital": "Van"
+        },
+        {
+            "id": 66,
+            "name": "Yozgat",
+            "capital": "Yozgat"
+        },
+        {
+            "id": 67,
+            "name": "Zonguldak",
+            "capital": "Zonguldak"
+        },
+        {
+            "id": 68,
+            "name": "Aksaray",
+            "capital": "Aksaray"
+        },
+        {
+            "id": 69,
+            "name": "Bayburt",
+            "capital": "Bayburt"
+        },
+        {
+            "id": 70,
+            "name": "Karaman",
+            "capital": "Karaman"
+        },
+        {
+            "id": 71,
+            "name": "Kırıkkale",
+            "capital": "Kırıkkale"
+        },
+        {
+            "id": 72,
+            "name": "Batman",
+            "capital": "Batman"
+        },
+        {
+            "id": 73,
+            "name": "Şırnak",
+            "capital": "Şırnak"
+        },
+        {
+            "id": 74,
+            "name": "Bartın",
+            "capital": "Bartın"
+        },
+        {
+            "id": 75,
+            "name": "Ardahan",
+            "capital": "Ardahan"
+        },
+        {
+            "id": 76,
+            "name": "Iğdır",
+            "capital": "Iğdır"
+        },
+        {
+            "id": 77,
+            "name": "Yalova",
+            "capital": "Yalova"
+        },
+        {
+            "id": 78,
+            "name": "Karabük",
+            "capital": "Karabük"
+        },
+        {
+            "id": 79,
+            "name": "Kilis",
+            "capital": "Kilis"
+        },
+        {
+            "id": 80,
+            "name": "Osmaniye",
+            "capital": "Osmaniye"
+        },
+        {
+            "id": 81,
+            "name": "Düzce",
+            "capital": "Düzce"
+        }
+    ]
+}

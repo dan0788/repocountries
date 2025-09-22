@@ -1,0 +1,80 @@
+{
+    "id": "GRC",
+    "name": {
+        "eng": "Greece",
+        "spa": "Grecia"
+    },
+    "prefix": "+30",
+    "languages": [
+        "Greek"
+    ],
+    "numberProvinces": 13,
+    "capital": "Athens",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Attica",
+            "capital": "Athens"
+        },
+        {
+            "id": 2,
+            "name": "Central Greece",
+            "capital": "Lamia"
+        },
+        {
+            "id": 3,
+            "name": "Central Macedonia",
+            "capital": "Thessaloniki"
+        },
+        {
+            "id": 4,
+            "name": "Crete",
+            "capital": "Heraklion"
+        },
+        {
+            "id": 5,
+            "name": "Eastern Macedonia and Thrace",
+            "capital": "Komotini"
+        },
+        {
+            "id": 6,
+            "name": "Epirus",
+            "capital": "Ioannina"
+        },
+        {
+            "id": 7,
+            "name": "Ionian Islands",
+            "capital": "Corfu"
+        },
+        {
+            "id": 8,
+            "name": "North Aegean",
+            "capital": "Mytilene"
+        },
+        {
+            "id": 9,
+            "name": "Peloponnese",
+            "capital": "Tripoli"
+        },
+        {
+            "id": 10,
+            "name": "South Aegean",
+            "capital": "Ermoupoli"
+        },
+        {
+            "id": 11,
+            "name": "Thessaly",
+            "capital": "Larissa"
+        },
+        {
+            "id": 12,
+            "name": "Western Greece",
+            "capital": "Patras"
+        },
+        {
+            "id": 13,
+            "name": "Western Macedonia",
+            "capital": "Kozani"
+        }
+    ]
+}

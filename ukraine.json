@@ -1,0 +1,150 @@
+{
+    "id": "UKR",
+    "name": {
+        "eng": "Ukraine",
+        "spa": "Ucrania"
+    },
+    "prefix": "+380",
+    "languages": [
+        "Ukrainian"
+    ],
+    "numberProvinces": 27,
+    "capital": "Kiev",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Cherkasy Oblast",
+            "capital": "Cherkasy"
+        },
+        {
+            "id": 2,
+            "name": "Chernihiv Oblast",
+            "capital": "Chernihiv"
+        },
+        {
+            "id": 3,
+            "name": "Chernivtsi Oblast",
+            "capital": "Chernivtsi"
+        },
+        {
+            "id": 4,
+            "name": "Dnipropetrovsk Oblast",
+            "capital": "Dnipropetrovsk"
+        },
+        {
+            "id": 5,
+            "name": "Donetsk Oblast",
+            "capital": "Donetsk"
+        },
+        {
+            "id": 6,
+            "name": "Ivano-Frankivsk Oblast",
+            "capital": "Ivano-Frankivsk"
+        },
+        {
+            "id": 7,
+            "name": "Kharkiv Oblast",
+            "capital": "Kharkiv"
+        },
+        {
+            "id": 8,
+            "name": "Kherson Oblast",
+            "capital": "Kherson"
+        },
+        {
+            "id": 9,
+            "name": "Khmelnytskyi Oblast",
+            "capital": "Khmelnytskyi"
+        },
+        {
+            "id": 10,
+            "name": "Kirovohrad Oblast",
+            "capital": "Kropyvnytskyi"
+        },
+        {
+            "id": 11,
+            "name": "Kyiv Oblast",
+            "capital": "Kyiv"
+        },
+        {
+            "id": 12,
+            "name": "Luhansk Oblast",
+            "capital": "Luhansk"
+        },
+        {
+            "id": 13,
+            "name": "Lviv Oblast",
+            "capital": "Lviv"
+        },
+        {
+            "id": 14,
+            "name": "Mykolaiv Oblast",
+            "capital": "Mykolaiv"
+        },
+        {
+            "id": 15,
+            "name": "Odessa Oblast",
+            "capital": "Odesa"
+        },
+        {
+            "id": 16,
+            "name": "Poltava Oblast",
+            "capital": "Poltava"
+        },
+        {
+            "id": 17,
+            "name": "Rivne Oblast",
+            "capital": "Rivne"
+        },
+        {
+            "id": 18,
+            "name": "Sumy Oblast",
+            "capital": "Sumy"
+        },
+        {
+            "id": 19,
+            "name": "Ternopil Oblast",
+            "capital": "Ternopil"
+        },
+        {
+            "id": 20,
+            "name": "Vinnytsia Oblast",
+            "capital": "Vinnytsia"
+        },
+        {
+            "id": 21,
+            "name": "Volyn Oblast",
+            "capital": "Lutsk"
+        },
+        {
+            "id": 22,
+            "name": "Zakarpattia Oblast",
+            "capital": "Uzhhorod"
+        },
+        {
+            "id": 23,
+            "name": "Zaporizhzhia Oblast",
+            "capital": "Zaporizhzhia"
+        },
+        {
+            "id": 24,
+            "name": "Zhytomyr Oblast",
+            "capital": "Zhytomyr"
+        },
+        {
+            "id": 25,
+            "name": "Autonomous Republic of Crimea",
+            "capital": "Simferopol"
+        },
+        {
+            "id": 26,
+            "name": "City of Kyiv",
+            "capital": "Kyiv"
+        },
+        {
+            "id": 27,
+            "name": "City of Sevastopol",
+            "capital": "Sevastopol"
+        }
+    ]
+}

@@ -1,0 +1,110 @@
+{
+    "id": "URY",
+    "name": {
+        "eng": "Uruguay",
+        "spa": "Uruguay"
+    },
+    "prefix": "+598",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 19,
+    "capital": "Montevideo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Artigas Department",
+            "capital": "Artigas"
+        },
+        {
+            "id": 2,
+            "name": "Canelones Department",
+            "capital": "Canelones"
+        },
+        {
+            "id": 3,
+            "name": "Cerro Largo Department",
+            "capital": "Melo"
+        },
+        {
+            "id": 4,
+            "name": "Colonia Department",
+            "capital": "Colonia del Sacramento"
+        },
+        {
+            "id": 5,
+            "name": "Durazno Department",
+            "capital": "Durazno"
+        },
+        {
+            "id": 6,
+            "name": "Flores Department",
+            "capital": "Trinidad"
+        },
+        {
+            "id": 7,
+            "name": "Florida Department",
+            "capital": "Florida"
+        },
+        {
+            "id": 8,
+            "name": "Lavalleja Department",
+            "capital": "Minas"
+        },
+        {
+            "id": 9,
+            "name": "Maldonado Department",
+            "capital": "Maldonado"
+        },
+        {
+            "id": 10,
+            "name": "Montevideo Department",
+            "capital": "Montevideo"
+        },
+        {
+            "id": 11,
+            "name": "Paysandú Department",
+            "capital": "Paysandú"
+        },
+        {
+            "id": 12,
+            "name": "Río Negro Department",
+            "capital": "Fray Bentos"
+        },
+        {
+            "id": 13,
+            "name": "Rivera Department",
+            "capital": "Rivera"
+        },
+        {
+            "id": 14,
+            "name": "Rocha Department",
+            "capital": "Rocha"
+        },
+        {
+            "id": 15,
+            "name": "Salto Department",
+            "capital": "Salto"
+        },
+        {
+            "id": 16,
+            "name": "San José Department",
+            "capital": "San José de Mayo"
+        },
+        {
+            "id": 17,
+            "name": "Soriano Department",
+            "capital": "Mercedes"
+        },
+        {
+            "id": 18,
+            "name": "Tacuarembó Department",
+            "capital": "Tacuarembó"
+        },
+        {
+            "id": 19,
+            "name": "Treinta y Tres Department",
+            "capital": "Treinta y Tres"
+        }
+    ]
+}

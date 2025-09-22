@@ -1,0 +1,75 @@
+{
+    "id": "NLD",
+    "name": {
+        "eng": "Netherlands",
+        "spa": "Países Bajos"
+    },
+    "prefix": "+31",
+    "languages": [
+        "Dutch"
+    ],
+    "numberProvinces": 12,
+    "capital": "Amsterdam",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Drenthe",
+            "capital": "Assen"
+        },
+        {
+            "id": 2,
+            "name": "Flevoland",
+            "capital": "Lelystad"
+        },
+        {
+            "id": 3,
+            "name": "Friesland",
+            "capital": "Leeuwarden"
+        },
+        {
+            "id": 4,
+            "name": "Gelderland",
+            "capital": "Arnhem"
+        },
+        {
+            "id": 5,
+            "name": "Groningen",
+            "capital": "Groningen"
+        },
+        {
+            "id": 6,
+            "name": "Limburg",
+            "capital": "Maastricht"
+        },
+        {
+            "id": 7,
+            "name": "North Brabant",
+            "capital": "Den Bosch"
+        },
+        {
+            "id": 8,
+            "name": "North Holland",
+            "capital": "Haarlem"
+        },
+        {
+            "id": 9,
+            "name": "Overijssel",
+            "capital": "Zwolle"
+        },
+        {
+            "id": 10,
+            "name": "South Holland",
+            "capital": "The Hague"
+        },
+        {
+            "id": 11,
+            "name": "Utrecht",
+            "capital": "Utrecht"
+        },
+        {
+            "id": 12,
+            "name": "Zeeland",
+            "capital": "Middelburg"
+        }
+    ]
+}

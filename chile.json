@@ -1,0 +1,95 @@
+{
+    "id": "CHL",
+    "name": {
+        "eng": "Chile",
+        "spa": "Chile"
+    },
+    "prefix": "+56",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 16,
+    "capital": "Santiago",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Arica y Parinacota",
+            "capital": "Arica"
+        },
+        {
+            "id": 2,
+            "name": "Tarapacá",
+            "capital": "Iquique"
+        },
+        {
+            "id": 3,
+            "name": "Antofagasta",
+            "capital": "Antofagasta"
+        },
+        {
+            "id": 4,
+            "name": "Atacama",
+            "capital": "Copiapó"
+        },
+        {
+            "id": 5,
+            "name": "Coquimbo",
+            "capital": "La Serena"
+        },
+        {
+            "id": 6,
+            "name": "Valparaíso",
+            "capital": "Valparaíso"
+        },
+        {
+            "id": 7,
+            "name": "Región Metropolitana de Santiago",
+            "capital": "Santiago"
+        },
+        {
+            "id": 8,
+            "name": "O'Higgins",
+            "capital": "Rancagua"
+        },
+        {
+            "id": 9,
+            "name": "Maule",
+            "capital": "Talca"
+        },
+        {
+            "id": 10,
+            "name": "Ñuble",
+            "capital": "Chillán"
+        },
+        {
+            "id": 11,
+            "name": "Biobío",
+            "capital": "Concepción"
+        },
+        {
+            "id": 12,
+            "name": "Araucanía",
+            "capital": "Temuco"
+        },
+        {
+            "id": 13,
+            "name": "Los Ríos",
+            "capital": "Valdivia"
+        },
+        {
+            "id": 14,
+            "name": "Los Lagos",
+            "capital": "Puerto Montt"
+        },
+        {
+            "id": 15,
+            "name": "Aysén",
+            "capital": "Coihaique"
+        },
+        {
+            "id": 16,
+            "name": "Magallanes y de la Antártica Chilena",
+            "capital": "Punta Arenas"
+        }
+    ]
+}

@@ -1,0 +1,126 @@
+{
+    "id": "MDG",
+    "name": {
+        "eng": "Madagascar",
+        "spa": "Madagascar"
+    },
+    "prefix": "+261",
+    "languages": [
+        "Malagasy",
+        "French"
+    ],
+    "numberProvinces": 22,
+    "capital": "Antananarivo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Diana Region",
+            "capital": "Antsiranana"
+        },
+        {
+            "id": 2,
+            "name": "Sava Region",
+            "capital": "Sambava"
+        },
+        {
+            "id": 3,
+            "name": "Itasy Region",
+            "capital": "Miarinarivo"
+        },
+        {
+            "id": 4,
+            "name": "Analamanga Region",
+            "capital": "Antananarivo"
+        },
+        {
+            "id": 5,
+            "name": "Vakinankaratra Region",
+            "capital": "Antsirabe"
+        },
+        {
+            "id": 6,
+            "name": "Bongolava Region",
+            "capital": "Tsiroanomandidy"
+        },
+        {
+            "id": 7,
+            "name": "Sofia Region",
+            "capital": "Antsohihy"
+        },
+        {
+            "id": 8,
+            "name": "Boeny Region",
+            "capital": "Mahajanga"
+        },
+        {
+            "id": 9,
+            "name": "Betsiboka Region",
+            "capital": "Maevatanana"
+        },
+        {
+            "id": 10,
+            "name": "Melaky Region",
+            "capital": "Maintirano"
+        },
+        {
+            "id": 11,
+            "name": "Alaotra-Mangoro Region",
+            "capital": "Ambatondrazaka"
+        },
+        {
+            "id": 12,
+            "name": "Atsinanana Region",
+            "capital": "Toamasina"
+        },
+        {
+            "id": 13,
+            "name": "Analanjirofo Region",
+            "capital": "Fenoarivo Atsinanana"
+        },
+        {
+            "id": 14,
+            "name": "Amoron'i Mania Region",
+            "capital": "Ambositra"
+        },
+        {
+            "id": 15,
+            "name": "Haute Matsiatra Region",
+            "capital": "Fianarantsoa"
+        },
+        {
+            "id": 16,
+            "name": "Vatovavy-Fitovinany Region",
+            "capital": "Manakara"
+        },
+        {
+            "id": 17,
+            "name": "Atsimo-Atsinanana Region",
+            "capital": "Farafangana"
+        },
+        {
+            "id": 18,
+            "name": "Ihorombe Region",
+            "capital": "Ihosy"
+        },
+        {
+            "id": 19,
+            "name": "Menabe Region",
+            "capital": "Morondava"
+        },
+        {
+            "id": 20,
+            "name": "Atsimo-Andrefana Region",
+            "capital": "Toliara"
+        },
+        {
+            "id": 21,
+            "name": "Androy Region",
+            "capital": "Ambovombe"
+        },
+        {
+            "id": 22,
+            "name": "Anosy Region",
+            "capital": "Tolanaro"
+        }
+    ]
+}

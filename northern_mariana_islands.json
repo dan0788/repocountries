@@ -1,0 +1,37 @@
+{
+    "id": "MNP",
+    "name": {
+        "eng": "Northern Mariana Islands",
+        "spa": "Islas Marianas del Norte"
+    },
+    "prefix": "+1-670",
+    "languages": [
+        "English",
+        "Chamorro",
+        "Carolinian"
+    ],
+    "numberProvinces": 4,
+    "capital": "Saipan",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Northern Islands Municipality",
+            "capital": "Saipan"
+        },
+        {
+            "id": 2,
+            "name": "Saipan Municipality",
+            "capital": "Saipan"
+        },
+        {
+            "id": 3,
+            "name": "Tinian Municipality",
+            "capital": "Tinian"
+        },
+        {
+            "id": 4,
+            "name": "Rota Municipality",
+            "capital": "Sinapalo"
+        }
+    ]
+}

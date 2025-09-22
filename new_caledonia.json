@@ -1,0 +1,30 @@
+{
+    "id": "NCL",
+    "name": {
+        "eng": "New Caledonia",
+        "spa": "Nueva Caledonia"
+    },
+    "prefix": "+687",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 3,
+    "capital": "Nouméa",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Province Sud",
+            "capital": "Nouméa"
+        },
+        {
+            "id": 2,
+            "name": "Province Nord",
+            "capital": "Koné"
+        },
+        {
+            "id": 3,
+            "name": "Loyalty Islands Province",
+            "capital": "Wé"
+        }
+    ]
+}

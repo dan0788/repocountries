@@ -1,0 +1,85 @@
+{
+    "id": "SLV",
+    "name": {
+        "eng": "El Salvador",
+        "spa": "El Salvador"
+    },
+    "prefix": "+503",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 14,
+    "capital": "San Salvador",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ahuachapán",
+            "capital": "Ahuachapán"
+        },
+        {
+            "id": 2,
+            "name": "Cabañas",
+            "capital": "Sensuntepeque"
+        },
+        {
+            "id": 3,
+            "name": "Chalatenango",
+            "capital": "Chalatenango"
+        },
+        {
+            "id": 4,
+            "name": "Cuscatlán",
+            "capital": "Cojutepeque"
+        },
+        {
+            "id": 5,
+            "name": "La Libertad",
+            "capital": "Santa Tecla"
+        },
+        {
+            "id": 6,
+            "name": "La Paz",
+            "capital": "Zacatecoluca"
+        },
+        {
+            "id": 7,
+            "name": "La Unión",
+            "capital": "La Unión"
+        },
+        {
+            "id": 8,
+            "name": "Morazán",
+            "capital": "San Francisco Gotera"
+        },
+        {
+            "id": 9,
+            "name": "San Miguel",
+            "capital": "San Miguel"
+        },
+        {
+            "id": 10,
+            "name": "San Salvador",
+            "capital": "San Salvador"
+        },
+        {
+            "id": 11,
+            "name": "San Vicente",
+            "capital": "San Vicente"
+        },
+        {
+            "id": 12,
+            "name": "Santa Ana",
+            "capital": "Santa Ana"
+        },
+        {
+            "id": 13,
+            "name": "Sonsonate",
+            "capital": "Sonsonate"
+        },
+        {
+            "id": 14,
+            "name": "Usulután",
+            "capital": "Usulután"
+        }
+    ]
+}

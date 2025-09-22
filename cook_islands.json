@@ -1,0 +1,15 @@
+{
+    "id": "COK",
+    "name": {
+        "eng": "Cook Islands",
+        "spa": "Islas Cook"
+    },
+    "prefix": "+682",
+    "languages": [
+        "English",
+        "Cook Islands Māori"
+    ],
+    "numberProvinces": 0,
+    "capital": "Avarua",
+    "provinces": []
+}

@@ -1,0 +1,106 @@
+{
+    "id": "SOM",
+    "name": {
+        "eng": "Somalia",
+        "spa": "Somalia"
+    },
+    "prefix": "+252",
+    "languages": [
+        "Somali",
+        "Arabic"
+    ],
+    "numberProvinces": 18,
+    "capital": "Mogadishu",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Awdal Region",
+            "capital": "Borama"
+        },
+        {
+            "id": 2,
+            "name": "Bakool Region",
+            "capital": "Xuddur"
+        },
+        {
+            "id": 3,
+            "name": "Banadir Region",
+            "capital": "Mogadishu"
+        },
+        {
+            "id": 4,
+            "name": "Bari Region",
+            "capital": "Bosaso"
+        },
+        {
+            "id": 5,
+            "name": "Bay Region",
+            "capital": "Baidoa"
+        },
+        {
+            "id": 6,
+            "name": "Galguduud Region",
+            "capital": "Dhuusamareeb"
+        },
+        {
+            "id": 7,
+            "name": "Gedo Region",
+            "capital": "Garbaharey"
+        },
+        {
+            "id": 8,
+            "name": "Hiran Region",
+            "capital": "Beledweyne"
+        },
+        {
+            "id": 9,
+            "name": "Lower Juba Region",
+            "capital": "Kismayo"
+        },
+        {
+            "id": 10,
+            "name": "Middle Juba Region",
+            "capital": "Bu'ale"
+        },
+        {
+            "id": 11,
+            "name": "Mudug Region",
+            "capital": "Galkayo"
+        },
+        {
+            "id": 12,
+            "name": "Nugaal Region",
+            "capital": "Garowe"
+        },
+        {
+            "id": 13,
+            "name": "Sanaag Region",
+            "capital": "Erigavo"
+        },
+        {
+            "id": 14,
+            "name": "Sool Region",
+            "capital": "Las Anod"
+        },
+        {
+            "id": 15,
+            "name": "Togdheer Region",
+            "capital": "Burao"
+        },
+        {
+            "id": 16,
+            "name": "Woqooyi Galbeed Region",
+            "capital": "Hargeisa"
+        },
+        {
+            "id": 17,
+            "name": "Middle Shabelle Region",
+            "capital": "Jowhar"
+        },
+        {
+            "id": 18,
+            "name": "Lower Shabelle Region",
+            "capital": "Merca"
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "id": "CMR",
+    "name": {
+        "eng": "Cameroon",
+        "spa": "Camerún"
+    },
+    "prefix": "+237",
+    "languages": [
+        "French",
+        "English"
+    ],
+    "numberProvinces": 10,
+    "capital": "Yaoundé",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Adamawa",
+            "capital": "Ngaoundéré"
+        },
+        {
+            "id": 2,
+            "name": "Centre",
+            "capital": "Yaoundé"
+        },
+        {
+            "id": 3,
+            "name": "East",
+            "capital": "Bertoua"
+        },
+        {
+            "id": 4,
+            "name": "Far North",
+            "capital": "Maroua"
+        },
+        {
+            "id": 5,
+            "name": "Littoral",
+            "capital": "Douala"
+        },
+        {
+            "id": 6,
+            "name": "North",
+            "capital": "Garoua"
+        },
+        {
+            "id": 7,
+            "name": "North-West",
+            "capital": "Bamenda"
+        },
+        {
+            "id": 8,
+            "name": "South",
+            "capital": "Ebolowa"
+        },
+        {
+            "id": 9,
+            "name": "South-West",
+            "capital": "Buea"
+        },
+        {
+            "id": 10,
+            "name": "West",
+            "capital": "Bafoussam"
+        }
+    ]
+}

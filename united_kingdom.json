@@ -1,0 +1,35 @@
+{
+    "id": "GBR",
+    "name": {
+        "eng": "United Kingdom",
+        "spa": "Reino Unido"
+    },
+    "prefix": "+44",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 4,
+    "capital": "London",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "England",
+            "capital": "London"
+        },
+        {
+            "id": 2,
+            "name": "Northern Ireland",
+            "capital": "Belfast"
+        },
+        {
+            "id": 3,
+            "name": "Scotland",
+            "capital": "Edinburgh"
+        },
+        {
+            "id": 4,
+            "name": "Wales",
+            "capital": "Cardiff"
+        }
+    ]
+}

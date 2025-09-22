@@ -1,0 +1,85 @@
+{
+    "id": "SYR",
+    "name": {
+        "eng": "Syria",
+        "spa": "Siria"
+    },
+    "prefix": "+963",
+    "languages": [
+        "Arabic"
+    ],
+    "numberProvinces": 14,
+    "capital": "Damascus",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Al-Hasakah Governorate",
+            "capital": "Al-Hasakah"
+        },
+        {
+            "id": 2,
+            "name": "Al-Raqqah Governorate",
+            "capital": "Al-Raqqah"
+        },
+        {
+            "id": 3,
+            "name": "Aleppo Governorate",
+            "capital": "Aleppo"
+        },
+        {
+            "id": 4,
+            "name": "Damascus Governorate",
+            "capital": "Damascus"
+        },
+        {
+            "id": 5,
+            "name": "Daraa Governorate",
+            "capital": "Daraa"
+        },
+        {
+            "id": 6,
+            "name": "Deir ez-Zor Governorate",
+            "capital": "Deir ez-Zor"
+        },
+        {
+            "id": 7,
+            "name": "Hama Governorate",
+            "capital": "Hama"
+        },
+        {
+            "id": 8,
+            "name": "Homs Governorate",
+            "capital": "Homs"
+        },
+        {
+            "id": 9,
+            "name": "Idlib Governorate",
+            "capital": "Idlib"
+        },
+        {
+            "id": 10,
+            "name": "Latakia Governorate",
+            "capital": "Latakia"
+        },
+        {
+            "id": 11,
+            "name": "Quneitra Governorate",
+            "capital": "Quneitra"
+        },
+        {
+            "id": 12,
+            "name": "Rif Dimashq Governorate",
+            "capital": "Damascus"
+        },
+        {
+            "id": 13,
+            "name": "As-Suwayda Governorate",
+            "capital": "As-Suwayda"
+        },
+        {
+            "id": 14,
+            "name": "Tartus Governorate",
+            "capital": "Tartus"
+        }
+    ]
+}

@@ -1,0 +1,85 @@
+{
+    "id": "CIV",
+    "name": {
+        "eng": "Ivory Coast",
+        "spa": "Costa de Marfil"
+    },
+    "prefix": "+225",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 14,
+    "capital": "Yamoussoukro",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Abidjan",
+            "capital": "Abidjan"
+        },
+        {
+            "id": 2,
+            "name": "Bas-Sassandra District",
+            "capital": "San-Pédro"
+        },
+        {
+            "id": 3,
+            "name": "Comoé District",
+            "capital": "Abengourou"
+        },
+        {
+            "id": 4,
+            "name": "Denguélé District",
+            "capital": "Odienné"
+        },
+        {
+            "id": 5,
+            "name": "Gôh-Djiboua District",
+            "capital": "Gagnoa"
+        },
+        {
+            "id": 6,
+            "name": "Lacs District",
+            "capital": "Dimbokro"
+        },
+        {
+            "id": 7,
+            "name": "Lagunes District",
+            "capital": "Dabou"
+        },
+        {
+            "id": 8,
+            "name": "Montagnes District",
+            "capital": "Man"
+        },
+        {
+            "id": 9,
+            "name": "Sassandra-Marahoué District",
+            "capital": "Daloa"
+        },
+        {
+            "id": 10,
+            "name": "Savanes District",
+            "capital": "Korhogo"
+        },
+        {
+            "id": 11,
+            "name": "Vallée du Bandama District",
+            "capital": "Bouaké"
+        },
+        {
+            "id": 12,
+            "name": "Woroba District",
+            "capital": "Séguéla"
+        },
+        {
+            "id": 13,
+            "name": "Yamoussoukro",
+            "capital": "Yamoussoukro"
+        },
+        {
+            "id": 14,
+            "name": "Zanzan District",
+            "capital": "Bondoukou"
+        }
+    ]
+}

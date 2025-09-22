@@ -1,0 +1,171 @@
+{
+    "id": "TZA",
+    "name": {
+        "eng": "Tanzania",
+        "spa": "Tanzania"
+    },
+    "prefix": "+255",
+    "languages": [
+        "Swahili",
+        "English"
+    ],
+    "numberProvinces": 31,
+    "capital": "Dodoma",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Arusha Region",
+            "capital": "Arusha"
+        },
+        {
+            "id": 2,
+            "name": "Dar es Salaam Region",
+            "capital": "Dar es Salaam"
+        },
+        {
+            "id": 3,
+            "name": "Dodoma Region",
+            "capital": "Dodoma"
+        },
+        {
+            "id": 4,
+            "name": "Geita Region",
+            "capital": "Geita"
+        },
+        {
+            "id": 5,
+            "name": "Iringa Region",
+            "capital": "Iringa"
+        },
+        {
+            "id": 6,
+            "name": "Kagera Region",
+            "capital": "Bukoba"
+        },
+        {
+            "id": 7,
+            "name": "Katavi Region",
+            "capital": "Mpanda"
+        },
+        {
+            "id": 8,
+            "name": "Kigoma Region",
+            "capital": "Kigoma"
+        },
+        {
+            "id": 9,
+            "name": "Kilimanjaro Region",
+            "capital": "Moshi"
+        },
+        {
+            "id": 10,
+            "name": "Lindi Region",
+            "capital": "Lindi"
+        },
+        {
+            "id": 11,
+            "name": "Manyara Region",
+            "capital": "Babati"
+        },
+        {
+            "id": 12,
+            "name": "Mara Region",
+            "capital": "Musoma"
+        },
+        {
+            "id": 13,
+            "name": "Mbeya Region",
+            "capital": "Mbeya"
+        },
+        {
+            "id": 14,
+            "name": "Morogoro Region",
+            "capital": "Morogoro"
+        },
+        {
+            "id": 15,
+            "name": "Mtwara Region",
+            "capital": "Mtwara"
+        },
+        {
+            "id": 16,
+            "name": "Mwanza Region",
+            "capital": "Mwanza"
+        },
+        {
+            "id": 17,
+            "name": "Njombe Region",
+            "capital": "Njombe"
+        },
+        {
+            "id": 18,
+            "name": "Pemba North Region",
+            "capital": "Wete"
+        },
+        {
+            "id": 19,
+            "name": "Pemba South Region",
+            "capital": "Chake-Chake"
+        },
+        {
+            "id": 20,
+            "name": "Pwani Region",
+            "capital": "Kibaha"
+        },
+        {
+            "id": 21,
+            "name": "Rukwa Region",
+            "capital": "Sumbawanga"
+        },
+        {
+            "id": 22,
+            "name": "Ruvuma Region",
+            "capital": "Songea"
+        },
+        {
+            "id": 23,
+            "name": "Shinyanga Region",
+            "capital": "Shinyanga"
+        },
+        {
+            "id": 24,
+            "name": "Simiyu Region",
+            "capital": "Bariadi"
+        },
+        {
+            "id": 25,
+            "name": "Singida Region",
+            "capital": "Singida"
+        },
+        {
+            "id": 26,
+            "name": "Tabora Region",
+            "capital": "Tabora"
+        },
+        {
+            "id": 27,
+            "name": "Tanga Region",
+            "capital": "Tanga"
+        },
+        {
+            "id": 28,
+            "name": "Zanzibar North Region",
+            "capital": "Mkokotoni"
+        },
+        {
+            "id": 29,
+            "name": "Zanzibar Central/South Region",
+            "capital": "Koani"
+        },
+        {
+            "id": 30,
+            "name": "Zanzibar Urban/West Region",
+            "capital": "Zanzibar City"
+        },
+        {
+            "id": 31,
+            "name": "Songwe Region",
+            "capital": "Vwawa"
+        }
+    ]
+}

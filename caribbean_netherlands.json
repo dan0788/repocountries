@@ -1,0 +1,32 @@
+{
+    "id": "BES",
+    "name": {
+        "eng": "Caribbean Netherlands",
+        "spa": "Caribe Neerlandés"
+    },
+    "prefix": "+599",
+    "languages": [
+        "Dutch",
+        "English",
+        "Papiamento"
+    ],
+    "numberProvinces": 3,
+    "capital": "Kralendijk",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bonaire",
+            "capital": "Kralendijk"
+        },
+        {
+            "id": 2,
+            "name": "Sint Eustatius",
+            "capital": "Oranjestad"
+        },
+        {
+            "id": 3,
+            "name": "Saba",
+            "capital": "The Bottom"
+        }
+    ]
+}

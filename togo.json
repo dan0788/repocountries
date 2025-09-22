@@ -1,0 +1,40 @@
+{
+    "id": "TGO",
+    "name": {
+        "eng": "Togo",
+        "spa": "Togo"
+    },
+    "prefix": "+228",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 5,
+    "capital": "Lomé",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Savanes Region",
+            "capital": "Dapaong"
+        },
+        {
+            "id": 2,
+            "name": "Kara Region",
+            "capital": "Kara"
+        },
+        {
+            "id": 3,
+            "name": "Centrale Region",
+            "capital": "Sokodé"
+        },
+        {
+            "id": 4,
+            "name": "Plateaux Region",
+            "capital": "Atakpamé"
+        },
+        {
+            "id": 5,
+            "name": "Maritime Region",
+            "capital": "Lomé"
+        }
+    ]
+}

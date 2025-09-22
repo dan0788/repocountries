@@ -1,0 +1,60 @@
+{
+    "id": "GNB",
+    "name": {
+        "eng": "Guinea-Bissau",
+        "spa": "Guinea-Bisáu"
+    },
+    "prefix": "+245",
+    "languages": [
+        "Portuguese"
+    ],
+    "numberProvinces": 9,
+    "capital": "Bissau",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bafatá Region",
+            "capital": "Bafatá"
+        },
+        {
+            "id": 2,
+            "name": "Biombo Region",
+            "capital": "Quinhamel"
+        },
+        {
+            "id": 3,
+            "name": "Bolama Region",
+            "capital": "Bolama"
+        },
+        {
+            "id": 4,
+            "name": "Cacheu Region",
+            "capital": "Cacheu"
+        },
+        {
+            "id": 5,
+            "name": "Gabú Region",
+            "capital": "Gabú"
+        },
+        {
+            "id": 6,
+            "name": "Oio Region",
+            "capital": "Farim"
+        },
+        {
+            "id": 7,
+            "name": "Quinara Region",
+            "capital": "Buba"
+        },
+        {
+            "id": 8,
+            "name": "Tombali Region",
+            "capital": "Catió"
+        },
+        {
+            "id": 9,
+            "name": "Bissau Autonomous Sector",
+            "capital": "Bissau"
+        }
+    ]
+}

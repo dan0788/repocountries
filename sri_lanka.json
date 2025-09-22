@@ -1,0 +1,61 @@
+{
+    "id": "LKA",
+    "name": {
+        "eng": "Sri Lanka",
+        "spa": "Sri Lanka"
+    },
+    "prefix": "+94",
+    "languages": [
+        "Sinhala",
+        "Tamil"
+    ],
+    "numberProvinces": 9,
+    "capital": "Sri Jayawardenepura Kotte",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central Province",
+            "capital": "Kandy"
+        },
+        {
+            "id": 2,
+            "name": "Eastern Province",
+            "capital": "Trincomalee"
+        },
+        {
+            "id": 3,
+            "name": "North Central Province",
+            "capital": "Anuradhapura"
+        },
+        {
+            "id": 4,
+            "name": "Northern Province",
+            "capital": "Jaffna"
+        },
+        {
+            "id": 5,
+            "name": "North Western Province",
+            "capital": "Kurunegala"
+        },
+        {
+            "id": 6,
+            "name": "Sabaragamuwa Province",
+            "capital": "Ratnapura"
+        },
+        {
+            "id": 7,
+            "name": "Southern Province",
+            "capital": "Galle"
+        },
+        {
+            "id": 8,
+            "name": "Uva Province",
+            "capital": "Badulla"
+        },
+        {
+            "id": 9,
+            "name": "Western Province",
+            "capital": "Colombo"
+        }
+    ]
+}

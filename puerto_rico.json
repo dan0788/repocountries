@@ -1,0 +1,15 @@
+{
+    "id": "PRI",
+    "name": {
+        "eng": "Puerto Rico",
+        "spa": "Puerto Rico"
+    },
+    "prefix": "+1",
+    "languages": [
+        "Spanish",
+        "English"
+    ],
+    "numberProvinces": 0,
+    "capital": "San Juan",
+    "provinces": []
+}

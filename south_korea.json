@@ -1,0 +1,100 @@
+{
+    "id": "KOR",
+    "name": {
+        "eng": "South Korea",
+        "spa": "Corea del Sur"
+    },
+    "prefix": "+82",
+    "languages": [
+        "Korean"
+    ],
+    "numberProvinces": 17,
+    "capital": "Seúl",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Busan Metropolitan City",
+            "capital": "Busan"
+        },
+        {
+            "id": 2,
+            "name": "Daegu Metropolitan City",
+            "capital": "Daegu"
+        },
+        {
+            "id": 3,
+            "name": "Daejeon Metropolitan City",
+            "capital": "Daejeon"
+        },
+        {
+            "id": 4,
+            "name": "Gwangju Metropolitan City",
+            "capital": "Gwangju"
+        },
+        {
+            "id": 5,
+            "name": "Incheon Metropolitan City",
+            "capital": "Incheon"
+        },
+        {
+            "id": 6,
+            "name": "Ulsan Metropolitan City",
+            "capital": "Ulsan"
+        },
+        {
+            "id": 7,
+            "name": "Gangwon Province",
+            "capital": "Chuncheon"
+        },
+        {
+            "id": 8,
+            "name": "Gyeonggi Province",
+            "capital": "Suwon"
+        },
+        {
+            "id": 9,
+            "name": "North Chungcheong Province",
+            "capital": "Cheongju"
+        },
+        {
+            "id": 10,
+            "name": "South Chungcheong Province",
+            "capital": "Hongseong"
+        },
+        {
+            "id": 11,
+            "name": "North Gyeongsang Province",
+            "capital": "Andong"
+        },
+        {
+            "id": 12,
+            "name": "South Gyeongsang Province",
+            "capital": "Changwon"
+        },
+        {
+            "id": 13,
+            "name": "North Jeolla Province",
+            "capital": "Jeonju"
+        },
+        {
+            "id": 14,
+            "name": "South Jeolla Province",
+            "capital": "Muan"
+        },
+        {
+            "id": 15,
+            "name": "Jeju Special Self-Governing Province",
+            "capital": "Jeju"
+        },
+        {
+            "id": 16,
+            "name": "Sejong Special Self-Governing City",
+            "capital": "Sejong"
+        },
+        {
+            "id": 17,
+            "name": "Seoul Special City",
+            "capital": "Seúl"
+        }
+    ]
+}

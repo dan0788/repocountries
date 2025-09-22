@@ -1,0 +1,60 @@
+{
+    "id": "SMR",
+    "name": {
+        "eng": "San Marino",
+        "spa": "San Marino"
+    },
+    "prefix": "+378",
+    "languages": [
+        "Italian"
+    ],
+    "numberProvinces": 9,
+    "capital": "San Marino",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Acquaviva",
+            "capital": "Acquaviva"
+        },
+        {
+            "id": 2,
+            "name": "Borgo Maggiore",
+            "capital": "Borgo Maggiore"
+        },
+        {
+            "id": 3,
+            "name": "Chiesanuova",
+            "capital": "Chiesanuova"
+        },
+        {
+            "id": 4,
+            "name": "Domagnano",
+            "capital": "Domagnano"
+        },
+        {
+            "id": 5,
+            "name": "Faetano",
+            "capital": "Faetano"
+        },
+        {
+            "id": 6,
+            "name": "Fiorentino",
+            "capital": "Fiorentino"
+        },
+        {
+            "id": 7,
+            "name": "Montegiardino",
+            "capital": "Montegiardino"
+        },
+        {
+            "id": 8,
+            "name": "Città di San Marino",
+            "capital": "San Marino"
+        },
+        {
+            "id": 9,
+            "name": "Serravalle",
+            "capital": "Serravalle"
+        }
+    ]
+}

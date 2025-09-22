@@ -1,0 +1,35 @@
+{
+    "id": "MTQ",
+    "name": {
+        "eng": "Martinique",
+        "spa": "Martinica"
+    },
+    "prefix": "+596",
+    "languages": [
+        "French"
+    ],
+    "numberProvinces": 4,
+    "capital": "Fort-de-France",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Arrondissement of Fort-de-France",
+            "capital": "Fort-de-France"
+        },
+        {
+            "id": 2,
+            "name": "Arrondissement of La Trinité",
+            "capital": "La Trinité"
+        },
+        {
+            "id": 3,
+            "name": "Arrondissement of Le Marin",
+            "capital": "Le Marin"
+        },
+        {
+            "id": 4,
+            "name": "Arrondissement of Saint-Pierre",
+            "capital": "Saint-Pierre"
+        }
+    ]
+}

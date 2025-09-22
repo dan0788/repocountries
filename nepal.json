@@ -1,0 +1,50 @@
+{
+    "id": "NPL",
+    "name": {
+        "eng": "Nepal",
+        "spa": "Nepal"
+    },
+    "prefix": "+977",
+    "languages": [
+        "Nepali"
+    ],
+    "numberProvinces": 7,
+    "capital": "Kathmandu",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Province No. 1",
+            "capital": "Biratnagar"
+        },
+        {
+            "id": 2,
+            "name": "Province No. 2",
+            "capital": "Janakpur"
+        },
+        {
+            "id": 3,
+            "name": "Bagmati Province",
+            "capital": "Hetauda"
+        },
+        {
+            "id": 4,
+            "name": "Gandaki Province",
+            "capital": "Pokhara"
+        },
+        {
+            "id": 5,
+            "name": "Lumbini Province",
+            "capital": "Butwal"
+        },
+        {
+            "id": 6,
+            "name": "Karnali Province",
+            "capital": "Birendranagar"
+        },
+        {
+            "id": 7,
+            "name": "Sudurpashchim Province",
+            "capital": "Godawari"
+        }
+    ]
+}

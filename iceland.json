@@ -1,0 +1,55 @@
+{
+    "id": "ISL",
+    "name": {
+        "eng": "Iceland",
+        "spa": "Islandia"
+    },
+    "prefix": "+354",
+    "languages": [
+        "Icelandic"
+    ],
+    "numberProvinces": 8,
+    "capital": "Reykjavík",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Capital Region",
+            "capital": "Reykjavík"
+        },
+        {
+            "id": 2,
+            "name": "Southern Peninsula",
+            "capital": "Keflavík"
+        },
+        {
+            "id": 3,
+            "name": "Westfjords",
+            "capital": "Ísafjörður"
+        },
+        {
+            "id": 4,
+            "name": "Northwest Region",
+            "capital": "Sauðárkrókur"
+        },
+        {
+            "id": 5,
+            "name": "Northeast Region",
+            "capital": "Akureyri"
+        },
+        {
+            "id": 6,
+            "name": "Southern Region",
+            "capital": "Selfoss"
+        },
+        {
+            "id": 7,
+            "name": "Eastern Region",
+            "capital": "Egilsstaðir"
+        },
+        {
+            "id": 8,
+            "name": "Western Region",
+            "capital": "Borgarnes"
+        }
+    ]
+}

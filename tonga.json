@@ -1,0 +1,41 @@
+{
+    "id": "TON",
+    "name": {
+        "eng": "Tonga",
+        "spa": "Tonga"
+    },
+    "prefix": "+676",
+    "languages": [
+        "Tongan",
+        "English"
+    ],
+    "numberProvinces": 5,
+    "capital": "Nukuʻalofa",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "ʻEua",
+            "capital": "ʻOhonua"
+        },
+        {
+            "id": 2,
+            "name": "Haʻapai",
+            "capital": "Pangai"
+        },
+        {
+            "id": 3,
+            "name": "Niuas",
+            "capital": "Hihifo"
+        },
+        {
+            "id": 4,
+            "name": "Tongatapu",
+            "capital": "Nukuʻalofa"
+        },
+        {
+            "id": 5,
+            "name": "Vavaʻu",
+            "capital": "Neiafu"
+        }
+    ]
+}

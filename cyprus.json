@@ -1,0 +1,46 @@
+{
+    "id": "CYP",
+    "name": {
+        "eng": "Cyprus",
+        "spa": "Chipre"
+    },
+    "prefix": "+357",
+    "languages": [
+        "Greek",
+        "Turkish"
+    ],
+    "numberProvinces": 6,
+    "capital": "Nicosia",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Famagusta District",
+            "capital": "Famagusta"
+        },
+        {
+            "id": 2,
+            "name": "Kyrenia District",
+            "capital": "Kyrenia"
+        },
+        {
+            "id": 3,
+            "name": "Larnaca District",
+            "capital": "Larnaca"
+        },
+        {
+            "id": 4,
+            "name": "Limassol District",
+            "capital": "Limassol"
+        },
+        {
+            "id": 5,
+            "name": "Nicosia District",
+            "capital": "Nicosia"
+        },
+        {
+            "id": 6,
+            "name": "Paphos District",
+            "capital": "Paphos"
+        }
+    ]
+}

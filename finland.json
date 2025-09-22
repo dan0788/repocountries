@@ -1,0 +1,111 @@
+{
+    "id": "FIN",
+    "name": {
+        "eng": "Finland",
+        "spa": "Finlandia"
+    },
+    "prefix": "+358",
+    "languages": [
+        "Finnish",
+        "Swedish"
+    ],
+    "numberProvinces": 19,
+    "capital": "Helsinki",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Lapland",
+            "capital": "Rovaniemi"
+        },
+        {
+            "id": 2,
+            "name": "North Ostrobothnia",
+            "capital": "Oulu"
+        },
+        {
+            "id": 3,
+            "name": "Kainuu",
+            "capital": "Kajaani"
+        },
+        {
+            "id": 4,
+            "name": "North Karelia",
+            "capital": "Joensuu"
+        },
+        {
+            "id": 5,
+            "name": "Northern Savonia",
+            "capital": "Kuopio"
+        },
+        {
+            "id": 6,
+            "name": "South Savo",
+            "capital": "Mikkeli"
+        },
+        {
+            "id": 7,
+            "name": "South Karelia",
+            "capital": "Lappeenranta"
+        },
+        {
+            "id": 8,
+            "name": "Pirkanmaa",
+            "capital": "Tampere"
+        },
+        {
+            "id": 9,
+            "name": "Satakunta",
+            "capital": "Pori"
+        },
+        {
+            "id": 10,
+            "name": "Tavastia Proper",
+            "capital": "Hämeenlinna"
+        },
+        {
+            "id": 11,
+            "name": "Päijänne Tavastia",
+            "capital": "Lahti"
+        },
+        {
+            "id": 12,
+            "name": "Uusimaa",
+            "capital": "Helsinki"
+        },
+        {
+            "id": 13,
+            "name": "South Ostrobothnia",
+            "capital": "Seinäjoki"
+        },
+        {
+            "id": 14,
+            "name": "Ostrobothnia",
+            "capital": "Vaasa"
+        },
+        {
+            "id": 15,
+            "name": "Central Ostrobothnia",
+            "capital": "Kokkola"
+        },
+        {
+            "id": 16,
+            "name": "Central Finland",
+            "capital": "Jyväskylä"
+        },
+        {
+            "id": 17,
+            "name": "Southwest Finland",
+            "capital": "Turku"
+        },
+        {
+            "id": 18,
+            "name": "Kymenlaakso",
+            "capital": "Kouvola"
+        },
+        {
+            "id": 19,
+            "name": "Åland",
+            "capital": "Mariehamn"
+        }
+    ]
+}

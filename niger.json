@@ -1,0 +1,51 @@
+{
+    "id": "NER",
+    "name": {
+        "eng": "Niger",
+        "spa": "Níger"
+    },
+    "prefix": "+227",
+    "languages": [
+        "French",
+        "Hausa"
+    ],
+    "numberProvinces": 7,
+    "capital": "Niamey",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Agadez Region",
+            "capital": "Agadez"
+        },
+        {
+            "id": 2,
+            "name": "Diffa Region",
+            "capital": "Diffa"
+        },
+        {
+            "id": 3,
+            "name": "Dosso Region",
+            "capital": "Dosso"
+        },
+        {
+            "id": 4,
+            "name": "Maradi Region",
+            "capital": "Maradi"
+        },
+        {
+            "id": 5,
+            "name": "Tahoua Region",
+            "capital": "Tahoua"
+        },
+        {
+            "id": 6,
+            "name": "Tillabéri Region",
+            "capital": "Tillabéri"
+        },
+        {
+            "id": 7,
+            "name": "Zinder Region",
+            "capital": "Zinder"
+        }
+    ]
+}

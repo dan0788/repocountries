@@ -1,0 +1,66 @@
+{
+    "id": "BWA",
+    "name": {
+        "eng": "Botswana",
+        "spa": "Botsuana"
+    },
+    "prefix": "+267",
+    "languages": [
+        "English",
+        "Tswana"
+    ],
+    "numberProvinces": 10,
+    "capital": "Gaborone",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Central District",
+            "capital": "Serowe"
+        },
+        {
+            "id": 2,
+            "name": "Ghanzi District",
+            "capital": "Ghanzi"
+        },
+        {
+            "id": 3,
+            "name": "Kgalagadi District",
+            "capital": "Tsabong"
+        },
+        {
+            "id": 4,
+            "name": "Kgatleng District",
+            "capital": "Mochudi"
+        },
+        {
+            "id": 5,
+            "name": "Kweneng District",
+            "capital": "Molepolole"
+        },
+        {
+            "id": 6,
+            "name": "North-East District",
+            "capital": "Masunga"
+        },
+        {
+            "id": 7,
+            "name": "North-West District",
+            "capital": "Maun"
+        },
+        {
+            "id": 8,
+            "name": "South-East District",
+            "capital": "Gaborone"
+        },
+        {
+            "id": 9,
+            "name": "Southern District",
+            "capital": "Kanye"
+        },
+        {
+            "id": 10,
+            "name": "Chobe District",
+            "capital": "Kasane"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "id": "PAK",
+    "name": {
+        "eng": "Pakistan",
+        "spa": "Pakistán"
+    },
+    "prefix": "+92",
+    "languages": [
+        "Urdu",
+        "English"
+    ],
+    "numberProvinces": 5,
+    "capital": "Islamabad",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Balochistan",
+            "capital": "Quetta"
+        },
+        {
+            "id": 2,
+            "name": "Khyber Pakhtunkhwa",
+            "capital": "Peshawar"
+        },
+        {
+            "id": 3,
+            "name": "Punjab",
+            "capital": "Lahore"
+        },
+        {
+            "id": 4,
+            "name": "Sindh",
+            "capital": "Karachi"
+        },
+        {
+            "id": 5,
+            "name": "Islamabad Capital Territory",
+            "capital": "Islamabad"
+        }
+    ]
+}

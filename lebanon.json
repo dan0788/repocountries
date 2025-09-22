@@ -1,0 +1,61 @@
+{
+    "id": "LBN",
+    "name": {
+        "eng": "Lebanon",
+        "spa": "Líbano"
+    },
+    "prefix": "+961",
+    "languages": [
+        "Arabic",
+        "French"
+    ],
+    "numberProvinces": 9,
+    "capital": "Beirut",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Akkar Governorate",
+            "capital": "Halba"
+        },
+        {
+            "id": 2,
+            "name": "Baalbek-Hermel Governorate",
+            "capital": "Baalbek"
+        },
+        {
+            "id": 3,
+            "name": "Beirut Governorate",
+            "capital": "Beirut"
+        },
+        {
+            "id": 4,
+            "name": "Beqaa Governorate",
+            "capital": "Zahle"
+        },
+        {
+            "id": 5,
+            "name": "Mount Lebanon Governorate",
+            "capital": "Baabda"
+        },
+        {
+            "id": 6,
+            "name": "Nabatieh Governorate",
+            "capital": "Nabatieh"
+        },
+        {
+            "id": 7,
+            "name": "North Governorate",
+            "capital": "Tripoli"
+        },
+        {
+            "id": 8,
+            "name": "South Governorate",
+            "capital": "Sidon"
+        },
+        {
+            "id": 9,
+            "name": "Jabal Lubnan",
+            "capital": "Baabda"
+        }
+    ]
+}

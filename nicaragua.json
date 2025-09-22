@@ -1,0 +1,90 @@
+{
+    "id": "NIC",
+    "name": {
+        "eng": "Nicaragua",
+        "spa": "Nicaragua"
+    },
+    "prefix": "+505",
+    "languages": [
+        "Spanish"
+    ],
+    "numberProvinces": 15,
+    "capital": "Managua",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Boaco Department",
+            "capital": "Boaco"
+        },
+        {
+            "id": 2,
+            "name": "Carazo Department",
+            "capital": "Jinotepe"
+        },
+        {
+            "id": 3,
+            "name": "Chinandega Department",
+            "capital": "Chinandega"
+        },
+        {
+            "id": 4,
+            "name": "Chontales Department",
+            "capital": "Juigalpa"
+        },
+        {
+            "id": 5,
+            "name": "Estelí Department",
+            "capital": "Estelí"
+        },
+        {
+            "id": 6,
+            "name": "Granada Department",
+            "capital": "Granada"
+        },
+        {
+            "id": 7,
+            "name": "Jinotega Department",
+            "capital": "Jinotega"
+        },
+        {
+            "id": 8,
+            "name": "León Department",
+            "capital": "León"
+        },
+        {
+            "id": 9,
+            "name": "Madriz Department",
+            "capital": "Somoto"
+        },
+        {
+            "id": 10,
+            "name": "Managua Department",
+            "capital": "Managua"
+        },
+        {
+            "id": 11,
+            "name": "Masaya Department",
+            "capital": "Masaya"
+        },
+        {
+            "id": 12,
+            "name": "Matagalpa Department",
+            "capital": "Matagalpa"
+        },
+        {
+            "id": 13,
+            "name": "Nueva Segovia Department",
+            "capital": "Ocotal"
+        },
+        {
+            "id": 14,
+            "name": "Río San Juan Department",
+            "capital": "San Carlos"
+        },
+        {
+            "id": 15,
+            "name": "Rivas Department",
+            "capital": "Rivas"
+        }
+    ]
+}

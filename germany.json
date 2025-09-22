@@ -1,0 +1,95 @@
+{
+    "id": "DEU",
+    "name": {
+        "eng": "Germany",
+        "spa": "Alemania"
+    },
+    "prefix": "+49",
+    "languages": [
+        "German"
+    ],
+    "numberProvinces": 16,
+    "capital": "Berlin",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Baden-Württemberg",
+            "capital": "Stuttgart"
+        },
+        {
+            "id": 2,
+            "name": "Bavaria",
+            "capital": "Munich"
+        },
+        {
+            "id": 3,
+            "name": "Berlin",
+            "capital": "Berlin"
+        },
+        {
+            "id": 4,
+            "name": "Brandenburg",
+            "capital": "Potsdam"
+        },
+        {
+            "id": 5,
+            "name": "Bremen",
+            "capital": "Bremen"
+        },
+        {
+            "id": 6,
+            "name": "Hamburg",
+            "capital": "Hamburg"
+        },
+        {
+            "id": 7,
+            "name": "Hesse",
+            "capital": "Wiesbaden"
+        },
+        {
+            "id": 8,
+            "name": "Lower Saxony",
+            "capital": "Hanover"
+        },
+        {
+            "id": 9,
+            "name": "Mecklenburg-Vorpommern",
+            "capital": "Schwerin"
+        },
+        {
+            "id": 10,
+            "name": "North Rhine-Westphalia",
+            "capital": "Düsseldorf"
+        },
+        {
+            "id": 11,
+            "name": "Rhineland-Palatinate",
+            "capital": "Mainz"
+        },
+        {
+            "id": 12,
+            "name": "Saarland",
+            "capital": "Saarbrücken"
+        },
+        {
+            "id": 13,
+            "name": "Saxony",
+            "capital": "Dresden"
+        },
+        {
+            "id": 14,
+            "name": "Saxony-Anhalt",
+            "capital": "Magdeburg"
+        },
+        {
+            "id": 15,
+            "name": "Schleswig-Holstein",
+            "capital": "Kiel"
+        },
+        {
+            "id": 16,
+            "name": "Thuringia",
+            "capital": "Erfurt"
+        }
+    ]
+}

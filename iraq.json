@@ -1,0 +1,106 @@
+{
+    "id": "IRQ",
+    "name": {
+        "eng": "Iraq",
+        "spa": "Irak"
+    },
+    "prefix": "+964",
+    "languages": [
+        "Arabic",
+        "Kurdish"
+    ],
+    "numberProvinces": 18,
+    "capital": "Baghdad",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Baghdad",
+            "capital": "Baghdad"
+        },
+        {
+            "id": 2,
+            "name": "Al Anbar",
+            "capital": "Ramadi"
+        },
+        {
+            "id": 3,
+            "name": "Babylon",
+            "capital": "Al Hillah"
+        },
+        {
+            "id": 4,
+            "name": "Basra",
+            "capital": "Basra"
+        },
+        {
+            "id": 5,
+            "name": "Dhi Qar",
+            "capital": "Nasiriyah"
+        },
+        {
+            "id": 6,
+            "name": "Diyala",
+            "capital": "Baqubah"
+        },
+        {
+            "id": 7,
+            "name": "Dohuk",
+            "capital": "Dohuk"
+        },
+        {
+            "id": 8,
+            "name": "Erbil",
+            "capital": "Erbil"
+        },
+        {
+            "id": 9,
+            "name": "Karbala",
+            "capital": "Karbala"
+        },
+        {
+            "id": 10,
+            "name": "Kirkuk",
+            "capital": "Kirkuk"
+        },
+        {
+            "id": 11,
+            "name": "Maysan",
+            "capital": "Amara"
+        },
+        {
+            "id": 12,
+            "name": "Muthanna",
+            "capital": "Samawah"
+        },
+        {
+            "id": 13,
+            "name": "Najaf",
+            "capital": "Najaf"
+        },
+        {
+            "id": 14,
+            "name": "Ninawa",
+            "capital": "Mosul"
+        },
+        {
+            "id": 15,
+            "name": "Qadisiyah",
+            "capital": "Al Diwaniyah"
+        },
+        {
+            "id": 16,
+            "name": "Saladin",
+            "capital": "Tikrit"
+        },
+        {
+            "id": 17,
+            "name": "Sulaymaniyah",
+            "capital": "Sulaymaniyah"
+        },
+        {
+            "id": 18,
+            "name": "Wasit",
+            "capital": "Al Kut"
+        }
+    ]
+}

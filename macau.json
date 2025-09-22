@@ -1,0 +1,15 @@
+{
+    "id": "MAC",
+    "name": {
+        "eng": "Macau",
+        "spa": "Macao"
+    },
+    "prefix": "+853",
+    "languages": [
+        "Chinese",
+        "Portuguese"
+    ],
+    "numberProvinces": 0,
+    "capital": "Macau",
+    "provinces": []
+}

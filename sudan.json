@@ -1,0 +1,106 @@
+{
+    "id": "SDN",
+    "name": {
+        "eng": "Sudan",
+        "spa": "Sudán"
+    },
+    "prefix": "+249",
+    "languages": [
+        "Arabic",
+        "English"
+    ],
+    "numberProvinces": 18,
+    "capital": "Khartoum",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Al Jazirah",
+            "capital": "Wad Madani"
+        },
+        {
+            "id": 2,
+            "name": "Al Qadarif",
+            "capital": "Al Qadarif"
+        },
+        {
+            "id": 3,
+            "name": "Blue Nile",
+            "capital": "Ad Damazin"
+        },
+        {
+            "id": 4,
+            "name": "Central Darfur",
+            "capital": "Zalingei"
+        },
+        {
+            "id": 5,
+            "name": "East Darfur",
+            "capital": "Ad Du'ayn"
+        },
+        {
+            "id": 6,
+            "name": "Kassala",
+            "capital": "Kassala"
+        },
+        {
+            "id": 7,
+            "name": "Khartoum",
+            "capital": "Khartoum"
+        },
+        {
+            "id": 8,
+            "name": "North Darfur",
+            "capital": "Al Fashir"
+        },
+        {
+            "id": 9,
+            "name": "North Kordofan",
+            "capital": "Al-Obeid"
+        },
+        {
+            "id": 10,
+            "name": "Northern",
+            "capital": "Dongola"
+        },
+        {
+            "id": 11,
+            "name": "Red Sea",
+            "capital": "Port Sudan"
+        },
+        {
+            "id": 12,
+            "name": "River Nile",
+            "capital": "Ad Damer"
+        },
+        {
+            "id": 13,
+            "name": "Sennar",
+            "capital": "Sennar"
+        },
+        {
+            "id": 14,
+            "name": "South Darfur",
+            "capital": "Nyala"
+        },
+        {
+            "id": 15,
+            "name": "South Kordofan",
+            "capital": "Kadugli"
+        },
+        {
+            "id": 16,
+            "name": "West Darfur",
+            "capital": "Geneina"
+        },
+        {
+            "id": 17,
+            "name": "West Kordofan",
+            "capital": "Al Fula"
+        },
+        {
+            "id": 18,
+            "name": "White Nile",
+            "capital": "Rabak"
+        }
+    ]
+}

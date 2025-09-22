@@ -1,0 +1,181 @@
+{
+    "id": "MHL",
+    "name": {
+        "eng": "Marshall Islands",
+        "spa": "Islas Marshall"
+    },
+    "prefix": "+692",
+    "languages": [
+        "Marshallese",
+        "English"
+    ],
+    "numberProvinces": 33,
+    "capital": "Majuro",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Ailuk Atoll",
+            "capital": "Ailuk"
+        },
+        {
+            "id": 2,
+            "name": "Ailinglaplap Atoll",
+            "capital": "Jabor"
+        },
+        {
+            "id": 3,
+            "name": "Ailinginae Atoll",
+            "capital": "Ailinginae"
+        },
+        {
+            "id": 4,
+            "name": "Arno Atoll",
+            "capital": "Arno"
+        },
+        {
+            "id": 5,
+            "name": "Aur Atoll",
+            "capital": "Aur"
+        },
+        {
+            "id": 6,
+            "name": "Bikar Atoll",
+            "capital": "Bikar"
+        },
+        {
+            "id": 7,
+            "name": "Bikini Atoll",
+            "capital": "Bikini"
+        },
+        {
+            "id": 8,
+            "name": "Ebon Atoll",
+            "capital": "Ebon"
+        },
+        {
+            "id": 9,
+            "name": "Enewetak Atoll",
+            "capital": "Enewetak"
+        },
+        {
+            "id": 10,
+            "name": "Erikub Atoll",
+            "capital": "Erikub"
+        },
+        {
+            "id": 11,
+            "name": "Jaluit Atoll",
+            "capital": "Jaluit"
+        },
+        {
+            "id": 12,
+            "name": "Jemo Island",
+            "capital": "Jemo"
+        },
+        {
+            "id": 13,
+            "name": "Kili Island",
+            "capital": "Kili"
+        },
+        {
+            "id": 14,
+            "name": "Kwajalein Atoll",
+            "capital": "Kwajalein"
+        },
+        {
+            "id": 15,
+            "name": "Lae Atoll",
+            "capital": "Lae"
+        },
+        {
+            "id": 16,
+            "name": "Likiep Atoll",
+            "capital": "Likiep"
+        },
+        {
+            "id": 17,
+            "name": "Majuro Atoll",
+            "capital": "Majuro"
+        },
+        {
+            "id": 18,
+            "name": "Maloelap Atoll",
+            "capital": "Maloelap"
+        },
+        {
+            "id": 19,
+            "name": "Mejit Island",
+            "capital": "Mejit"
+        },
+        {
+            "id": 20,
+            "name": "Mili Atoll",
+            "capital": "Mili"
+        },
+        {
+            "id": 21,
+            "name": "Namdrik Atoll",
+            "capital": "Namdrik"
+        },
+        {
+            "id": 22,
+            "name": "Namu Atoll",
+            "capital": "Namu"
+        },
+        {
+            "id": 23,
+            "name": "Rongelap Atoll",
+            "capital": "Rongelap"
+        },
+        {
+            "id": 24,
+            "name": "Rongerik Atoll",
+            "capital": "Rongerik"
+        },
+        {
+            "id": 25,
+            "name": "Ujae Atoll",
+            "capital": "Ujae"
+        },
+        {
+            "id": 26,
+            "name": "Ujelang Atoll",
+            "capital": "Ujelang"
+        },
+        {
+            "id": 27,
+            "name": "Wotho Atoll",
+            "capital": "Wotho"
+        },
+        {
+            "id": 28,
+            "name": "Wotje Atoll",
+            "capital": "Wotje"
+        },
+        {
+            "id": 29,
+            "name": "Lae Atoll",
+            "capital": "Lae"
+        },
+        {
+            "id": 30,
+            "name": "Ailinginae Atoll",
+            "capital": "Ailinginae"
+        },
+        {
+            "id": 31,
+            "name": "Bikar Atoll",
+            "capital": "Bikar"
+        },
+        {
+            "id": 32,
+            "name": "Enewetak Atoll",
+            "capital": "Enewetak"
+        },
+        {
+            "id": 33,
+            "name": "Jemo Island",
+            "capital": "Jemo"
+        }
+    ]
+}

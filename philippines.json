@@ -1,0 +1,421 @@
+{
+    "id": "PHL",
+    "name": {
+        "eng": "Philippines",
+        "spa": "Filipinas"
+    },
+    "prefix": "+63",
+    "languages": [
+        "Filipino",
+        "English"
+    ],
+    "numberProvinces": 81,
+    "capital": "Manila",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Abra",
+            "capital": "Bangued"
+        },
+        {
+            "id": 2,
+            "name": "Agusan del Norte",
+            "capital": "Cabadbaran"
+        },
+        {
+            "id": 3,
+            "name": "Agusan del Sur",
+            "capital": "Prosperidad"
+        },
+        {
+            "id": 4,
+            "name": "Aklan",
+            "capital": "Kalibo"
+        },
+        {
+            "id": 5,
+            "name": "Albay",
+            "capital": "Legazpi"
+        },
+        {
+            "id": 6,
+            "name": "Antique",
+            "capital": "San Jose de Buenavista"
+        },
+        {
+            "id": 7,
+            "name": "Apayao",
+            "capital": "Luna"
+        },
+        {
+            "id": 8,
+            "name": "Aurora",
+            "capital": "Baler"
+        },
+        {
+            "id": 9,
+            "name": "Basilan",
+            "capital": "Isabela City"
+        },
+        {
+            "id": 10,
+            "name": "Bataan",
+            "capital": "Balanga"
+        },
+        {
+            "id": 11,
+            "name": "Batanes",
+            "capital": "Basco"
+        },
+        {
+            "id": 12,
+            "name": "Batangas",
+            "capital": "Batangas City"
+        },
+        {
+            "id": 13,
+            "name": "Benguet",
+            "capital": "La Trinidad"
+        },
+        {
+            "id": 14,
+            "name": "Biliran",
+            "capital": "Naval"
+        },
+        {
+            "id": 15,
+            "name": "Bohol",
+            "capital": "Tagbilaran City"
+        },
+        {
+            "id": 16,
+            "name": "Bukidnon",
+            "capital": "Malaybalay"
+        },
+        {
+            "id": 17,
+            "name": "Bulacan",
+            "capital": "Malolos"
+        },
+        {
+            "id": 18,
+            "name": "Cagayan",
+            "capital": "Tuguegarao"
+        },
+        {
+            "id": 19,
+            "name": "Camarines Norte",
+            "capital": "Daet"
+        },
+        {
+            "id": 20,
+            "name": "Camarines Sur",
+            "capital": "Pili"
+        },
+        {
+            "id": 21,
+            "name": "Camiguin",
+            "capital": "Mambajao"
+        },
+        {
+            "id": 22,
+            "name": "Capiz",
+            "capital": "Roxas City"
+        },
+        {
+            "id": 23,
+            "name": "Catanduanes",
+            "capital": "Virac"
+        },
+        {
+            "id": 24,
+            "name": "Cavite",
+            "capital": "Imus"
+        },
+        {
+            "id": 25,
+            "name": "Cebu",
+            "capital": "Cebu City"
+        },
+        {
+            "id": 26,
+            "name": "Compostela Valley",
+            "capital": "Nabunturan"
+        },
+        {
+            "id": 27,
+            "name": "Cotabato",
+            "capital": "Kidapawan City"
+        },
+        {
+            "id": 28,
+            "name": "Davao del Norte",
+            "capital": "Tagum"
+        },
+        {
+            "id": 29,
+            "name": "Davao del Sur",
+            "capital": "Digos City"
+        },
+        {
+            "id": 30,
+            "name": "Davao Occidental",
+            "capital": "Malita"
+        },
+        {
+            "id": 31,
+            "name": "Davao Oriental",
+            "capital": "Mati"
+        },
+        {
+            "id": 32,
+            "name": "Dinagat Islands",
+            "capital": "San Jose"
+        },
+        {
+            "id": 33,
+            "name": "Eastern Samar",
+            "capital": "Borongan"
+        },
+        {
+            "id": 34,
+            "name": "Guimaras",
+            "capital": "Jordan"
+        },
+        {
+            "id": 35,
+            "name": "Ifugao",
+            "capital": "Lagawe"
+        },
+        {
+            "id": 36,
+            "name": "Ilocos Norte",
+            "capital": "Laoag"
+        },
+        {
+            "id": 37,
+            "name": "Ilocos Sur",
+            "capital": "Vigan"
+        },
+        {
+            "id": 38,
+            "name": "Iloilo",
+            "capital": "Iloilo City"
+        },
+        {
+            "id": 39,
+            "name": "Isabela",
+            "capital": "Ilagan"
+        },
+        {
+            "id": 40,
+            "name": "Kalinga",
+            "capital": "Tabuk City"
+        },
+        {
+            "id": 41,
+            "name": "La Union",
+            "capital": "San Fernando"
+        },
+        {
+            "id": 42,
+            "name": "Laguna",
+            "capital": "Santa Cruz"
+        },
+        {
+            "id": 43,
+            "name": "Lanao del Norte",
+            "capital": "Tubod"
+        },
+        {
+            "id": 44,
+            "name": "Lanao del Sur",
+            "capital": "Marawi"
+        },
+        {
+            "id": 45,
+            "name": "Leyte",
+            "capital": "Tacloban"
+        },
+        {
+            "id": 46,
+            "name": "Maguindanao",
+            "capital": "Shariff Aguak"
+        },
+        {
+            "id": 47,
+            "name": "Marinduque",
+            "capital": "Boac"
+        },
+        {
+            "id": 48,
+            "name": "Masbate",
+            "capital": "Masbate City"
+        },
+        {
+            "id": 49,
+            "name": "Mindoro Occidental",
+            "capital": "Mamburao"
+        },
+        {
+            "id": 50,
+            "name": "Mindoro Oriental",
+            "capital": "Calapan"
+        },
+        {
+            "id": 51,
+            "name": "Misamis Occidental",
+            "capital": "Oroquieta"
+        },
+        {
+            "id": 52,
+            "name": "Misamis Oriental",
+            "capital": "Cagayan de Oro"
+        },
+        {
+            "id": 53,
+            "name": "Mountain Province",
+            "capital": "Bontoc"
+        },
+        {
+            "id": 54,
+            "name": "Negros Occidental",
+            "capital": "Bacolod"
+        },
+        {
+            "id": 55,
+            "name": "Negros Oriental",
+            "capital": "Dumaguete"
+        },
+        {
+            "id": 56,
+            "name": "Northern Samar",
+            "capital": "Catarman"
+        },
+        {
+            "id": 57,
+            "name": "Nueva Ecija",
+            "capital": "Palayan City"
+        },
+        {
+            "id": 58,
+            "name": "Nueva Vizcaya",
+            "capital": "Bayombong"
+        },
+        {
+            "id": 59,
+            "name": "Palawan",
+            "capital": "Puerto Princesa"
+        },
+        {
+            "id": 60,
+            "name": "Pampanga",
+            "capital": "San Fernando"
+        },
+        {
+            "id": 61,
+            "name": "Pangasinan",
+            "capital": "Lingayen"
+        },
+        {
+            "id": 62,
+            "name": "Quezon",
+            "capital": "Lucena City"
+        },
+        {
+            "id": 63,
+            "name": "Quirino",
+            "capital": "Cabarroguis"
+        },
+        {
+            "id": 64,
+            "name": "Rizal",
+            "capital": "Antipolo"
+        },
+        {
+            "id": 65,
+            "name": "Romblon",
+            "capital": "Romblon"
+        },
+        {
+            "id": 66,
+            "name": "Samar",
+            "capital": "Catbalogan"
+        },
+        {
+            "id": 67,
+            "name": "Sarangani",
+            "capital": "Alabel"
+        },
+        {
+            "id": 68,
+            "name": "Siquijor",
+            "capital": "Siquijor"
+        },
+        {
+            "id": 69,
+            "name": "Sorsogon",
+            "capital": "Sorsogon City"
+        },
+        {
+            "id": 70,
+            "name": "South Cotabato",
+            "capital": "Koronadal"
+        },
+        {
+            "id": 71,
+            "name": "Southern Leyte",
+            "capital": "Maasin"
+        },
+        {
+            "id": 72,
+            "name": "Sultan Kudarat",
+            "capital": "Isulan"
+        },
+        {
+            "id": 73,
+            "name": "Sulu",
+            "capital": "Jolo"
+        },
+        {
+            "id": 74,
+            "name": "Surigao del Norte",
+            "capital": "Surigao City"
+        },
+        {
+            "id": 75,
+            "name": "Surigao del Sur",
+            "capital": "Tandag City"
+        },
+        {
+            "id": 76,
+            "name": "Tarlac",
+            "capital": "Tarlac City"
+        },
+        {
+            "id": 77,
+            "name": "Tawi-Tawi",
+            "capital": "Bongao"
+        },
+        {
+            "id": 78,
+            "name": "Zambales",
+            "capital": "Iba"
+        },
+        {
+            "id": 79,
+            "name": "Zamboanga del Norte",
+            "capital": "Dipolog"
+        },
+        {
+            "id": 80,
+            "name": "Zamboanga del Sur",
+            "capital": "Pagadian"
+        },
+        {
+            "id": 81,
+            "name": "Zamboanga Sibugay",
+            "capital": "Ipil"
+        }
+    ]
+}

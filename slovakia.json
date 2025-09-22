@@ -1,0 +1,55 @@
+{
+    "id": "SVK",
+    "name": {
+        "eng": "Slovakia",
+        "spa": "Eslovaquia"
+    },
+    "prefix": "+421",
+    "languages": [
+        "Slovak"
+    ],
+    "numberProvinces": 8,
+    "capital": "Bratislava",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Bratislava Region",
+            "capital": "Bratislava"
+        },
+        {
+            "id": 2,
+            "name": "Trnava Region",
+            "capital": "Trnava"
+        },
+        {
+            "id": 3,
+            "name": "Trenčín Region",
+            "capital": "Trenčín"
+        },
+        {
+            "id": 4,
+            "name": "Nitra Region",
+            "capital": "Nitra"
+        },
+        {
+            "id": 5,
+            "name": "Žilina Region",
+            "capital": "Žilina"
+        },
+        {
+            "id": 6,
+            "name": "Banská Bystrica Region",
+            "capital": "Banská Bystrica"
+        },
+        {
+            "id": 7,
+            "name": "Prešov Region",
+            "capital": "Prešov"
+        },
+        {
+            "id": 8,
+            "name": "Košice Region",
+            "capital": "Košice"
+        }
+    ]
+}

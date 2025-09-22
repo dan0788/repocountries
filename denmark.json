@@ -1,0 +1,40 @@
+{
+    "id": "DNK",
+    "name": {
+        "eng": "Denmark",
+        "spa": "Dinamarca"
+    },
+    "prefix": "+45",
+    "languages": [
+        "Danish"
+    ],
+    "numberProvinces": 5,
+    "capital": "Copenhagen",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Capital Region of Denmark",
+            "capital": "Hillerød"
+        },
+        {
+            "id": 2,
+            "name": "Central Denmark Region",
+            "capital": "Viborg"
+        },
+        {
+            "id": 3,
+            "name": "North Denmark Region",
+            "capital": "Aalborg"
+        },
+        {
+            "id": 4,
+            "name": "Region Zealand",
+            "capital": "Sorø"
+        },
+        {
+            "id": 5,
+            "name": "Region of Southern Denmark",
+            "capital": "Vejle"
+        }
+    ]
+}

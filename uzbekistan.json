@@ -1,0 +1,81 @@
+{
+    "id": "UZB",
+    "name": {
+        "eng": "Uzbekistan",
+        "spa": "Uzbekistán"
+    },
+    "prefix": "+998",
+    "languages": [
+        "Uzbek",
+        "Russian"
+    ],
+    "numberProvinces": 13,
+    "capital": "Tashkent",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Andijan Region",
+            "capital": "Andijan"
+        },
+        {
+            "id": 2,
+            "name": "Bukhara Region",
+            "capital": "Bukhara"
+        },
+        {
+            "id": 3,
+            "name": "Fergana Region",
+            "capital": "Fergana"
+        },
+        {
+            "id": 4,
+            "name": "Jizzakh Region",
+            "capital": "Jizzakh"
+        },
+        {
+            "id": 5,
+            "name": "Namangan Region",
+            "capital": "Namangan"
+        },
+        {
+            "id": 6,
+            "name": "Navoiy Region",
+            "capital": "Navoiy"
+        },
+        {
+            "id": 7,
+            "name": "Qashqadaryo Region",
+            "capital": "Karshi"
+        },
+        {
+            "id": 8,
+            "name": "Samarqand Region",
+            "capital": "Samarkand"
+        },
+        {
+            "id": 9,
+            "name": "Sirdaryo Region",
+            "capital": "Guliston"
+        },
+        {
+            "id": 10,
+            "name": "Surxondaryo Region",
+            "capital": "Termez"
+        },
+        {
+            "id": 11,
+            "name": "Tashkent Region",
+            "capital": "Tashkent"
+        },
+        {
+            "id": 12,
+            "name": "Xorazm Region",
+            "capital": "Urgench"
+        },
+        {
+            "id": 13,
+            "name": "Karakalpakstan Autonomous Republic",
+            "capital": "Nukus"
+        }
+    ]
+}

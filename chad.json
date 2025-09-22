@@ -1,0 +1,131 @@
+{
+    "id": "TCD",
+    "name": {
+        "eng": "Chad",
+        "spa": "Chad"
+    },
+    "prefix": "+235",
+    "languages": [
+        "French",
+        "Arabic"
+    ],
+    "numberProvinces": 23,
+    "capital": "N'Djamena",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Batha",
+            "capital": "Ati"
+        },
+        {
+            "id": 2,
+            "name": "Borkou",
+            "capital": "Faya-Largeau"
+        },
+        {
+            "id": 3,
+            "name": "Chari-Baguirmi",
+            "capital": "Massenya"
+        },
+        {
+            "id": 4,
+            "name": "Guéra",
+            "capital": "Mongo"
+        },
+        {
+            "id": 5,
+            "name": "Hadjer-Lamis",
+            "capital": "Massakory"
+        },
+        {
+            "id": 6,
+            "name": "Kanem",
+            "capital": "Mao"
+        },
+        {
+            "id": 7,
+            "name": "Lac",
+            "capital": "Bol"
+        },
+        {
+            "id": 8,
+            "name": "Logone Occidental",
+            "capital": "Moundou"
+        },
+        {
+            "id": 9,
+            "name": "Logone Oriental",
+            "capital": "Doba"
+        },
+        {
+            "id": 10,
+            "name": "Mandoul",
+            "capital": "Sarh"
+        },
+        {
+            "id": 11,
+            "name": "Mayo-Kebbi Est",
+            "capital": "Bongor"
+        },
+        {
+            "id": 12,
+            "name": "Mayo-Kebbi Ouest",
+            "capital": "Pala"
+        },
+        {
+            "id": 13,
+            "name": "Moyen-Chari",
+            "capital": "Sarh"
+        },
+        {
+            "id": 14,
+            "name": "Ouaddaï",
+            "capital": "Abéché"
+        },
+        {
+            "id": 15,
+            "name": "Salamat",
+            "capital": "Am Timan"
+        },
+        {
+            "id": 16,
+            "name": "Sila",
+            "capital": "Goz Beïda"
+        },
+        {
+            "id": 17,
+            "name": "Tandjilé",
+            "capital": "Laï"
+        },
+        {
+            "id": 18,
+            "name": "Tibesti",
+            "capital": "Bardaï"
+        },
+        {
+            "id": 19,
+            "name": "Ville de N'Djamena",
+            "capital": "N'Djamena"
+        },
+        {
+            "id": 20,
+            "name": "Wadi Fira",
+            "capital": "Biltine"
+        },
+        {
+            "id": 21,
+            "name": "Ennedi Est",
+            "capital": "Amdjarass"
+        },
+        {
+            "id": 22,
+            "name": "Ennedi Ouest",
+            "capital": "Fada"
+        },
+        {
+            "id": 23,
+            "name": "Lac Iro",
+            "capital": "Bokoro"
+        }
+    ]
+}

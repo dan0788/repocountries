@@ -1,0 +1,60 @@
+{
+    "id": "BMU",
+    "name": {
+        "eng": "Bermuda",
+        "spa": "Bermudas"
+    },
+    "prefix": "+1-441",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 9,
+    "capital": "Hamilton",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Devonshire Parish",
+            "capital": "Devonshire"
+        },
+        {
+            "id": 2,
+            "name": "Hamilton Parish",
+            "capital": "Hamilton"
+        },
+        {
+            "id": 3,
+            "name": "Paget Parish",
+            "capital": "Paget"
+        },
+        {
+            "id": 4,
+            "name": "Pembroke Parish",
+            "capital": "Pembroke"
+        },
+        {
+            "id": 5,
+            "name": "Saint George's Parish",
+            "capital": "Saint George's"
+        },
+        {
+            "id": 6,
+            "name": "Sandys Parish",
+            "capital": "Somerset"
+        },
+        {
+            "id": 7,
+            "name": "Smith's Parish",
+            "capital": "Smith's"
+        },
+        {
+            "id": 8,
+            "name": "Southampton Parish",
+            "capital": "Southampton"
+        },
+        {
+            "id": 9,
+            "name": "Warwick Parish",
+            "capital": "Warwick"
+        }
+    ]
+}

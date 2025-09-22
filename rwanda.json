@@ -1,0 +1,42 @@
+{
+    "id": "RWA",
+    "name": {
+        "eng": "Rwanda",
+        "spa": "Ruanda"
+    },
+    "prefix": "+250",
+    "languages": [
+        "Kinyarwanda",
+        "French",
+        "English"
+    ],
+    "numberProvinces": 5,
+    "capital": "Kigali",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Kigali Province",
+            "capital": "Kigali"
+        },
+        {
+            "id": 2,
+            "name": "Eastern Province",
+            "capital": "Rwamagana"
+        },
+        {
+            "id": 3,
+            "name": "Northern Province",
+            "capital": "Byumba"
+        },
+        {
+            "id": 4,
+            "name": "Southern Province",
+            "capital": "Nyanza"
+        },
+        {
+            "id": 5,
+            "name": "Western Province",
+            "capital": "Kibuye"
+        }
+    ]
+}

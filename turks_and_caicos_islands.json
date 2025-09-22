@@ -1,0 +1,20 @@
+{
+    "id": "TCA",
+    "name": {
+        "eng": "Turks and Caicos Islands",
+        "spa": "Islas Turcas y Caicos"
+    },
+    "prefix": "+1-649",
+    "languages": [
+        "English"
+    ],
+    "numberProvinces": 1,
+    "capital": "Cockburn Town",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Turks and Caicos Islands",
+            "capital": "Cockburn Town"
+        }
+    ]
+}

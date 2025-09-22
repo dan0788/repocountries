@@ -1,0 +1,57 @@
+{
+    "id": "GNQ",
+    "name": {
+        "eng": "Equatorial Guinea",
+        "spa": "Guinea Ecuatorial"
+    },
+    "prefix": "+240",
+    "languages": [
+        "Spanish",
+        "French",
+        "Portuguese"
+    ],
+    "numberProvinces": 8,
+    "capital": "Malabo",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Annobón Province",
+            "capital": "San Antonio de Palé"
+        },
+        {
+            "id": 2,
+            "name": "Bioko Norte Province",
+            "capital": "Malabo"
+        },
+        {
+            "id": 3,
+            "name": "Bioko Sur Province",
+            "capital": "Luba"
+        },
+        {
+            "id": 4,
+            "name": "Centro Sur Province",
+            "capital": "Evinayong"
+        },
+        {
+            "id": 5,
+            "name": "Kié-Ntem Province",
+            "capital": "Ebebiyín"
+        },
+        {
+            "id": 6,
+            "name": "Litoral Province",
+            "capital": "Bata"
+        },
+        {
+            "id": 7,
+            "name": "Wele-Nzas Province",
+            "capital": "Mongomo"
+        },
+        {
+            "id": 8,
+            "name": "Djibloho Province",
+            "capital": "Ciudad de la Paz"
+        }
+    ]
+}

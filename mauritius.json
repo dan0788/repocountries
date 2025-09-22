@@ -1,0 +1,62 @@
+{
+    "id": "MUS",
+    "name": {
+        "eng": "Mauritius",
+        "spa": "Mauricio"
+    },
+    "prefix": "+230",
+    "languages": [
+        "English",
+        "French",
+        "Mauritian Creole"
+    ],
+    "numberProvinces": 9,
+    "capital": "Port Louis",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Black River District",
+            "capital": "Bambous"
+        },
+        {
+            "id": 2,
+            "name": "Flacq District",
+            "capital": "Centre de Flacq"
+        },
+        {
+            "id": 3,
+            "name": "Grand Port District",
+            "capital": "Mahébourg"
+        },
+        {
+            "id": 4,
+            "name": "Moka District",
+            "capital": "Moka"
+        },
+        {
+            "id": 5,
+            "name": "Pamplemousses District",
+            "capital": "Triolet"
+        },
+        {
+            "id": 6,
+            "name": "Plaines Wilhems District",
+            "capital": "Rose-Hill"
+        },
+        {
+            "id": 7,
+            "name": "Port Louis District",
+            "capital": "Port Louis"
+        },
+        {
+            "id": 8,
+            "name": "Rivière du Rempart District",
+            "capital": "Mapou"
+        },
+        {
+            "id": 9,
+            "name": "Savanne District",
+            "capital": "Souillac"
+        }
+    ]
+}

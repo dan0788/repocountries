@@ -1,0 +1,50 @@
+{
+    "id": "AND",
+    "name": {
+        "eng": "Andorra",
+        "spa": "Andorra"
+    },
+    "prefix": "+376",
+    "languages": [
+        "Catalan"
+    ],
+    "numberProvinces": 7,
+    "capital": "Andorra la Vella",
+    "provinces": [
+        {
+            "id": 1,
+            "name": "Andorra la Vella",
+            "capital": "Andorra la Vella"
+        },
+        {
+            "id": 2,
+            "name": "Canillo",
+            "capital": "Canillo"
+        },
+        {
+            "id": 3,
+            "name": "Encamp",
+            "capital": "Encamp"
+        },
+        {
+            "id": 4,
+            "name": "Escaldes-Engordany",
+            "capital": "Escaldes-Engordany"
+        },
+        {
+            "id": 5,
+            "name": "La Massana",
+            "capital": "La Massana"
+        },
+        {
+            "id": 6,
+            "name": "Ordino",
+            "capital": "Ordino"
+        },
+        {
+            "id": 7,
+            "name": "Sant Julià de Lòria",
+            "capital": "Sant Julià de Lòria"
+        }
+    ]
+}
