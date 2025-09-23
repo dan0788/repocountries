@@ -4,6 +4,10 @@
         "countryName": {
             "eng": "Afghanistan",
             "spa": "Afganistán"
+        },
+        "capital": {
+            "eng": "Kabul",
+            "spa": "Kabul"
         }
     },
     {
@@ -11,6 +15,10 @@
         "countryName": {
             "eng": "Aland Islands",
             "spa": "Islas de Åland"
+        },
+        "capital": {
+            "eng": "Mariehamn",
+            "spa": "Mariehamn"
         }
     },
     {
@@ -18,6 +26,10 @@
         "countryName": {
             "eng": "Albania",
             "spa": "Albania"
+        },
+        "capital": {
+            "eng": "Tirana",
+            "spa": "Tirana"
         }
     },
     {
@@ -25,6 +37,10 @@
         "countryName": {
             "eng": "Algeria",
             "spa": "Argelia"
+        },
+        "capital": {
+            "eng": "Algiers",
+            "spa": "Argel"
         }
     },
     {
@@ -32,6 +48,10 @@
         "countryName": {
             "eng": "American Samoa",
             "spa": "Samoa Americana"
+        },
+        "capital": {
+            "eng": "Pago Pago",
+            "spa": "Pago Pago"
         }
     },
     {
@@ -39,6 +59,10 @@
         "countryName": {
             "eng": "Andorra",
             "spa": "Andorra"
+        },
+        "capital": {
+            "eng": "Andorra la Vella",
+            "spa": "Andorra la Vieja"
         }
     },
     {
@@ -46,6 +70,10 @@
         "countryName": {
             "eng": "Angola",
             "spa": "Angola"
+        },
+        "capital": {
+            "eng": "Luanda",
+            "spa": "Luanda"
         }
     },
     {
@@ -53,6 +81,10 @@
         "countryName": {
             "eng": "Anguilla",
             "spa": "Anguila"
+        },
+        "capital": {
+            "eng": "The Valley",
+            "spa": "The Valley"
         }
     },
     {
@@ -60,13 +92,18 @@
         "countryName": {
             "eng": "Antarctica",
             "spa": "Antártida"
-        }
+        },
+        "capital": null
     },
     {
         "value": "antigua_and_barbuda",
         "countryName": {
             "eng": "Antigua and Barbuda",
             "spa": "Antigua y Barbuda"
+        },
+        "capital": {
+            "eng": "Saint John's",
+            "spa": "Saint John's"
         }
     },
     {
@@ -74,6 +111,10 @@
         "countryName": {
             "eng": "Argentina",
             "spa": "Argentina"
+        },
+        "capital": {
+            "eng": "Buenos Aires",
+            "spa": "Buenos Aires"
         }
     },
     {
@@ -81,6 +122,10 @@
         "countryName": {
             "eng": "Armenia",
             "spa": "Armenia"
+        },
+        "capital": {
+            "eng": "Yerevan",
+            "spa": "Ereván"
         }
     },
     {
@@ -88,6 +133,10 @@
         "countryName": {
             "eng": "Aruba",
             "spa": "Aruba"
+        },
+        "capital": {
+            "eng": "Oranjestad",
+            "spa": "Oranjestad"
         }
     },
     {
@@ -95,6 +144,10 @@
         "countryName": {
             "eng": "Australia",
             "spa": "Australia"
+        },
+        "capital": {
+            "eng": "Canberra",
+            "spa": "Canberra"
         }
     },
     {
@@ -102,6 +155,10 @@
         "countryName": {
             "eng": "Austria",
             "spa": "Austria"
+        },
+        "capital": {
+            "eng": "Vienna",
+            "spa": "Viena"
         }
     },
     {
@@ -109,6 +166,10 @@
         "countryName": {
             "eng": "Azerbaijan",
             "spa": "Azerbaiyán"
+        },
+        "capital": {
+            "eng": "Baku",
+            "spa": "Bakú"
         }
     },
     {
@@ -116,6 +177,10 @@
         "countryName": {
             "eng": "Bahamas",
             "spa": "Bahamas"
+        },
+        "capital": {
+            "eng": "Nassau",
+            "spa": "Nasáu"
         }
     },
     {
@@ -123,6 +188,10 @@
         "countryName": {
             "eng": "Bahrain",
             "spa": "Baréin"
+        },
+        "capital": {
+            "eng": "Manama",
+            "spa": "Manama"
         }
     },
     {
@@ -130,6 +199,10 @@
         "countryName": {
             "eng": "Bangladesh",
             "spa": "Bangladés"
+        },
+        "capital": {
+            "eng": "Dhaka",
+            "spa": "Daca"
         }
     },
     {
@@ -137,6 +210,10 @@
         "countryName": {
             "eng": "Barbados",
             "spa": "Barbados"
+        },
+        "capital": {
+            "eng": "Bridgetown",
+            "spa": "Bridgetown"
         }
     },
     {
@@ -144,6 +221,10 @@
         "countryName": {
             "eng": "Belarus",
             "spa": "Bielorrusia"
+        },
+        "capital": {
+            "eng": "Minsk",
+            "spa": "Minsk"
         }
     },
     {
@@ -151,6 +232,10 @@
         "countryName": {
             "eng": "Belgium",
             "spa": "Bélgica"
+        },
+        "capital": {
+            "eng": "Brussels",
+            "spa": "Bruselas"
         }
     },
     {
@@ -158,6 +243,10 @@
         "countryName": {
             "eng": "Belize",
             "spa": "Belice"
+        },
+        "capital": {
+            "eng": "Belmopan",
+            "spa": "Belmopán"
         }
     },
     {
@@ -165,6 +254,10 @@
         "countryName": {
             "eng": "Benin",
             "spa": "Benín"
+        },
+        "capital": {
+            "eng": "Porto-Novo",
+            "spa": "Porto-Novo"
         }
     },
     {
@@ -172,6 +265,10 @@
         "countryName": {
             "eng": "Bermuda",
             "spa": "Bermudas"
+        },
+        "capital": {
+            "eng": "Hamilton",
+            "spa": "Hamilton"
         }
     },
     {
@@ -179,6 +276,10 @@
         "countryName": {
             "eng": "Bhutan",
             "spa": "Bután"
+        },
+        "capital": {
+            "eng": "Thimphu",
+            "spa": "Timbu"
         }
     },
     {
@@ -186,6 +287,10 @@
         "countryName": {
             "eng": "Bolivia",
             "spa": "Bolivia"
+        },
+        "capital": {
+            "eng": "Sucre",
+            "spa": "Sucre"
         }
     },
     {
@@ -193,6 +298,10 @@
         "countryName": {
             "eng": "Bosnia and Herzegovina",
             "spa": "Bosnia y Herzegovina"
+        },
+        "capital": {
+            "eng": "Sarajevo",
+            "spa": "Sarajevo"
         }
     },
     {
@@ -200,6 +309,10 @@
         "countryName": {
             "eng": "Botswana",
             "spa": "Botsuana"
+        },
+        "capital": {
+            "eng": "Gaborone",
+            "spa": "Gaborone"
         }
     },
     {
@@ -207,13 +320,18 @@
         "countryName": {
             "eng": "Bouvet Island",
             "spa": "Isla Bouvet"
-        }
+        },
+        "capital": null
     },
     {
         "value": "brazil",
         "countryName": {
             "eng": "Brazil",
             "spa": "Brasil"
+        },
+        "capital": {
+            "eng": "Brasília",
+            "spa": "Brasilia"
         }
     },
     {
@@ -221,6 +339,10 @@
         "countryName": {
             "eng": "British Indian Ocean Territory",
             "spa": "Territorio Británico del Océano Índico"
+        },
+        "capital": {
+            "eng": "Diego Garcia",
+            "spa": "Diego García"
         }
     },
     {
@@ -228,6 +350,10 @@
         "countryName": {
             "eng": "British Virgin Islands",
             "spa": "Islas Vírgenes Británicas"
+        },
+        "capital": {
+            "eng": "Road Town",
+            "spa": "Road Town"
         }
     },
     {
@@ -235,6 +361,10 @@
         "countryName": {
             "eng": "Brunei",
             "spa": "Brunéi"
+        },
+        "capital": {
+            "eng": "Bandar Seri Begawan",
+            "spa": "Bandar Seri Begawan"
         }
     },
     {
@@ -242,6 +372,10 @@
         "countryName": {
             "eng": "Bulgaria",
             "spa": "Bulgaria"
+        },
+        "capital": {
+            "eng": "Sofia",
+            "spa": "Sofía"
         }
     },
     {
@@ -249,6 +383,10 @@
         "countryName": {
             "eng": "Burkina Faso",
             "spa": "Burkina Faso"
+        },
+        "capital": {
+            "eng": "Ouagadougou",
+            "spa": "Uagadugú"
         }
     },
     {
@@ -256,6 +394,10 @@
         "countryName": {
             "eng": "Burundi",
             "spa": "Burundi"
+        },
+        "capital": {
+            "eng": "Gitega",
+            "spa": "Guitega"
         }
     },
     {
@@ -263,6 +405,10 @@
         "countryName": {
             "eng": "Cambodia",
             "spa": "Camboya"
+        },
+        "capital": {
+            "eng": "Phnom Penh",
+            "spa": "Nom Pen"
         }
     },
     {
@@ -270,6 +416,10 @@
         "countryName": {
             "eng": "Cameroon",
             "spa": "Camerún"
+        },
+        "capital": {
+            "eng": "Yaoundé",
+            "spa": "Yaundé"
         }
     },
     {
@@ -277,6 +427,10 @@
         "countryName": {
             "eng": "Canada",
             "spa": "Canadá"
+        },
+        "capital": {
+            "eng": "Ottawa",
+            "spa": "Ottawa"
         }
     },
     {
@@ -284,6 +438,10 @@
         "countryName": {
             "eng": "Cape Verde",
             "spa": "Cabo Verde"
+        },
+        "capital": {
+            "eng": "Praia",
+            "spa": "Praia"
         }
     },
     {
@@ -291,6 +449,10 @@
         "countryName": {
             "eng": "Caribbean Netherlands",
             "spa": "Caribe Neerlandés"
+        },
+        "capital": {
+            "eng": "Oranjestad",
+            "spa": "Oranjestad"
         }
     },
     {
@@ -298,6 +460,10 @@
         "countryName": {
             "eng": "Cayman Islands",
             "spa": "Islas Caimán"
+        },
+        "capital": {
+            "eng": "George Town",
+            "spa": "George Town"
         }
     },
     {
@@ -305,6 +471,10 @@
         "countryName": {
             "eng": "Central African Republic",
             "spa": "República Centroafricana"
+        },
+        "capital": {
+            "eng": "Bangui",
+            "spa": "Bangui"
         }
     },
     {
@@ -312,6 +482,10 @@
         "countryName": {
             "eng": "Chad",
             "spa": "Chad"
+        },
+        "capital": {
+            "eng": "N'Djamena",
+            "spa": "Yamena"
         }
     },
     {
@@ -319,6 +493,10 @@
         "countryName": {
             "eng": "Chile",
             "spa": "Chile"
+        },
+        "capital": {
+            "eng": "Santiago",
+            "spa": "Santiago"
         }
     },
     {
@@ -326,6 +504,10 @@
         "countryName": {
             "eng": "China",
             "spa": "China"
+        },
+        "capital": {
+            "eng": "Beijing",
+            "spa": "Pekín"
         }
     },
     {
@@ -333,6 +515,10 @@
         "countryName": {
             "eng": "Christmas Island",
             "spa": "Isla de Navidad"
+        },
+        "capital": {
+            "eng": "Flying Fish Cove",
+            "spa": "Flying Fish Cove"
         }
     },
     {
@@ -340,6 +526,10 @@
         "countryName": {
             "eng": "Cocos (Keeling) Islands",
             "spa": "Islas Cocos (Keeling)"
+        },
+        "capital": {
+            "eng": "West Island",
+            "spa": "Isla Oeste"
         }
     },
     {
@@ -347,6 +537,10 @@
         "countryName": {
             "eng": "Colombia",
             "spa": "Colombia"
+        },
+        "capital": {
+            "eng": "Bogotá",
+            "spa": "Bogotá"
         }
     },
     {
@@ -354,6 +548,10 @@
         "countryName": {
             "eng": "Comoros",
             "spa": "Comoras"
+        },
+        "capital": {
+            "eng": "Moroni",
+            "spa": "Moroni"
         }
     },
     {
@@ -361,6 +559,10 @@
         "countryName": {
             "eng": "Cook Islands",
             "spa": "Islas Cook"
+        },
+        "capital": {
+            "eng": "Avarua",
+            "spa": "Avarua"
         }
     },
     {
@@ -368,6 +570,10 @@
         "countryName": {
             "eng": "Costa Rica",
             "spa": "Costa Rica"
+        },
+        "capital": {
+            "eng": "San José",
+            "spa": "San José"
         }
     },
     {
@@ -375,6 +581,10 @@
         "countryName": {
             "eng": "Croatia",
             "spa": "Croacia"
+        },
+        "capital": {
+            "eng": "Zagreb",
+            "spa": "Zagreb"
         }
     },
     {
@@ -382,6 +592,10 @@
         "countryName": {
             "eng": "Cuba",
             "spa": "Cuba"
+        },
+        "capital": {
+            "eng": "Havana",
+            "spa": "La Habana"
         }
     },
     {
@@ -389,6 +603,10 @@
         "countryName": {
             "eng": "Curazao",
             "spa": "Curazao"
+        },
+        "capital": {
+            "eng": "Willemstad",
+            "spa": "Willemstad"
         }
     },
     {
@@ -396,6 +614,10 @@
         "countryName": {
             "eng": "Cyprus",
             "spa": "Chipre"
+        },
+        "capital": {
+            "eng": "Nicosia",
+            "spa": "Nicosia"
         }
     },
     {
@@ -403,6 +625,10 @@
         "countryName": {
             "eng": "Czechia",
             "spa": "Chequia"
+        },
+        "capital": {
+            "eng": "Prague",
+            "spa": "Praga"
         }
     },
     {
@@ -410,11 +636,19 @@
         "countryName": {
             "eng": "Denmark",
             "spa": "Dinamarca"
+        },
+        "capital": {
+            "eng": "Copenhagen",
+            "spa": "Copenhague"
         }
     },
     {
         "value": "djibouti",
         "countryName": {
+            "eng": "Djibouti",
+            "spa": "Yibuti"
+        },
+        "capital": {
             "eng": "Djibouti",
             "spa": "Yibuti"
         }
@@ -424,6 +658,10 @@
         "countryName": {
             "eng": "Dominica",
             "spa": "Dominica"
+        },
+        "capital": {
+            "eng": "Roseau",
+            "spa": "Roseau"
         }
     },
     {
@@ -431,6 +669,10 @@
         "countryName": {
             "eng": "Dominican Republic",
             "spa": "República Dominicana"
+        },
+        "capital": {
+            "eng": "Santo Domingo",
+            "spa": "Santo Domingo"
         }
     },
     {
@@ -438,6 +680,10 @@
         "countryName": {
             "eng": "DR Congo",
             "spa": "República Democrática del Congo"
+        },
+        "capital": {
+            "eng": "Kinshasa",
+            "spa": "Kinshasa"
         }
     },
     {
@@ -445,6 +691,10 @@
         "countryName": {
             "eng": "Ecuador",
             "spa": "Ecuador"
+        },
+        "capital": {
+            "eng": "Quito",
+            "spa": "Quito"
         }
     },
     {
@@ -452,6 +702,10 @@
         "countryName": {
             "eng": "Egypt",
             "spa": "Egipto"
+        },
+        "capital": {
+            "eng": "Cairo",
+            "spa": "El Cairo"
         }
     },
     {
@@ -459,6 +713,10 @@
         "countryName": {
             "eng": "El Salvador",
             "spa": "El Salvador"
+        },
+        "capital": {
+            "eng": "San Salvador",
+            "spa": "San Salvador"
         }
     },
     {
@@ -466,6 +724,10 @@
         "countryName": {
             "eng": "Equatorial Guinea",
             "spa": "Guinea Ecuatorial"
+        },
+        "capital": {
+            "eng": "Malabo",
+            "spa": "Malabo"
         }
     },
     {
@@ -473,6 +735,10 @@
         "countryName": {
             "eng": "Eritrea",
             "spa": "Eritrea"
+        },
+        "capital": {
+            "eng": "Asmara",
+            "spa": "Asmara"
         }
     },
     {
@@ -480,6 +746,10 @@
         "countryName": {
             "eng": "Estonia",
             "spa": "Estonia"
+        },
+        "capital": {
+            "eng": "Tallinn",
+            "spa": "Tallin"
         }
     },
     {
@@ -487,6 +757,10 @@
         "countryName": {
             "eng": "Eswatini",
             "spa": "Esuatini"
+        },
+        "capital": {
+            "eng": "Mbabane",
+            "spa": "Mbabane"
         }
     },
     {
@@ -494,6 +768,10 @@
         "countryName": {
             "eng": "Ethiopia",
             "spa": "Etiopía"
+        },
+        "capital": {
+            "eng": "Addis Ababa",
+            "spa": "Adís Abeba"
         }
     },
     {
@@ -501,6 +779,10 @@
         "countryName": {
             "eng": "Falkland Islands",
             "spa": "Islas Malvinas"
+        },
+        "capital": {
+            "eng": "Stanley",
+            "spa": "Stanley"
         }
     },
     {
@@ -508,6 +790,10 @@
         "countryName": {
             "eng": "Faroe Islands",
             "spa": "Islas Feroe"
+        },
+        "capital": {
+            "eng": "Tórshavn",
+            "spa": "Tórshavn"
         }
     },
     {
@@ -515,6 +801,10 @@
         "countryName": {
             "eng": "Fiji",
             "spa": "Fiyi"
+        },
+        "capital": {
+            "eng": "Suva",
+            "spa": "Suva"
         }
     },
     {
@@ -522,6 +812,10 @@
         "countryName": {
             "eng": "Finland",
             "spa": "Finlandia"
+        },
+        "capital": {
+            "eng": "Helsinki",
+            "spa": "Helsinki"
         }
     },
     {
@@ -529,6 +823,10 @@
         "countryName": {
             "eng": "France",
             "spa": "Francia"
+        },
+        "capital": {
+            "eng": "Paris",
+            "spa": "París"
         }
     },
     {
@@ -536,6 +834,10 @@
         "countryName": {
             "eng": "French Guiana",
             "spa": "Guayana Francesa"
+        },
+        "capital": {
+            "eng": "Cayenne",
+            "spa": "Cayena"
         }
     },
     {
@@ -543,6 +845,10 @@
         "countryName": {
             "eng": "French Polynesia",
             "spa": "Polinesia Francesa"
+        },
+        "capital": {
+            "eng": "Papeete",
+            "spa": "Papeete"
         }
     },
     {
@@ -550,6 +856,10 @@
         "countryName": {
             "eng": "French Southern and Antarctic Lands",
             "spa": "Tierras Australes y Antárticas Francesas"
+        },
+        "capital": {
+            "eng": "Saint-Pierre",
+            "spa": "Saint-Pierre"
         }
     },
     {
@@ -557,6 +867,10 @@
         "countryName": {
             "eng": "Gabon",
             "spa": "Gabón"
+        },
+        "capital": {
+            "eng": "Libreville",
+            "spa": "Libreville"
         }
     },
     {
@@ -564,6 +878,10 @@
         "countryName": {
             "eng": "Gambia",
             "spa": "Gambia"
+        },
+        "capital": {
+            "eng": "Banjul",
+            "spa": "Banjul"
         }
     },
     {
@@ -571,6 +889,10 @@
         "countryName": {
             "eng": "Georgia",
             "spa": "Georgia"
+        },
+        "capital": {
+            "eng": "Tbilisi",
+            "spa": "Tiflis"
         }
     },
     {
@@ -578,6 +900,10 @@
         "countryName": {
             "eng": "Germany",
             "spa": "Alemania"
+        },
+        "capital": {
+            "eng": "Berlin",
+            "spa": "Berlín"
         }
     },
     {
@@ -585,11 +911,19 @@
         "countryName": {
             "eng": "Ghana",
             "spa": "Ghana"
+        },
+        "capital": {
+            "eng": "Accra",
+            "spa": "Acra"
         }
     },
     {
         "value": "gibraltar",
         "countryName": {
+            "eng": "Gibraltar",
+            "spa": "Gibraltar"
+        },
+        "capital": {
             "eng": "Gibraltar",
             "spa": "Gibraltar"
         }
@@ -599,6 +933,10 @@
         "countryName": {
             "eng": "Greece",
             "spa": "Grecia"
+        },
+        "capital": {
+            "eng": "Athens",
+            "spa": "Atenas"
         }
     },
     {
@@ -606,6 +944,10 @@
         "countryName": {
             "eng": "Greenland",
             "spa": "Groenlandia"
+        },
+        "capital": {
+            "eng": "Nuuk",
+            "spa": "Nuuk"
         }
     },
     {
@@ -613,6 +955,10 @@
         "countryName": {
             "eng": "Grenada",
             "spa": "Granada"
+        },
+        "capital": {
+            "eng": "Saint George's",
+            "spa": "Saint George's"
         }
     },
     {
@@ -620,6 +966,10 @@
         "countryName": {
             "eng": "Guadeloupe",
             "spa": "Guadalupe"
+        },
+        "capital": {
+            "eng": "Basse-Terre",
+            "spa": "Basse-Terre"
         }
     },
     {
@@ -627,6 +977,10 @@
         "countryName": {
             "eng": "Guam",
             "spa": "Guam"
+        },
+        "capital": {
+            "eng": "Hagåtña",
+            "spa": "Agaña"
         }
     },
     {
@@ -634,6 +988,10 @@
         "countryName": {
             "eng": "Guatemala",
             "spa": "Guatemala"
+        },
+        "capital": {
+            "eng": "Guatemala City",
+            "spa": "Ciudad de Guatemala"
         }
     },
     {
@@ -641,6 +999,10 @@
         "countryName": {
             "eng": "Guernsey",
             "spa": "Guernsey"
+        },
+        "capital": {
+            "eng": "Saint Peter Port",
+            "spa": "Saint Peter Port"
         }
     },
     {
@@ -648,6 +1010,10 @@
         "countryName": {
             "eng": "Guinea",
             "spa": "Guinea"
+        },
+        "capital": {
+            "eng": "Conakry",
+            "spa": "Conakri"
         }
     },
     {
@@ -655,6 +1021,10 @@
         "countryName": {
             "eng": "Guinea-Bissau",
             "spa": "Guinea-Bisáu"
+        },
+        "capital": {
+            "eng": "Bissau",
+            "spa": "Bisáu"
         }
     },
     {
@@ -662,6 +1032,10 @@
         "countryName": {
             "eng": "Guyana",
             "spa": "Guyana"
+        },
+        "capital": {
+            "eng": "Georgetown",
+            "spa": "Georgetown"
         }
     },
     {
@@ -669,6 +1043,10 @@
         "countryName": {
             "eng": "Haiti",
             "spa": "Haití"
+        },
+        "capital": {
+            "eng": "Port-au-Prince",
+            "spa": "Puerto Príncipe"
         }
     },
     {
@@ -676,18 +1054,27 @@
         "countryName": {
             "eng": "Heard Island and McDonald Islands",
             "spa": "Islas Heard y McDonald"
-        }
+        },
+        "capital": null
     },
     {
         "value": "honduras",
         "countryName": {
             "eng": "Honduras",
             "spa": "Honduras"
+        },
+        "capital": {
+            "eng": "Tegucigalpa",
+            "spa": "Tegucigalpa"
         }
     },
     {
         "value": "hong_kong",
         "countryName": {
+            "eng": "Hong Kong",
+            "spa": "Hong Kong"
+        },
+        "capital": {
             "eng": "Hong Kong",
             "spa": "Hong Kong"
         }
@@ -697,6 +1084,10 @@
         "countryName": {
             "eng": "Hungary",
             "spa": "Hungría"
+        },
+        "capital": {
+            "eng": "Budapest",
+            "spa": "Budapest"
         }
     },
     {
@@ -704,6 +1095,10 @@
         "countryName": {
             "eng": "Iceland",
             "spa": "Islandia"
+        },
+        "capital": {
+            "eng": "Reykjavik",
+            "spa": "Reikiavik"
         }
     },
     {
@@ -711,6 +1106,10 @@
         "countryName": {
             "eng": "India",
             "spa": "India"
+        },
+        "capital": {
+            "eng": "New Delhi",
+            "spa": "Nueva Delhi"
         }
     },
     {
@@ -718,6 +1117,10 @@
         "countryName": {
             "eng": "Indonesia",
             "spa": "Indonesia"
+        },
+        "capital": {
+            "eng": "Jakarta",
+            "spa": "Yakarta"
         }
     },
     {
@@ -725,6 +1128,10 @@
         "countryName": {
             "eng": "Iran",
             "spa": "Irán"
+        },
+        "capital": {
+            "eng": "Tehran",
+            "spa": "Teherán"
         }
     },
     {
@@ -732,6 +1139,10 @@
         "countryName": {
             "eng": "Iraq",
             "spa": "Irak"
+        },
+        "capital": {
+            "eng": "Baghdad",
+            "spa": "Bagdad"
         }
     },
     {
@@ -739,6 +1150,10 @@
         "countryName": {
             "eng": "Ireland",
             "spa": "Irlanda"
+        },
+        "capital": {
+            "eng": "Dublin",
+            "spa": "Dublín"
         }
     },
     {
@@ -746,6 +1161,10 @@
         "countryName": {
             "eng": "Isle of Man",
             "spa": "Isla de Man"
+        },
+        "capital": {
+            "eng": "Douglas",
+            "spa": "Douglas"
         }
     },
     {
@@ -753,6 +1172,10 @@
         "countryName": {
             "eng": "Israel",
             "spa": "Israel"
+        },
+        "capital": {
+            "eng": "Jerusalem",
+            "spa": "Jerusalén"
         }
     },
     {
@@ -760,6 +1183,10 @@
         "countryName": {
             "eng": "Italy",
             "spa": "Italia"
+        },
+        "capital": {
+            "eng": "Rome",
+            "spa": "Roma"
         }
     },
     {
@@ -767,6 +1194,10 @@
         "countryName": {
             "eng": "Ivory Coast",
             "spa": "Costa de Marfil"
+        },
+        "capital": {
+            "eng": "Yamoussoukro",
+            "spa": "Yamusukro"
         }
     },
     {
@@ -774,6 +1205,10 @@
         "countryName": {
             "eng": "Jamaica",
             "spa": "Jamaica"
+        },
+        "capital": {
+            "eng": "Kingston",
+            "spa": "Kingston"
         }
     },
     {
@@ -781,6 +1216,10 @@
         "countryName": {
             "eng": "Japan",
             "spa": "Japón"
+        },
+        "capital": {
+            "eng": "Tokyo",
+            "spa": "Tokio"
         }
     },
     {
@@ -788,6 +1227,10 @@
         "countryName": {
             "eng": "Jersey",
             "spa": "Jersey"
+        },
+        "capital": {
+            "eng": "Saint Helier",
+            "spa": "Saint Helier"
         }
     },
     {
@@ -795,6 +1238,10 @@
         "countryName": {
             "eng": "Jordan",
             "spa": "Jordania"
+        },
+        "capital": {
+            "eng": "Amman",
+            "spa": "Amán"
         }
     },
     {
@@ -802,6 +1249,10 @@
         "countryName": {
             "eng": "Kazakhstan",
             "spa": "Kazajistán"
+        },
+        "capital": {
+            "eng": "Astana",
+            "spa": "Astaná"
         }
     },
     {
@@ -809,6 +1260,10 @@
         "countryName": {
             "eng": "Kenya",
             "spa": "Kenia"
+        },
+        "capital": {
+            "eng": "Nairobi",
+            "spa": "Nairobi"
         }
     },
     {
@@ -816,6 +1271,10 @@
         "countryName": {
             "eng": "Kiribati",
             "spa": "Kiribati"
+        },
+        "capital": {
+            "eng": "South Tarawa",
+            "spa": "Tarawa del Sur"
         }
     },
     {
@@ -823,6 +1282,10 @@
         "countryName": {
             "eng": "Kosovo",
             "spa": "Kosovo"
+        },
+        "capital": {
+            "eng": "Pristina",
+            "spa": "Pristina"
         }
     },
     {
@@ -830,6 +1293,10 @@
         "countryName": {
             "eng": "Kuwait",
             "spa": "Kuwait"
+        },
+        "capital": {
+            "eng": "Kuwait City",
+            "spa": "Ciudad de Kuwait"
         }
     },
     {
@@ -837,6 +1304,10 @@
         "countryName": {
             "eng": "Kyrgyzstan",
             "spa": "Kirguistán"
+        },
+        "capital": {
+            "eng": "Bishkek",
+            "spa": "Biskek"
         }
     },
     {
@@ -844,6 +1315,10 @@
         "countryName": {
             "eng": "Laos",
             "spa": "Laos"
+        },
+        "capital": {
+            "eng": "Vientiane",
+            "spa": "Vientián"
         }
     },
     {
@@ -851,6 +1326,10 @@
         "countryName": {
             "eng": "Latvia",
             "spa": "Letonia"
+        },
+        "capital": {
+            "eng": "Riga",
+            "spa": "Riga"
         }
     },
     {
@@ -858,6 +1337,10 @@
         "countryName": {
             "eng": "Lebanon",
             "spa": "Líbano"
+        },
+        "capital": {
+            "eng": "Beirut",
+            "spa": "Beirut"
         }
     },
     {
@@ -865,6 +1348,10 @@
         "countryName": {
             "eng": "Lesotho",
             "spa": "Lesoto"
+        },
+        "capital": {
+            "eng": "Maseru",
+            "spa": "Maseru"
         }
     },
     {
@@ -872,6 +1359,10 @@
         "countryName": {
             "eng": "Liberia",
             "spa": "Liberia"
+        },
+        "capital": {
+            "eng": "Monrovia",
+            "spa": "Monrovia"
         }
     },
     {
@@ -879,6 +1370,10 @@
         "countryName": {
             "eng": "Libya",
             "spa": "Libia"
+        },
+        "capital": {
+            "eng": "Tripoli",
+            "spa": "Trípoli"
         }
     },
     {
@@ -886,6 +1381,10 @@
         "countryName": {
             "eng": "Liechtenstein",
             "spa": "Liechtenstein"
+        },
+        "capital": {
+            "eng": "Vaduz",
+            "spa": "Vaduz"
         }
     },
     {
@@ -893,11 +1392,19 @@
         "countryName": {
             "eng": "Lithuania",
             "spa": "Lituania"
+        },
+        "capital": {
+            "eng": "Vilnius",
+            "spa": "Vilna"
         }
     },
     {
         "value": "luxembourg",
         "countryName": {
+            "eng": "Luxembourg",
+            "spa": "Luxemburgo"
+        },
+        "capital": {
             "eng": "Luxembourg",
             "spa": "Luxemburgo"
         }
@@ -907,6 +1414,10 @@
         "countryName": {
             "eng": "Macau",
             "spa": "Macao"
+        },
+        "capital": {
+            "eng": "Macau",
+            "spa": "Macao"
         }
     },
     {
@@ -914,6 +1425,10 @@
         "countryName": {
             "eng": "Madagascar",
             "spa": "Madagascar"
+        },
+        "capital": {
+            "eng": "Antananarivo",
+            "spa": "Antananarivo"
         }
     },
     {
@@ -921,6 +1436,10 @@
         "countryName": {
             "eng": "Malawi",
             "spa": "Malaui"
+        },
+        "capital": {
+            "eng": "Lilongwe",
+            "spa": "Lilongüe"
         }
     },
     {
@@ -928,6 +1447,10 @@
         "countryName": {
             "eng": "Malaysia",
             "spa": "Malasia"
+        },
+        "capital": {
+            "eng": "Kuala Lumpur",
+            "spa": "Kuala Lumpur"
         }
     },
     {
@@ -935,6 +1458,10 @@
         "countryName": {
             "eng": "Maldives",
             "spa": "Maldivas"
+        },
+        "capital": {
+            "eng": "Malé",
+            "spa": "Malé"
         }
     },
     {
@@ -942,6 +1469,10 @@
         "countryName": {
             "eng": "Mali",
             "spa": "Mali"
+        },
+        "capital": {
+            "eng": "Bamako",
+            "spa": "Bamako"
         }
     },
     {
@@ -949,6 +1480,10 @@
         "countryName": {
             "eng": "Malta",
             "spa": "Malta"
+        },
+        "capital": {
+            "eng": "Valletta",
+            "spa": "La Valeta"
         }
     },
     {
@@ -956,6 +1491,10 @@
         "countryName": {
             "eng": "Marshall Islands",
             "spa": "Islas Marshall"
+        },
+        "capital": {
+            "eng": "Majuro",
+            "spa": "Majuro"
         }
     },
     {
@@ -963,6 +1502,10 @@
         "countryName": {
             "eng": "Martinique",
             "spa": "Martinica"
+        },
+        "capital": {
+            "eng": "Fort-de-France",
+            "spa": "Fort-de-France"
         }
     },
     {
@@ -970,6 +1513,10 @@
         "countryName": {
             "eng": "Mauritania",
             "spa": "Mauritania"
+        },
+        "capital": {
+            "eng": "Nouakchott",
+            "spa": "Nuakchot"
         }
     },
     {
@@ -977,6 +1524,10 @@
         "countryName": {
             "eng": "Mauritius",
             "spa": "Mauricio"
+        },
+        "capital": {
+            "eng": "Port Louis",
+            "spa": "Port Louis"
         }
     },
     {
@@ -984,6 +1535,10 @@
         "countryName": {
             "eng": "Mayotte",
             "spa": "Mayotte"
+        },
+        "capital": {
+            "eng": "Mamoudzou",
+            "spa": "Mamoudzou"
         }
     },
     {
@@ -991,6 +1546,10 @@
         "countryName": {
             "eng": "Mexico",
             "spa": "México"
+        },
+        "capital": {
+            "eng": "Mexico City",
+            "spa": "Ciudad de México"
         }
     },
     {
@@ -998,6 +1557,10 @@
         "countryName": {
             "eng": "Micronesia",
             "spa": "Micronesia"
+        },
+        "capital": {
+            "eng": "Palikir",
+            "spa": "Palikir"
         }
     },
     {
@@ -1005,11 +1568,19 @@
         "countryName": {
             "eng": "Moldova",
             "spa": "Moldavia"
+        },
+        "capital": {
+            "eng": "Chișinău",
+            "spa": "Chisináu"
         }
     },
     {
         "value": "monaco",
         "countryName": {
+            "eng": "Monaco",
+            "spa": "Mónaco"
+        },
+        "capital": {
             "eng": "Monaco",
             "spa": "Mónaco"
         }
@@ -1019,6 +1590,10 @@
         "countryName": {
             "eng": "Mongolia",
             "spa": "Mongolia"
+        },
+        "capital": {
+            "eng": "Ulaanbaatar",
+            "spa": "Ulán Bator"
         }
     },
     {
@@ -1026,6 +1601,10 @@
         "countryName": {
             "eng": "Montenegro",
             "spa": "Montenegro"
+        },
+        "capital": {
+            "eng": "Podgorica",
+            "spa": "Podgorica"
         }
     },
     {
@@ -1033,6 +1612,10 @@
         "countryName": {
             "eng": "Montserrat",
             "spa": "Montserrat"
+        },
+        "capital": {
+            "eng": "Little Bay",
+            "spa": "Little Bay"
         }
     },
     {
@@ -1040,6 +1623,10 @@
         "countryName": {
             "eng": "Morocco",
             "spa": "Marruecos"
+        },
+        "capital": {
+            "eng": "Rabat",
+            "spa": "Rabat"
         }
     },
     {
@@ -1047,6 +1634,10 @@
         "countryName": {
             "eng": "Mozambique",
             "spa": "Mozambique"
+        },
+        "capital": {
+            "eng": "Maputo",
+            "spa": "Maputo"
         }
     },
     {
@@ -1054,6 +1645,10 @@
         "countryName": {
             "eng": "Myanmar",
             "spa": "Birmania"
+        },
+        "capital": {
+            "eng": "Naypyidaw",
+            "spa": "Naipyidó"
         }
     },
     {
@@ -1061,6 +1656,10 @@
         "countryName": {
             "eng": "Namibia",
             "spa": "Namibia"
+        },
+        "capital": {
+            "eng": "Windhoek",
+            "spa": "Windhoek"
         }
     },
     {
@@ -1068,6 +1667,10 @@
         "countryName": {
             "eng": "Nauru",
             "spa": "Nauru"
+        },
+        "capital": {
+            "eng": "Yaren",
+            "spa": "Yaren"
         }
     },
     {
@@ -1075,6 +1678,10 @@
         "countryName": {
             "eng": "Nepal",
             "spa": "Nepal"
+        },
+        "capital": {
+            "eng": "Kathmandu",
+            "spa": "Katmandú"
         }
     },
     {
@@ -1082,6 +1689,10 @@
         "countryName": {
             "eng": "Netherlands",
             "spa": "Países Bajos"
+        },
+        "capital": {
+            "eng": "Amsterdam",
+            "spa": "Ámsterdam"
         }
     },
     {
@@ -1089,6 +1700,10 @@
         "countryName": {
             "eng": "New Caledonia",
             "spa": "Nueva Caledonia"
+        },
+        "capital": {
+            "eng": "Nouméa",
+            "spa": "Numea"
         }
     },
     {
@@ -1096,6 +1711,10 @@
         "countryName": {
             "eng": "New Zealand",
             "spa": "Nueva Zelanda"
+        },
+        "capital": {
+            "eng": "Wellington",
+            "spa": "Wellington"
         }
     },
     {
@@ -1103,6 +1722,10 @@
         "countryName": {
             "eng": "Nicaragua",
             "spa": "Nicaragua"
+        },
+        "capital": {
+            "eng": "Managua",
+            "spa": "Managua"
         }
     },
     {
@@ -1110,6 +1733,10 @@
         "countryName": {
             "eng": "Niger",
             "spa": "Níger"
+        },
+        "capital": {
+            "eng": "Niamey",
+            "spa": "Niamey"
         }
     },
     {
@@ -1117,6 +1744,10 @@
         "countryName": {
             "eng": "Nigeria",
             "spa": "Nigeria"
+        },
+        "capital": {
+            "eng": "Abuja",
+            "spa": "Abuya"
         }
     },
     {
@@ -1124,6 +1755,10 @@
         "countryName": {
             "eng": "Niue",
             "spa": "Niue"
+        },
+        "capital": {
+            "eng": "Alofi",
+            "spa": "Alofi"
         }
     },
     {
@@ -1131,6 +1766,10 @@
         "countryName": {
             "eng": "Norfolk Island",
             "spa": "Isla Norfolk"
+        },
+        "capital": {
+            "eng": "Kingston",
+            "spa": "Kingston"
         }
     },
     {
@@ -1138,6 +1777,10 @@
         "countryName": {
             "eng": "North Korea",
             "spa": "Corea del Norte"
+        },
+        "capital": {
+            "eng": "Pyongyang",
+            "spa": "Pionyang"
         }
     },
     {
@@ -1145,6 +1788,10 @@
         "countryName": {
             "eng": "North Macedonia",
             "spa": "Macedonia del Norte"
+        },
+        "capital": {
+            "eng": "Skopje",
+            "spa": "Skopie"
         }
     },
     {
@@ -1152,6 +1799,10 @@
         "countryName": {
             "eng": "Northern Mariana Islands",
             "spa": "Islas Marianas del Norte"
+        },
+        "capital": {
+            "eng": "Saipan",
+            "spa": "Saipán"
         }
     },
     {
@@ -1159,6 +1810,10 @@
         "countryName": {
             "eng": "Norway",
             "spa": "Noruega"
+        },
+        "capital": {
+            "eng": "Oslo",
+            "spa": "Oslo"
         }
     },
     {
@@ -1166,6 +1821,10 @@
         "countryName": {
             "eng": "Oman",
             "spa": "Omán"
+        },
+        "capital": {
+            "eng": "Muscat",
+            "spa": "Mascate"
         }
     },
     {
@@ -1173,6 +1832,10 @@
         "countryName": {
             "eng": "Pakistan",
             "spa": "Pakistán"
+        },
+        "capital": {
+            "eng": "Islamabad",
+            "spa": "Islamabad"
         }
     },
     {
@@ -1180,6 +1843,10 @@
         "countryName": {
             "eng": "Palau",
             "spa": "Palaos"
+        },
+        "capital": {
+            "eng": "Ngerulmud",
+            "spa": "Ngerulmud"
         }
     },
     {
@@ -1187,6 +1854,10 @@
         "countryName": {
             "eng": "Palestine",
             "spa": "Palestina"
+        },
+        "capital": {
+            "eng": "Ramallah",
+            "spa": "Ramala"
         }
     },
     {
@@ -1194,6 +1865,10 @@
         "countryName": {
             "eng": "Panama",
             "spa": "Panamá"
+        },
+        "capital": {
+            "eng": "Panama City",
+            "spa": "Ciudad de Panamá"
         }
     },
     {
@@ -1201,6 +1876,10 @@
         "countryName": {
             "eng": "Papua New Guinea",
             "spa": "Papúa Nueva Guinea"
+        },
+        "capital": {
+            "eng": "Port Moresby",
+            "spa": "Port Moresby"
         }
     },
     {
@@ -1208,6 +1887,10 @@
         "countryName": {
             "eng": "Paraguay",
             "spa": "Paraguay"
+        },
+        "capital": {
+            "eng": "Asunción",
+            "spa": "Asunción"
         }
     },
     {
@@ -1215,6 +1898,10 @@
         "countryName": {
             "eng": "Peru",
             "spa": "Perú"
+        },
+        "capital": {
+            "eng": "Lima",
+            "spa": "Lima"
         }
     },
     {
@@ -1222,6 +1909,10 @@
         "countryName": {
             "eng": "Philippines",
             "spa": "Filipinas"
+        },
+        "capital": {
+            "eng": "Manila",
+            "spa": "Manila"
         }
     },
     {
@@ -1229,6 +1920,10 @@
         "countryName": {
             "eng": "Pitcairn Islands",
             "spa": "Islas Pitcairn"
+        },
+        "capital": {
+            "eng": "Adamstown",
+            "spa": "Adamstown"
         }
     },
     {
@@ -1236,6 +1931,10 @@
         "countryName": {
             "eng": "Poland",
             "spa": "Polonia"
+        },
+        "capital": {
+            "eng": "Warsaw",
+            "spa": "Varsovia"
         }
     },
     {
@@ -1243,6 +1942,10 @@
         "countryName": {
             "eng": "Portugal",
             "spa": "Portugal"
+        },
+        "capital": {
+            "eng": "Lisbon",
+            "spa": "Lisboa"
         }
     },
     {
@@ -1250,6 +1953,10 @@
         "countryName": {
             "eng": "Puerto Rico",
             "spa": "Puerto Rico"
+        },
+        "capital": {
+            "eng": "San Juan",
+            "spa": "San Juan"
         }
     },
     {
@@ -1257,6 +1964,10 @@
         "countryName": {
             "eng": "Qatar",
             "spa": "Catar"
+        },
+        "capital": {
+            "eng": "Doha",
+            "spa": "Doha"
         }
     },
     {
@@ -1264,6 +1975,10 @@
         "countryName": {
             "eng": "Republic of the Congo",
             "spa": "República del Congo"
+        },
+        "capital": {
+            "eng": "Brazzaville",
+            "spa": "Brazzaville"
         }
     },
     {
@@ -1271,6 +1986,10 @@
         "countryName": {
             "eng": "Reunion",
             "spa": "Reunión"
+        },
+        "capital": {
+            "eng": "Saint-Denis",
+            "spa": "Saint-Denis"
         }
     },
     {
@@ -1278,6 +1997,10 @@
         "countryName": {
             "eng": "Romania",
             "spa": "Rumania"
+        },
+        "capital": {
+            "eng": "Bucharest",
+            "spa": "Bucarest"
         }
     },
     {
@@ -1285,6 +2008,10 @@
         "countryName": {
             "eng": "Russia",
             "spa": "Rusia"
+        },
+        "capital": {
+            "eng": "Moscow",
+            "spa": "Moscú"
         }
     },
     {
@@ -1292,6 +2019,10 @@
         "countryName": {
             "eng": "Rwanda",
             "spa": "Ruanda"
+        },
+        "capital": {
+            "eng": "Kigali",
+            "spa": "Kigali"
         }
     },
     {
@@ -1299,6 +2030,10 @@
         "countryName": {
             "eng": "Saint Barthelemy",
             "spa": "San Bartolomé"
+        },
+        "capital": {
+            "eng": "Gustavia",
+            "spa": "Gustavia"
         }
     },
     {
@@ -1306,6 +2041,10 @@
         "countryName": {
             "eng": "Saint Helena, Ascension and Tristan da Cunha",
             "spa": "Santa Elena, Ascensión y Tristán de Acuña"
+        },
+        "capital": {
+            "eng": "Jamestown",
+            "spa": "Jamestown"
         }
     },
     {
@@ -1313,6 +2052,10 @@
         "countryName": {
             "eng": "Saint Kitts and Nevis",
             "spa": "San Cristóbal y Nieves"
+        },
+        "capital": {
+            "eng": "Basseterre",
+            "spa": "Basseterre"
         }
     },
     {
@@ -1320,6 +2063,10 @@
         "countryName": {
             "eng": "Saint Lucia",
             "spa": "Santa Lucía"
+        },
+        "capital": {
+            "eng": "Castries",
+            "spa": "Castries"
         }
     },
     {
@@ -1327,6 +2074,10 @@
         "countryName": {
             "eng": "Saint Martin",
             "spa": "San Martín"
+        },
+        "capital": {
+            "eng": "Marigot",
+            "spa": "Marigot"
         }
     },
     {
@@ -1334,6 +2085,10 @@
         "countryName": {
             "eng": "Saint Pierre and Miquelon",
             "spa": "San Pedro y Miquelón"
+        },
+        "capital": {
+            "eng": "Saint-Pierre",
+            "spa": "Saint-Pierre"
         }
     },
     {
@@ -1341,6 +2096,10 @@
         "countryName": {
             "eng": "Saint Vincent and the Grenadines",
             "spa": "San Vicente y las Granadinas"
+        },
+        "capital": {
+            "eng": "Kingstown",
+            "spa": "Kingstown"
         }
     },
     {
@@ -1348,11 +2107,19 @@
         "countryName": {
             "eng": "Samoa",
             "spa": "Samoa"
+        },
+        "capital": {
+            "eng": "Apia",
+            "spa": "Apia"
         }
     },
     {
         "value": "san_marino",
         "countryName": {
+            "eng": "San Marino",
+            "spa": "San Marino"
+        },
+        "capital": {
             "eng": "San Marino",
             "spa": "San Marino"
         }
@@ -1362,6 +2129,10 @@
         "countryName": {
             "eng": "Sao Tome and Principe",
             "spa": "Santo Tomé y Príncipe"
+        },
+        "capital": {
+            "eng": "São Tomé",
+            "spa": "Santo Tomé"
         }
     },
     {
@@ -1369,6 +2140,10 @@
         "countryName": {
             "eng": "Saudi Arabia",
             "spa": "Arabia Saudita"
+        },
+        "capital": {
+            "eng": "Riyadh",
+            "spa": "Riad"
         }
     },
     {
@@ -1376,6 +2151,10 @@
         "countryName": {
             "eng": "Senegal",
             "spa": "Senegal"
+        },
+        "capital": {
+            "eng": "Dakar",
+            "spa": "Dakar"
         }
     },
     {
@@ -1383,6 +2162,10 @@
         "countryName": {
             "eng": "Serbia",
             "spa": "Serbia"
+        },
+        "capital": {
+            "eng": "Belgrade",
+            "spa": "Belgrado"
         }
     },
     {
@@ -1390,6 +2173,10 @@
         "countryName": {
             "eng": "Seychelles",
             "spa": "Seychelles"
+        },
+        "capital": {
+            "eng": "Victoria",
+            "spa": "Victoria"
         }
     },
     {
@@ -1397,11 +2184,19 @@
         "countryName": {
             "eng": "Sierra Leone",
             "spa": "Sierra Leona"
+        },
+        "capital": {
+            "eng": "Freetown",
+            "spa": "Freetown"
         }
     },
     {
         "value": "singapore",
         "countryName": {
+            "eng": "Singapore",
+            "spa": "Singapur"
+        },
+        "capital": {
             "eng": "Singapore",
             "spa": "Singapur"
         }
@@ -1411,6 +2206,10 @@
         "countryName": {
             "eng": "Sint Maarten",
             "spa": "Sint Maarten"
+        },
+        "capital": {
+            "eng": "Philipsburg",
+            "spa": "Philipsburg"
         }
     },
     {
@@ -1418,6 +2217,10 @@
         "countryName": {
             "eng": "Slovakia",
             "spa": "Eslovaquia"
+        },
+        "capital": {
+            "eng": "Bratislava",
+            "spa": "Bratislava"
         }
     },
     {
@@ -1425,6 +2228,10 @@
         "countryName": {
             "eng": "Slovenia",
             "spa": "Eslovenia"
+        },
+        "capital": {
+            "eng": "Ljubljana",
+            "spa": "Liubliana"
         }
     },
     {
@@ -1432,6 +2239,10 @@
         "countryName": {
             "eng": "Solomon Islands",
             "spa": "Islas Salomón"
+        },
+        "capital": {
+            "eng": "Honiara",
+            "spa": "Honiara"
         }
     },
     {
@@ -1439,6 +2250,10 @@
         "countryName": {
             "eng": "Somalia",
             "spa": "Somalia"
+        },
+        "capital": {
+            "eng": "Mogadishu",
+            "spa": "Mogadiscio"
         }
     },
     {
@@ -1446,6 +2261,10 @@
         "countryName": {
             "eng": "South Africa",
             "spa": "Sudáfrica"
+        },
+        "capital": {
+            "eng": "Pretoria",
+            "spa": "Pretoria"
         }
     },
     {
@@ -1453,6 +2272,10 @@
         "countryName": {
             "eng": "South Georgia",
             "spa": "Georgia del Sur"
+        },
+        "capital": {
+            "eng": "King Edward Point",
+            "spa": "Punto Rey Eduardo"
         }
     },
     {
@@ -1460,6 +2283,10 @@
         "countryName": {
             "eng": "South Korea",
             "spa": "Corea del Sur"
+        },
+        "capital": {
+            "eng": "Seoul",
+            "spa": "Seúl"
         }
     },
     {
@@ -1467,6 +2294,10 @@
         "countryName": {
             "eng": "South Sudan",
             "spa": "Sudán del Sur"
+        },
+        "capital": {
+            "eng": "Juba",
+            "spa": "Yuba"
         }
     },
     {
@@ -1474,6 +2305,10 @@
         "countryName": {
             "eng": "Spain",
             "spa": "España"
+        },
+        "capital": {
+            "eng": "Madrid",
+            "spa": "Madrid"
         }
     },
     {
@@ -1481,6 +2316,10 @@
         "countryName": {
             "eng": "Sri Lanka",
             "spa": "Sri Lanka"
+        },
+        "capital": {
+            "eng": "Sri Jayawardenepura Kotte",
+            "spa": "Sri Jayawardenapura Kotte"
         }
     },
     {
@@ -1488,6 +2327,10 @@
         "countryName": {
             "eng": "Sudan",
             "spa": "Sudán"
+        },
+        "capital": {
+            "eng": "Khartoum",
+            "spa": "Jartum"
         }
     },
     {
@@ -1495,6 +2338,10 @@
         "countryName": {
             "eng": "Suriname",
             "spa": "Surinam"
+        },
+        "capital": {
+            "eng": "Paramaribo",
+            "spa": "Paramaribo"
         }
     },
     {
@@ -1502,6 +2349,10 @@
         "countryName": {
             "eng": "Svalbard and Jan Mayen",
             "spa": "Svalbard y Jan Mayen"
+        },
+        "capital": {
+            "eng": "Longyearbyen",
+            "spa": "Longyearbyen"
         }
     },
     {
@@ -1509,6 +2360,10 @@
         "countryName": {
             "eng": "Sweden",
             "spa": "Suecia"
+        },
+        "capital": {
+            "eng": "Stockholm",
+            "spa": "Estocolmo"
         }
     },
     {
@@ -1516,6 +2371,10 @@
         "countryName": {
             "eng": "Switzerland",
             "spa": "Suiza"
+        },
+        "capital": {
+            "eng": "Bern",
+            "spa": "Berna"
         }
     },
     {
@@ -1523,6 +2382,10 @@
         "countryName": {
             "eng": "Syria",
             "spa": "Siria"
+        },
+        "capital": {
+            "eng": "Damascus",
+            "spa": "Damasco"
         }
     },
     {
@@ -1530,6 +2393,10 @@
         "countryName": {
             "eng": "Taiwan",
             "spa": "Taiwán"
+        },
+        "capital": {
+            "eng": "Taipei",
+            "spa": "Taipéi"
         }
     },
     {
@@ -1537,6 +2404,10 @@
         "countryName": {
             "eng": "Tajikistan",
             "spa": "Tayikistán"
+        },
+        "capital": {
+            "eng": "Dushanbe",
+            "spa": "Dusambé"
         }
     },
     {
@@ -1544,6 +2415,10 @@
         "countryName": {
             "eng": "Tanzania",
             "spa": "Tanzania"
+        },
+        "capital": {
+            "eng": "Dodoma",
+            "spa": "Dodoma"
         }
     },
     {
@@ -1551,6 +2426,10 @@
         "countryName": {
             "eng": "Thailand",
             "spa": "Tailandia"
+        },
+        "capital": {
+            "eng": "Bangkok",
+            "spa": "Bangkok"
         }
     },
     {
@@ -1558,6 +2437,10 @@
         "countryName": {
             "eng": "Timor-Leste",
             "spa": "Timor Oriental"
+        },
+        "capital": {
+            "eng": "Dili",
+            "spa": "Dili"
         }
     },
     {
@@ -1565,6 +2448,10 @@
         "countryName": {
             "eng": "Togo",
             "spa": "Togo"
+        },
+        "capital": {
+            "eng": "Lomé",
+            "spa": "Lomé"
         }
     },
     {
@@ -1572,6 +2459,10 @@
         "countryName": {
             "eng": "Tokelau",
             "spa": "Tokelau"
+        },
+        "capital": {
+            "eng": "Nukunonu",
+            "spa": "Nukunonu"
         }
     },
     {
@@ -1579,6 +2470,10 @@
         "countryName": {
             "eng": "Tonga",
             "spa": "Tonga"
+        },
+        "capital": {
+            "eng": "Nukuʻalofa",
+            "spa": "Nukualofa"
         }
     },
     {
@@ -1586,12 +2481,20 @@
         "countryName": {
             "eng": "Trinidad and Tobago",
             "spa": "Trinidad y Tobago"
+        },
+        "capital": {
+            "eng": "Port of Spain",
+            "spa": "Puerto España"
         }
     },
     {
         "value": "tunisia",
         "countryName": {
             "eng": "Tunisia",
+            "spa": "Túnez"
+        },
+        "capital": {
+            "eng": "Tunis",
             "spa": "Túnez"
         }
     },
@@ -1600,6 +2503,10 @@
         "countryName": {
             "eng": "Turkey",
             "spa": "Turquía"
+        },
+        "capital": {
+            "eng": "Ankara",
+            "spa": "Ankara"
         }
     },
     {
@@ -1607,6 +2514,10 @@
         "countryName": {
             "eng": "Turkmenistan",
             "spa": "Turkmenistán"
+        },
+        "capital": {
+            "eng": "Ashgabat",
+            "spa": "Asjabad"
         }
     },
     {
@@ -1614,6 +2525,10 @@
         "countryName": {
             "eng": "Turks and Caicos Islands",
             "spa": "Islas Turcas y Caicos"
+        },
+        "capital": {
+            "eng": "Cockburn Town",
+            "spa": "Cockburn Town"
         }
     },
     {
@@ -1621,6 +2536,10 @@
         "countryName": {
             "eng": "Tuvalu",
             "spa": "Tuvalu"
+        },
+        "capital": {
+            "eng": "Funafuti",
+            "spa": "Funafuti"
         }
     },
     {
@@ -1628,6 +2547,10 @@
         "countryName": {
             "eng": "Uganda",
             "spa": "Uganda"
+        },
+        "capital": {
+            "eng": "Kampala",
+            "spa": "Kampala"
         }
     },
     {
@@ -1635,6 +2558,10 @@
         "countryName": {
             "eng": "Ukraine",
             "spa": "Ucrania"
+        },
+        "capital": {
+            "eng": "Kyiv",
+            "spa": "Kiev"
         }
     },
     {
@@ -1642,6 +2569,10 @@
         "countryName": {
             "eng": "United Arab Emirates",
             "spa": "Emiratos Árabes Unidos"
+        },
+        "capital": {
+            "eng": "Abu Dhabi",
+            "spa": "Abu Dabi"
         }
     },
     {
@@ -1649,6 +2580,10 @@
         "countryName": {
             "eng": "United Kingdom",
             "spa": "Reino Unido"
+        },
+        "capital": {
+            "eng": "London",
+            "spa": "Londres"
         }
     },
     {
@@ -1656,6 +2591,10 @@
         "countryName": {
             "eng": "United States",
             "spa": "Estados Unidos"
+        },
+        "capital": {
+            "eng": "Washington, D.C.",
+            "spa": "Washington D. C."
         }
     },
     {
@@ -1663,13 +2602,18 @@
         "countryName": {
             "eng": "United States Minor Outlying Islands",
             "spa": "Islas Ultramarinas Menores de los Estados Unidos"
-        }
+        },
+        "capital": null
     },
     {
         "value": "united_states_virgin_islands",
         "countryName": {
             "eng": "United States Virgin Islands",
             "spa": "Islas Vírgenes de los Estados Unidos"
+        },
+        "capital": {
+            "eng": "Charlotte Amalie",
+            "spa": "Charlotte Amalie"
         }
     },
     {
@@ -1677,6 +2621,10 @@
         "countryName": {
             "eng": "Uruguay",
             "spa": "Uruguay"
+        },
+        "capital": {
+            "eng": "Montevideo",
+            "spa": "Montevideo"
         }
     },
     {
@@ -1684,6 +2632,10 @@
         "countryName": {
             "eng": "Uzbekistan",
             "spa": "Uzbekistán"
+        },
+        "capital": {
+            "eng": "Tashkent",
+            "spa": "Taskent"
         }
     },
     {
@@ -1691,11 +2643,19 @@
         "countryName": {
             "eng": "Vanuatu",
             "spa": "Vanuatu"
+        },
+        "capital": {
+            "eng": "Port Vila",
+            "spa": "Port Vila"
         }
     },
     {
         "value": "vatican_city",
         "countryName": {
+            "eng": "Vatican City",
+            "spa": "Ciudad del Vaticano"
+        },
+        "capital": {
             "eng": "Vatican City",
             "spa": "Ciudad del Vaticano"
         }
@@ -1705,6 +2665,10 @@
         "countryName": {
             "eng": "Venezuela",
             "spa": "Venezuela"
+        },
+        "capital": {
+            "eng": "Caracas",
+            "spa": "Caracas"
         }
     },
     {
@@ -1712,6 +2676,10 @@
         "countryName": {
             "eng": "Vietnam",
             "spa": "Vietnam"
+        },
+        "capital": {
+            "eng": "Hanoi",
+            "spa": "Hanói"
         }
     },
     {
@@ -1719,6 +2687,10 @@
         "countryName": {
             "eng": "Wallis and Futuna",
             "spa": "Wallis y Futuna"
+        },
+        "capital": {
+            "eng": "Mata-Utu",
+            "spa": "Mata-Utu"
         }
     },
     {
@@ -1726,6 +2698,10 @@
         "countryName": {
             "eng": "Western Sahara",
             "spa": "Sáhara Occidental"
+        },
+        "capital": {
+            "eng": "El Aaiún",
+            "spa": "El Aaiún"
         }
     },
     {
@@ -1733,6 +2709,10 @@
         "countryName": {
             "eng": "Yemen",
             "spa": "Yemen"
+        },
+        "capital": {
+            "eng": "Sana'a",
+            "spa": "Saná"
         }
     },
     {
@@ -1740,6 +2720,10 @@
         "countryName": {
             "eng": "Zambia",
             "spa": "Zambia"
+        },
+        "capital": {
+            "eng": "Lusaka",
+            "spa": "Lusaka"
         }
     },
     {
@@ -1747,6 +2731,10 @@
         "countryName": {
             "eng": "Zimbabwe",
             "spa": "Zimbabue"
+        },
+        "capital": {
+            "eng": "Harare",
+            "spa": "Harare"
         }
     }
 ]
